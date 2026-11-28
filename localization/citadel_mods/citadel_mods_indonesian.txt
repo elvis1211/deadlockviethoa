@@ -565,7 +565,7 @@
 		"upgrade_aoe_root_active"		"Melemparkan granat <span class=\"highlight\">vakum</span>, menarik semua musuh ke area kecil dan menerapkan <span class=\"highlight\">Kutukan Pelambat</span>. <span class=\"diminish\"><br><br>Berganti Skill untuk menargetkan unit langsung.</span>"
 
 		//Curse
-		"upgrade_glitch_desc"					"Mengutuk musuh - <span class=\"highlight\">menginterupsi, Membungkam, Melucuti Senjata</span>, dan <span class=\"highlight\">mencegah penggunaan item</span>.<span class=\"highlight\">Menghapus semua buff non-ultimate</span>.<br><br>Output Damage-mu<span class=\"highlight\">dikurangi selama durasi itu</span>."
+		"upgrade_glitch_desc"					"Mengutuk musuh - <span class=\"highlight\">menginterupsi, Membungkam, Melucuti Senjata</span>, dan <span class=\"highlight\">mencegah penggunaan item</span>. <span class=\"highlight\">Menghapus semua buff non-ultimate</span>.<br><br>Output Damage-mu <span class=\"highlight\">dikurangi selama durasi itu</span>."
 		"modifier_glitch_debuff"				"Dikutuk!"
 		"modifier_glitch_self_penalty"			"Efek Kutukan"
 

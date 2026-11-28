@@ -189,7 +189,7 @@
 		"Steam_Citadel_RP_MM_CoopBot"							"봇:"
 		"Steam_Citadel_RP_MM_Tutorial"							"튜토리얼:"
 		"Steam_Citadel_RP_MM_Sandbox"							"영웅 체험:"
-		"Steam_Citadel_RP_MM_Calibration"						"랭크 배정 매치:"
+		"Steam_Citadel_RP_MM_Calibration"						"랭크 측정 매치:"
 
 		"Steam_Citadel_RP_StreetBrawl"							"길거리 난투:"
 		

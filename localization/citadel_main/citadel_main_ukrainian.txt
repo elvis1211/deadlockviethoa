@@ -796,6 +796,8 @@
 
 		"Citadel_RankedSeason_EligibilityTitle"				"Право на участь у рейтинговому режимі:"
 		"Citadel_RankedSeason_Eligibility_AccountWins:f"	"Перемоги у звичайних матчах: {d:current_account_wins}/{d:required_account_wins}"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Wins:f"	"Герої з кількістю перемог від {d:required_hero_win_count} та більше: {d:current_unlocked_heroes}/{d:required_unlocked_heroes}"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Points:f"	"Герої з кількістю очок від {d:required_hero_point_count} та більше: {d:current_unlocked_heroes}/{d:required_unlocked_heroes}"
 		"Citadel_RankedSeason_Eligibility_NotEligible"		"Грайте у звичайному режимі, щоби розблокувати рейтинговий."
 		"Citadel_RankedSeason_Eligibility_Eligible"			"Рейтингові матчі доступні в меню «Грати»."
 
@@ -805,6 +807,7 @@
 		"Citadel_RankedMatchHistory_Calibrated"			"Калібрування завершено"
 		"Citadel_RankedMatchHistory_PointsChange"		"{s:rank_points_change} оч."
 
+		"Citadel_RankedHistory_Title"					"Історія рейтингових сезонів"
 		"Citadel_RankedHistory_SeasonNotJoined"			"Ви не брали участі"
 		"Citadel_RankedHistory_SeasonNotCalibrated"		"Ви не калібрувалися"
 		"Citadel_RankedHistory_SeasonCalibrating"		"Калібрування"
@@ -834,6 +837,9 @@
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroWins:f"	"Ви повинні мати щонайменше {d:required_hero_unlocks} {required_hero_unlocks, plural, one{героя} few{героїв} many{героїв} other{героя}} з {d:required_hero_wins} {required_hero_wins, plural, one{перемогою} few{перемогами} many{перемогами} other{перемоги}} у звичайному режимі."
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroPoints:f"	"Ви повинні мати щонайменше {d:required_hero_unlocks} {required_hero_unlocks, plural, one{героя} few{героїв} many{героїв} other{героя}} з {d:required_hero_points} {required_hero_wins, plural, one{очком} few{очками} many{очками} other{очка}}. Кожна перемога у звичайному режимі приносить 2 очки, а поразка у звичайному режимі — 1 очко."
 		"Citadel_Ranked_Overview_Eligibility_Bullet2"				"Гравцям можна ставати в чергу на рейтингові матчі лише самостійно або вдвох. Титули гравців у парі можуть відрізнятися щонайбільше на один. Гравці з рангом «етернус» можуть ставати в чергу лише з гравцями того самого рангу з різницею в не більш як 3 підранги."
+		"Citadel_Ranked_Overview_Eligibility_Bullet3"				"Якщо ви не брали участі в попередньому рейтинговому сезоні, ви повинні завершити {d:required_solo_calibration_games} самітних матчів калібрування. За результатами калібрування найвищий можливий ранг — «{g:citadel_packed_rank_name:max_calibration_rank}»."
+
+
 		"Citadel_Ranked_Overview_PlayingMatches"		"Підвищення рівня"
 		"Citadel_Ranked_Overview_Playing_Bullet1"		"За кожну перемогу або поразку ви в середньому отримуватимете або втрачатимете {d:ranked_point_gain} {ranked_point_gain, plural, one {очко} few {очки} =ends_with_000{очок} other {очок}}. Це значення може дещо змінюватися залежно від прогнозу системи пошуку матчів щодо результату гри, а також від серії перемог. Після кожного матчу ви бачитимете зміну своїх рейтингових очок на наочній шкалі поступу."
 		"Citadel_Ranked_Overview_Playing_Bullet2:f"		"У разі підвищення до нового рангу або підрангу ви отримуєте щити захисту від пониження: за повний перехід до нового рангу — {d:main_rank_demotion_protection} {main_rank_demotion_protection, plural, one{щит} few{щита} many{щитів} other{щита}}, а за перехід до наступного підрангу — {d:sub_rank_demotion_protection} {sub_rank_demotion_protection, plural, one{щит} few{щита} many{щитів} other{щита}}. Якщо ви програєте, коли захист активний, і мали б понизитися в ранзі, то залишитеся на поточному ранзі, але витратите один щит. Захист від пониження не надається рангам або підрангам вище ранга «{g:citadel_packed_rank_name:last_demotion_protection_packed_rank}»."
@@ -1247,6 +1253,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current}/{d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"Перемоги"
+		"Citadel_RankedMatchStatus_Points"							"Очки"
+
 		"Citadel_ViewMatchID_Title"									"Дивитися матч за його ідентифікатором"
 		"Citadel_ViewMatchID_Desc"									"Уведіть ідентифікатор матчу для перегляду його подробиць."
 		"Citadel_ViewMatchID_Prompt"								"Ідентифікатор матчу"
@@ -5321,7 +5329,7 @@
 		"AbilityButtonHint_ShrinkSelf"			"Зменшити себе"
 		"AbilityButtonHint_CastVoidSphere"			"Телепортація"
 		"AbilityButtonHint_AltCastVoidSphere"		"Привести союзників"
-		"AbilityButtonHint_CastRestorativeGoo"			"Ціль для куба"
+		"AbilityButtonHint_CastRestorativeGoo"			"Ціль для Куба"
 		"AbilityButtonHint_AltCastRestorativeGoo"		"Куб на себе"
 		"AbilityButtonHint_AltCastStickyBomb"		"Бомба на себе"
 		"AbilityButtonHint_CastIceDome"				"Застосувати льодяний сховок"
@@ -5703,7 +5711,7 @@
 		"citadel_chatwheel_label_urn_help"							"Допоможіть з урною"
 		"citadel_chatwheel_message_urn_help"							"Допоможіть доставити урну"
 		"citadel_chatwheel_label_stop_urn"							"Урна у ворога"
-		"citadel_chatwheel_message_stop_urn"							"Вони мають урну!"
+		"citadel_chatwheel_message_stop_urn"							"У них є урна!"
 
 		"citadel_chatwheel_responding_to"						"Відповідь до:"	
 

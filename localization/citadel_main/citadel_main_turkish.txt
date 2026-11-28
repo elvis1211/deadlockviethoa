@@ -795,6 +795,8 @@
 
 		"Citadel_RankedSeason_EligibilityTitle"				"Dereceli oynamak için uygunluk gereksinimleri:"
 		"Citadel_RankedSeason_Eligibility_AccountWins:f"	"Standart maçlarda {d:current_account_wins} / {d:required_account_wins} galibiyet"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Wins:f"	"{d:required_hero_win_count} veya daha fazla Galibiyete sahip {d:current_unlocked_heroes} / {d:required_unlocked_heroes} kahraman"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Points:f"	"{d:required_hero_point_count} veya daha fazla Puana sahip {d:current_unlocked_heroes} / {d:required_unlocked_heroes} kahraman"
 		"Citadel_RankedSeason_Eligibility_NotEligible"		"Dereceli modu açmak için Standart maçlar oynayın"
 		"Citadel_RankedSeason_Eligibility_Eligible"			"Dereceli, \"Oyna\" menüsünde bulunabilir"
 
@@ -834,6 +836,9 @@
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroWins:f"	"Standart Mod'da, her biriyle en az {d:required_hero_wins} {required_hero_wins, plural, one {galibiyet} other {galibiyet}} alınmış {d:required_hero_unlocks} {required_hero_unlocks, plural, one {kahramanınız} other {kahramanınız}} olmalıdır."
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroPoints:f"	"{d:required_hero_points} {required_hero_points, plural, one {puana} other {puana}} sahip en az {d:required_hero_unlocks} {required_hero_unlocks, plural, one {kahramanınız} other {kahramanınız}} olmalıdır. Standart Mod'da alınan her galibiyet 2 puan değerinde, her mağlubiyet ise 1 puan değerindedir."
 		"Citadel_Ranked_Overview_Eligibility_Bullet2"				"Oyuncuların dereceli için yalnızca tekli veya ikili olarak kuyruğa girmelerine izin verilir. İkili partideki oyuncular, birbirlerinden en fazla 1 derece üstte veya altta olabilir. Ebedî oyuncuları yalnızca aralarında en fazla 3 alt derece fark olan diğer Ebedî oyuncularıyla kuyruğa girebilir."
+		"Citadel_Ranked_Overview_Eligibility_Bullet3"				"Eğer bir önceki dereceli sezonda rekabet etmediyseniz {d:required_solo_calibration_games} tekli belirleme maçı tamamlamalısınız. Belirleme sürecinden çıkabileceğiniz en yüksek derece: {g:citadel_packed_rank_name:max_calibration_rank}."
+
+
 		"Citadel_Ranked_Overview_PlayingMatches"		"Seviye Atlama"
 		"Citadel_Ranked_Overview_Playing_Bullet1"		"Her galibiyet veya mağlubiyette ortalama olarak +/- {d:ranked_point_gain} puan kazanır veya kaybedersiniz. Bu sayılar, eşleştirme sisteminin o oyundan beklentisine veya galibiyet serilerine bağlı olarak bir miktar değişiklik gösterebilir. Her maçın ardından Derece Puanı'nızın belirgin bir ilerleme çubuğuyla güncellendiğini görebilirsiniz."
 		"Citadel_Ranked_Overview_Playing_Bullet2:f"		"Yeni bir Dereceye veya Alt Dereceye yükseldiğinizde Düşme Koruması kalkanları kazanırsınız. Tam rozet Derecesi atlamalarında {d:main_rank_demotion_protection} {main_rank_demotion_protection, plural, one {kalkan} other {kalkan}}, atladığınız her Alt Derece için ise {d:sub_rank_demotion_protection} {sub_rank_demotion_protection, plural, one {kalkan} other {kalkan}} kazanırsınız. Düşme Koruması aktifken kaybederseniz normalde bir Derece düşecekken aynı Derecede kalırsınız. Bunun sonucunda bir kalkan harcanır. {g:citadel_packed_rank_name:last_demotion_protection_packed_rank} üzerindeki Derecelerde veya Alt Derecelerde Düşme Koruması kazanılamaz."
@@ -1243,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current}/{d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"Galibiyet"
+		"Citadel_RankedMatchStatus_Points"							"Puan"
+
 		"Citadel_ViewMatchID_Title"									"Maç ID'yi Göster"
 		"Citadel_ViewMatchID_Desc"									"Maç detaylarını görüntülemek için bir Maç ID girin"
 		"Citadel_ViewMatchID_Prompt"								"Maç ID"

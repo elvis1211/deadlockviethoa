@@ -222,7 +222,7 @@
 		"Steam_Citadel_Hideout_Training" 	"Тренується у сховку"
 		"Steam_Citadel_Hideout_Reminiscing"	"Згадує минуле у сховку"
 		"Steam_Citadel_Hideout_Lash"		"Думає про Батога у сховку"
-		"Steam_Citadel_Hideout_Cube"		"Мріє, щоб сховок був кубом"
+		"Steam_Citadel_Hideout_Cube"		"Мріє, щоб сховок був Кубом"
 		"Steam_Citadel_Hideout_Sulking"		"Ображається у сховку"
 		"Steam_Citadel_Hideout_Wyoming"		"Мріє про Вайомінґ у сховку"
 		"Steam_Citadel_Hideout_Pruno"		"Жене брагу в сховку"	

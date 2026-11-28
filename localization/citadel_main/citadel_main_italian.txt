@@ -1248,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current}/{d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"Vittorie"
+		"Citadel_RankedMatchStatus_Points"							"punti"
+
 		"Citadel_ViewMatchID_Title"									"ID partita"
 		"Citadel_ViewMatchID_Desc"									"Inserisci un ID partita per vedere i dettagli"
 		"Citadel_ViewMatchID_Prompt"								"ID della partita"
@@ -1757,7 +1759,7 @@
 		"Citadel_ReconnectPopup_Message"							"Vuoi riconnetterti?"
 		"Citadel_ReconnectPopup_Reconnect"							"Riconnettiti"
 		"Citadel_ReconnectPopup_Abandon"							"Abbandona"
-		"Citadel_ReconnectPopup_AbandonConfirm"						"Confermi di voler uscire dalla partita?"
+		"Citadel_ReconnectPopup_AbandonConfirm"						"Vuoi davvero uscire dalla partita?"
 		
 		"Citadel_Connection_GCUpdating"								"Aggiornamento della rete"
 		"Citadel_Connection_GCUpdating_Desc"						"In attesa di riconnettersi"
@@ -4435,7 +4437,7 @@
 		"menu_new_violator"							"Novità"
 		
 		
-		"Citadel_Exit_Game_Confirm"					"Confermi di voler uscire?"
+		"Citadel_Exit_Game_Confirm"					"Vuoi davvero uscire?"
 		"menu_exit"									"Esci da Deadlock"
 		"menu_exit_deadlock"						"ESCI DAL GIOCO"
 		"Citadel_Confirm_Discord"					"Vuoi creare il tuo invito su Discord? Questo invito sarà utilizzabile solo per 2 ore e non sarà possibile crearne un altro."
@@ -4744,7 +4746,7 @@
 		"MyRosterCreateParty"						"Crea gruppo!"
 		"MyRosterWaitForParty"						"In attesa dei membri del gruppo..."
 		"MyRosterExit"								"Esci dal roster"
-		"MyRosterExitRosterConfirm"					"Confermi di voler uscire dal roster? Questa operazione eliminerà il roster per l'intero gruppo."
+		"MyRosterExitRosterConfirm"					"Vuoi davvero uscire dal roster? Questa operazione eliminerà il roster per l'intero gruppo."
 		"MyRosterPartyHighSkillRangeTitle"			"Gruppo con grandi differenze di abilità"		
 		"MyRosterPartyHighSkillRangeNew"			"I membri del tuo gruppo hanno un'ampia gamma di abilità.<br><br>Di conseguenza, i giocatori meno abili della tua partita avranno più difficoltà del normale."
 		"PartyWarningPostGame"						"Partita tra gruppi con grandi differenze di abilità"

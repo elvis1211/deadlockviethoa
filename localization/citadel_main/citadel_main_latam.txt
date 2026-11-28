@@ -1248,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current} / {d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"Victorias"
+		"Citadel_RankedMatchStatus_Points"							"Puntos"
+
 		"Citadel_ViewMatchID_Title"									"Ver id. de la partida"
 		"Citadel_ViewMatchID_Desc"									"Ingresa el id. de una partida para ver los detalles"
 		"Citadel_ViewMatchID_Prompt"								"Id. de partida"

@@ -842,14 +842,14 @@
 		"Citadel_Ranked_Overview_PlayingMatches"		"Montée de niveau"
 		"Citadel_Ranked_Overview_Playing_Bullet1"		"Chaque victoire ou défaite vous accorde +/−{d:ranked_point_gain} points en moyenne. Ce montant peut varier légèrement en fonction des estimations que le système de matchmaking s'est préalablement fait de la partie, ou du nombre de victoires d'affilée. Après chaque partie, une barre de progression illustrera la mise à jour de vos points."
 		"Citadel_Ranked_Overview_Playing_Bullet2:f"		"Lorsque vous montez d'un grade ou d'un sous-grade, vous gagnez des boucliers qui vous protègent contre la relégation. Pour chaque montée d'un grade à un autre, vous gagnez {d:main_rank_demotion_protection} {main_rank_demotion_protection, plural, one {bouclier} other {boucliers}}, et pour chaque sous-grade, {d:sub_rank_demotion_protection} {sub_rank_demotion_protection, plural, one {bouclier} other {boucliers}}. Sous la protection antirelégation activée, si vous êtes sur le point de descendre d'un grade après une défaite, un bouclier sera consommé pour vous permettre de conserver votre grade actuel. La protection antirelégation n'est pas disponible pour les grades ou sous-grades au-dessus de {g:citadel_packed_rank_name:last_demotion_protection_packed_rank}."
-		"Citadel_Ranked_Overview_Playing_Bullet3"		"Pour passer d'un sous-grade au suivant, vous devez obtenir {d:sub_rank_progress_required} points (par ex. : {g:citadel_packed_rank_name:'62'} → {g:citadel_packed_rank_name:'63'}). Pour avancer d'un badge de grade complet au suivant, vous devrez obtenir {d:main_rank_progress_required} points (par ex. : {g:citadel_packed_rank_name:'56'} → {g:citadel_packed_rank_name:'61'})."
+		"Citadel_Ranked_Overview_Playing_Bullet3"		"Pour passer d'un sous-grade au suivant, vous devez obtenir {d:sub_rank_progress_required} points (par ex. : {g:citadel_packed_rank_name:'62'} → {g:citadel_packed_rank_name:'63'}). Pour avancer d'un grade complet au suivant, vous devrez obtenir {d:main_rank_progress_required} points (par ex. : {g:citadel_packed_rank_name:'56'} → {g:citadel_packed_rank_name:'61'})."
 		"Citadel_Ranked_Overview_Playing_Bullet4"		"Au grade le plus haut, la règle change légèrement. Vous continuez d'obtenir ou de perdre des points comme avant, cependant, les sous-grades ne sont plus calculés sur la base de quantités de points fixes. À la place, une fois par jour, les sous-grades sont assignés en fonction des centiles des joueurs et joueuses dans le grade {g:citadel_packed_rank_rank_name:'111'}."
 
 		"Citadel_Ranked_Overview_HeroSelection"			"Zone préparatoire"
 		"Citadel_Ranked_Overview_Hero_Bullet1"			"Une fois que vous aurez rejoint une partie en mode classé, vous aurez accès à un aperçu détaillé des grades de toutes les personnes dans la partie. Ensuite, vous entrerez dans la zone dite « préparatoire »."
 		"Citadel_Ranked_Overview_Hero_Bullet2"			"Vous pouvez décider de changer d'occultiste pour améliorer la composition de votre équipe ou intervertir votre choix de voie avec vos partenaires."
 
-		"Citadel_LeaderboardRankDesc"				"À partir du rang {g:citadel_packed_rank_name:leaderboard_packed_rank}, il n'est plus possible de gagner des badges en recevant un nombre fixe de points. Au lieu de cela, les joueurs et joueuses concernés obtiennent une place correspondant à leur nombre de points, puis un badge leur est attribué en fonction du centile qui leur correspond."
+		"Citadel_LeaderboardRankDesc"				"À partir du rang {g:citadel_packed_rank_name:leaderboard_packed_rank}, il n'est plus possible de gagner des insignes en recevant un nombre fixe de points. Au lieu de cela, les joueurs et joueuses concernés obtiennent une place correspondant à leur nombre de points, puis un insigne leur est attribué en fonction du centile qui leur correspond."
 
 		"Citadel_RankedSeasonName_BetaSeason1"		"Saison 1 (bêta)"
 		"Citadel_RankedSeasonName_BetaSeason2"		"Saison 2 (bêta)"
@@ -1248,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current}/{d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"Victoires"
+		"Citadel_RankedMatchStatus_Points"							"points"
+
 		"Citadel_ViewMatchID_Title"									"Voir l'ID de la partie"
 		"Citadel_ViewMatchID_Desc"									"Saisissez un ID de partie pour en voir les détails."
 		"Citadel_ViewMatchID_Prompt"								"ID de la partie"
@@ -1909,7 +1911,7 @@
 		"Citadel_PartySetMode_BrawlMemberInLowPri"				"Une personne de votre groupe ({g:citadel_persona:nl:account_id}) n'est pas autorisée à participer au mode Bagarre de rue, car elle est en basse priorité."
 		"Citadel_PartySetMode_RankedInCalibration"				"Une personne de votre groupe ({g:citadel_persona:nl:account_id}) est encore en phase de calibrage et ne peut pas participer au mode classé en groupe."
 		"Citadel_PartySetMode_RankedInvalidPartySize"			"Votre groupe est trop nombreux pour le mode classé. Seules deux personnes sont autorisées par groupe en mode classé."
-		"Citadel_PartySetMode_RankedPartySkillRangeInvalid"		"Les différences de grade au sein de votre groupe sont trop grandes pour vous permettre de jouer ensemble en mode classé."
+		"Citadel_PartySetMode_RankedPartySkillRangeInvalid"		"Les différences entre insignes au sein de votre groupe sont trop grandes pour vous permettre de jouer ensemble en mode classé."
 		"Citadel_PartySetMode_RankedMemberInLowPri"				"Une personne de votre groupe ({g:citadel_persona:nl:account_id}) n'est pas autorisée à jouer en mode classé, car elle est en basse priorité ou elle a reçu des bannissements."
 		"Citadel_PartySetMode_RankedMemberCurrentlyBanned"		"Une personne de votre groupe ({g:citadel_persona:nl:account_id}) n'est pas autorisée à jouer en mode classé, car elle a reçu un bannissement du matchmaking."
 
@@ -4594,7 +4596,7 @@
 		"Citadel_Profile_Skill_Rating_Tooltip"		"Grade : cliquez pour en savoir plus."
 		"Citadel_ranked_howitworks_title"			"Comment ça marche ?"
 		"Citadel_ranked_howitworks_desc"			"Tout le monde commence au grade temporaire « Obscurus » jusqu'à avoir disputé suffisamment de parties pour le calibrage.<br><br>Il existe onze grades différents, eux-mêmes divisés en niveau de I à <Panel class=\"starIcon\"></Panel>, pour une position plus précise au sein d'un grade.<br><br>Chaque occultiste obtient un poids de matchmaking pondéré par son grade général (tel qu'indiqué par les flèches).<br><br>Les occultistes que vous essaierez pour la première fois auront toujours un poids inférieur à votre grade général.<br><br>Le grade est mis à jour immédiatement après une partie.<br><br>Votre grade est confidentiel et n'est vu que par vous."
-		"Citadel_ranked_rankedmedals"				"Niveaux de badge :"
+		"Citadel_ranked_rankedmedals"				"Niveaux d'insigne :"
 		"Citadel_ranked_subranks_explainer"			"Niveau : I, II, III, IV, V, <Panel class=\"starIcon\"></Panel>"
 
 		"Citadel_GlobalLeaderboard_Title"			"Classements mondiaux"
@@ -4607,7 +4609,7 @@
 		"Citadel_GlobalLeaderboard_Error"			"Erreur lors du chargement des classements"
 		"Citadel_GlobalLeaderboard_Empty"			"Le classement sélectionné est actuellement vide"
 
-		"Citadel_ranked_explainer_note"				"L'apparence des badges sera révélée quand les premiers grades seront décernés le mardi 22 octobre."
+		"Citadel_ranked_explainer_note"				"L'apparence des insignes sera révélée quand les premiers grades seront décernés le mardi 22 octobre."
 
 		"Citadel_ranked_result_title"				"Grade"
 		"Citadel_ranked_result_rankup"				"Votre grade a augmenté"

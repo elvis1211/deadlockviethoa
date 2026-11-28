@@ -1248,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current} / {d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"Victorias"
+		"Citadel_RankedMatchStatus_Points"							"Puntos"
+
 		"Citadel_ViewMatchID_Title"									"Ver el id. de la partida"
 		"Citadel_ViewMatchID_Desc"									"Introduce el id. de una partida para ver sus detalles"
 		"Citadel_ViewMatchID_Prompt"								"Id. de la partida"
@@ -4623,6 +4625,8 @@
 		"Citadel_Ranked_NotEnoughHeroesUnlocked"	"No has desbloqueado suficientes héroes."
 		"Citadel_Ranked_InternalError"				"Error interno."
 		"Citadel_RankedSeason_ViewNote"				"Visible cuando termine la temporada"
+
+		"Citadel_RankedSeasonReward_Interact"		"{g:citadel_persona:nl:account_id} obtuvo el rango {g:citadel_packed_rank_name:packed_rank} durante la {s:season_name}."
 
 		// Old Rank Names
 		"Citadel_ranks_rank0"						"Oscuro⁠/⁠a"

@@ -1248,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current} / {d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"ชนะ"
+		"Citadel_RankedMatchStatus_Points"							"คะแนน"
+
 		"Citadel_ViewMatchID_Title"									"ดูไอดีแมตช์"
 		"Citadel_ViewMatchID_Desc"									"กรอกไอดีแมตช์เพื่อดูรายละเอียดแมตช์"
 		"Citadel_ViewMatchID_Prompt"								"ไอดีแมตช์"

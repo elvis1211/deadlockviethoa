@@ -795,6 +795,8 @@
 
 		"Citadel_RankedSeason_EligibilityTitle"				"랭크 매치 참여 자격:"
 		"Citadel_RankedSeason_Eligibility_AccountWins:f"	"일반 매치에서 {d:current_account_wins} / {d:required_account_wins} 승리"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Wins:f"	"{d:required_hero_win_count}승 이상 기록한 영웅: {d:current_unlocked_heroes} / {d:required_unlocked_heroes}"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Points:f"	"{d:required_hero_point_count} 포인트 이상 획득한 영웅: {d:current_unlocked_heroes} / {d:required_unlocked_heroes}"
 		"Citadel_RankedSeason_Eligibility_NotEligible"		"랭크 매치를 잠금 해제하려면 일반 매치를 플레이하세요."
 		"Citadel_RankedSeason_Eligibility_Eligible"			"랭크 매치는 플레이 메뉴에서 이용하실 수 있습니다."
 
@@ -834,6 +836,9 @@
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroWins:f"	"일반 매치에서 각각 {d:required_hero_wins}회 이상 승리한 영웅이 {d:required_hero_unlocks}명 이상 있어야 합니다."
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroPoints:f"	"각각 {d:required_hero_points}포인트 이상 획득한 영웅이 {d:required_hero_unlocks}명 이상 있어야 합니다. 일반 매치에서 승리하면 2 포인트, 패배하면 1 포인트를 획득합니다."
 		"Citadel_Ranked_Overview_Eligibility_Bullet2"				"랭크 매치에서 플레이어는 1인 또는 2인 파티로만 대기열에 들어갈 수 있습니다. 2인 파티의 두 플레이어는 서로 랭크 차이가 1단계 이내여야 합니다. 불멸자 플레이어는 서브랭크 차이가 3단계 이내인 다른 불멸자 플레이어와만 대기열에 들어갈 수 있습니다."
+		"Citadel_Ranked_Overview_Eligibility_Bullet3"				"이전 랭크 시즌에 참가하지 않았다면 솔로 랭크 측정 매치를 {d:required_solo_calibration_games}회 완료해야 합니다. 측정 완료 후 받을 수 있는 최고 랭크는 {g:citadel_packed_rank_name:max_calibration_rank}입니다."
+
+
 		"Citadel_Ranked_Overview_PlayingMatches"		"레벨 상승"
 		"Citadel_Ranked_Overview_Playing_Bullet1"		"승리/패배는 각각 평균적으로 +/- {d:ranked_point_gain} 포인트를 제공합니다. 이 수치는 매치메이킹 시스템이 예측한 유불리에 따라 조금 달라질 수 있으며, 연승으로도 달라질 수 있습니다. 랭크 포인트 변동은 매치가 끝날 때마다 진척도 막대를 통해 눈으로 확인할 수 있습니다."
 		"Citadel_Ranked_Overview_Playing_Bullet2:f"		"새로운 랭크 또는 서브랭크로 승급하면 강등 보호 방패를 획득합니다. 랭크 승급 시에는 {d:main_rank_demotion_protection}개, 서브랭크 승급 시에는 {d:sub_rank_demotion_protection}개의 방패를 획득합니다. 매치에서 패배해 랭크가 내려갈 상황이 되었을 때 강등 보호가 활성화되어 있다면, 방패 1개를 소모하고 현재 랭크를 유지합니다. {g:citadel_packed_rank_name:last_demotion_protection_packed_rank}보다 높은 랭크 또는 서브랭크에서는 강등 보호 방패가 제공되지 않습니다."
@@ -1243,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current} / {d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"승리"
+		"Citadel_RankedMatchStatus_Points"							"포인트"
+
 		"Citadel_ViewMatchID_Title"									"매치 ID로 검색"
 		"Citadel_ViewMatchID_Desc"									"매치 세부 정보를 보려면 매치 ID를 입력하세요."
 		"Citadel_ViewMatchID_Prompt"								"매치 ID"
@@ -4618,6 +4625,8 @@
 		"Citadel_Ranked_NotEnoughHeroesUnlocked"	"잠금 해제된 영웅이 부족합니다."
 		"Citadel_Ranked_InternalError"				"내부 오류"
 		"Citadel_RankedSeason_ViewNote"				"시즌 종료 시 확인 가능"
+
+		"Citadel_RankedSeasonReward_Interact"		"{g:citadel_persona:ni:account_id} 님이 {s:season_name}에서 {g:citadel_packed_rank_name:packed_rank} 랭크를 획득했습니다."
 
 		// Old Rank Names
 		"Citadel_ranks_rank0"						"사색가"

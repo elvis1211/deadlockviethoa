@@ -1213,7 +1213,9 @@
 		"Citadel_BannedWarning_Desc"								"Você terá menos chances de ver esse herói nesta partida."
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current}/{d:count_required}"
-		"Citadel_RankedMatchStatus_Wins"							"Vitórias"
+		"Citadel_RankedMatchStatus_Wins"							"vitórias"
+		"Citadel_RankedMatchStatus_Points"							"pontos"
+
 		"Citadel_ViewMatchID_Title"									"Ver detalhes de partida"
 		"Citadel_ViewMatchID_Desc"									"Informe o ID de uma partida para ver os seus detalhes."
 		"Citadel_ViewMatchID_Prompt"								"ID da partida"

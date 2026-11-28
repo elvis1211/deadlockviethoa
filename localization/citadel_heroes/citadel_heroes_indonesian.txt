@@ -4759,7 +4759,7 @@
 		
 		"ability_unicorn_luminousstrike"				"Belati Kemilau"
 		"ability_unicorn_luminousstrike_desc"			"Memanggil seberkas cahaya dari langit. Setelah durasi singkat, sinar akan terbentuk sepenuhnya, menyebabkan ledakan yang memberikan {g:citadel_inline_attribute:'SpiritDamage'} terhadap semua target di area tersebut.<br><br> Celeste akan menerima buff yang terakumulasi yang meningkatkan kerusakan spirit setiap kali mengenai hero musuh."
-		"ability_unicorn_luminousstrike_t3_desc"		"+{s:MagicIncreasePerStack}% Pembesaran Spirit dan +{s:FireRatePerStack}% Tingkat Tembakan Per Akumulasi"
+		"ability_unicorn_luminousstrike_t2_desc"		"{s:AbilityCooldown} dtk. Cooldown, +{s:ImpactDamage} Damage Benturan dan +{s:AbilityCastRange} m Jangkauan Skill"						"ability_unicorn_luminousstrike_t3_desc"		"+{s:MagicIncreasePerStack}% Pembesaran Spirit dan +{s:FireRatePerStack}% Tingkat Tembakan Per Akumulasi"
 		"ability_unicorn_luminousstrike/luminous_strike_dot_enemy"				"Serangan Gemilang Terbakar"
 		"ability_unicorn_luminousstrike/luminous_strike_buff"				"Belati Kemilau"
 
@@ -4834,6 +4834,7 @@
 		"ability_fencer_lunge_on_proc"		"Dari Aktivasi Akumulasi Maks.:"
 
 		"ability_fencer_riposte"	"Riposte"
+		"ability_fencer_riposte_desc" "Bersiap untuk <span class=\"highlight\">menangkis</span> serangan selanjutnya. Saat tangkisan sukses, untuk sementara waktu menjadi <span class=\"highlight\">kebal</span> dan menarget hero musuh untuk dash ke arah mereka, memberikan efek <span class=\"highlight\">lumpuh</span> dan <span class=\"highlight\">pelucutan senjata</span> kepada mereka, mencegah mereka melakukan <span class=\"highlight\">tangkisan</span>, dan mengurangi <span class=\"highlight\">Pertahanan Jarak Dekat</span> mereka.<br><br><span class=\"diminish\">Tekan {g:citadel_binding:'Ability2'} untuk memilih target.<br>Tidak terpicu terhadap damage pasukan atau netral.</span>"
 		"RiposteChannelTime_postvalue_label"	"Durasi Tangkisan"
 		"RiposteChannelTime_postfix"			" dtk."
 		"LungeCooldownReduction_prefix"			"-"
@@ -4853,6 +4854,7 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Riposte"
+		"ability_fencer_riposte_attack_desc"	"Melakukan dash cepat ke depan dan melumpuhkan musuh dan melucuti senjata mereka dengan kenop senjata sehingga mereka tidak bisa melakukan tangkisan."
 		"MeleeResistReductionDuration_label"			"Durasi Pengurangan Pertahanan Jarak Dekat"
 		"MeleeResistReductionDuration_postvalue_label"	"Durasi Debuff"
 		"MeleeResistReductionDuration_postfix"			" dtk."
@@ -4967,6 +4969,7 @@
 		"AllyDamageReduction_postfix"	"%"
 		"AllyDamageReduction_label" "Pengurangan Damage"
 		"ability_ratking_standard_bearer_desc" "Mengisi daya dan memunculkan Banner Ratannia, memberikan {g:citadel_inline_attribute:'MoveSpeed'} yang ditingkatkan kepada semua rekan tim terdekat, <span class=\"highlight\">kekebalan terhadap perlambatan</span>, dan <span class=\"highlight\">mengurangi damage yang diterima</span> saat berada di dekat banner."
+		"ability_ratking_standard_bearer_t1_desc" "+{s:BonusMoveSpeed} m Kecepatan Gerakan<br>{s:AbilityCooldown} dtk. Cooldown"
 		"ability_ratking_standard_bearer_t2_desc" "+{s:FlagDuration} Durasi Jejak <br>+{s:Radius} m Radius"
 		"ability_ratking_standard_bearer_t3_desc" "+{s:Damage} Damage dan +{s:AllyDamageReduction}% Pengurangan Damage"
 		

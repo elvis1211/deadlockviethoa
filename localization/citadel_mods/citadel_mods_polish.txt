@@ -565,7 +565,7 @@
 		"upgrade_aoe_root_active"		"Rzuć granatem <span class=\"highlight\">próżniowym</span> wciągającym wszystkich wrogów na mały obszar, nakładając <span class=\"highlight\">Spowalniający Urok</span>.<br><br><span class=\"diminish\">Rzuć alternatywnie, by wskazać jednostkę do obrania za cel.</span>"
 
 		//Curse
-		"upgrade_glitch_desc"					"Rzuca klątwę na wroga – <span class=\"highlight\">przerywając jego działania, uciszając, rozbrajając</span> i <span class=\"highlight\">uniemożliwiając mu użycie przedmiotów</span>. <span class=\"highlight\">Usuwa wszystkie premie ze zdolności innych niż ostateczne.</span>.<br><br>W tym czasie twoje własne <span class=\"highlight\">zadawane obrażenia</span> ulegają zmniejszeniu."
+		"upgrade_glitch_desc"					"Rzuca klątwę na wroga – <span class=\"highlight\">przerywając jego działania, uciszając, rozbrajając</span> i <span class=\"highlight\">uniemożliwiając mu użycie przedmiotów</span>. <span class=\"highlight\">Usuwa wszystkie premie ze zdolności innych niż ostateczne.</span><br><br>W tym czasie twoje własne <span class=\"highlight\">zadawane obrażenia</span> ulegają zmniejszeniu."
 		"modifier_glitch_debuff"				"Przeklęto!"
 		"modifier_glitch_self_penalty"			"Skutek uboczny klątwy"
 

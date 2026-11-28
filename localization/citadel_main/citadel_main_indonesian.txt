@@ -795,6 +795,8 @@
 
 		"Citadel_RankedSeason_EligibilityTitle"				"Persyaratan kelayakan untuk bermain Mode Rank:"
 		"Citadel_RankedSeason_Eligibility_AccountWins:f"	"{d:current_account_wins}/{d:required_account_wins} kemenangan dalam mode Standar"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Wins:f"	"{d:current_unlocked_heroes}/{d:required_unlocked_heroes} hero dengan {d:required_hero_win_count} Kemenangan atau lebih banyak"
+		"Citadel_RankedSeason_Eligibility_HeroUnlocks_Points:f"	"{d:current_unlocked_heroes}/{d:required_unlocked_heroes} hero dengan {d:required_hero_point_count} Poin atau lebih"
 		"Citadel_RankedSeason_Eligibility_NotEligible"		"Mainkan pertandingan Standar untuk membuka Mode Rank"
 		"Citadel_RankedSeason_Eligibility_Eligible"			"Mode Rank tersedia di Menu Main"
 
@@ -834,6 +836,9 @@
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroWins:f"	"Kamu harus memiliki paling tidak {d:required_hero_unlocks} hero dengan masing-masing {d:required_hero_wins} kemenangan dalam Mode Standar."
 		"Citadel_Ranked_Overview_Eligibility_Bullet1_HeroPoints:f"	"Kamu harus memiliki paling tidak {d:required_hero_unlocks} hero dengan masing-masing {d:required_hero_wins} kemenangan. Setiap kemengan di Mode Standar bernilai 2 poin dan kekalahan bernilai 1 poin."
 		"Citadel_Ranked_Overview_Eligibility_Bullet2"				"Pemain hanya diperbolehkan untuk mengantre di Mode Rank sebagai Solo atau Duo. Perbedaan ranking rekan dalam grup Duo hanya boleh maksimal satu ranking. Pemain Abadi hanya dapat mengantre dengan pemain Abadi lainnya, dan perbedaan ranking antar-rekan hanya boleh maksimal 3 sub-ranking."
+		"Citadel_Ranked_Overview_Eligibility_Bullet3"				"Jika kamu tidak bersaing di musim Mode Rank sebelumnya, kamu harus menyelesaikan {d:required_solo_calibration_games} pertandingan kalibrasi solo. Ranking tertinggi yang dapat kamu capai saat menyelesaikan kalibrasi adalah {g:citadel_packed_rank_name:max_calibration_rank}."
+
+
 		"Citadel_Ranked_Overview_PlayingMatches"		"Naik Level"
 		"Citadel_Ranked_Overview_Playing_Bullet1"		"Setiap kemenangan/kekalahan rata-rata akan memberimu +/- {d:ranked_point_gain} poin. Jumlah ini mungkin berbeda tergantung dari tujuan matchmaking pertandingan, atau dari kemenangan beruntun. Kamu akan melihat pembaruan Poin Ranking-mu dari bilah progres yang ditampilkan di setiap akhir pertandingan."
 		"Citadel_Ranked_Overview_Playing_Bullet2:f"		"Saat kamu dipromosikan ke Ranking atau Sub-ranking baru, kamu mendapatkan Pelindungan Penurunan Ranking. Kamu mendapatkan {d:main_rank_demotion_protection} perlindungan untuk kenaikan ranking penuh dan {d:sub_rank_demotion_protection} perlindungan untuk setiap kenaikan sub-ranking. Jika kamu kalah saat Pelindungan Penurunan Ranking aktif, dan seharusnya menyebabkan ranking-mu turun, ranking-mu akan tetap dipertahankan dan satu perlindungan akan terpakai. Perlindungan Penurunan Ranking tidak diberikan untuk Ranking atau Sub-ranking di atas {g:citadel_packed_rank_name:last_demotion_protection_packed_rank}."
@@ -846,7 +851,7 @@
 
 		"Citadel_LeaderboardRankDesc"				"Mulai dari ranking {g:citadel_packed_rank_name:leaderboard_packed_rank} dan seterusnya, sub-ranking tidak lagi diberikan berdasarkan jumlah poin ranking yang tetap. Sebagai gantinya, semua pemain yang memenuhi syarat diberi ranking berdasarkan poin ranking mereka dan kemudian menerima sub-ranking mereka berdasarkan persentase penempatan mereka."
 
-		"Citadel_RankedSeasonName_BetaSeason1"		"Beta Musim 1"
+		"Citadel_RankedSeasonName_BetaSeason1"		"Musim Beta 1"
 		"Citadel_RankedSeasonName_BetaSeason2"		"Musim Beta 2"
 
 		"Citadel_RankedProgress_CalibratedRank"		"Kalibrasi Selesai"
@@ -1243,6 +1248,8 @@
 
 		"Citadel_RankedMatchStatus_Counts"							"{d:count_current}/{d:count_required}"
 		"Citadel_RankedMatchStatus_Wins"							"Menang"
+		"Citadel_RankedMatchStatus_Points"							"Poin"
+
 		"Citadel_ViewMatchID_Title"									"Lihat ID Pertandingan"
 		"Citadel_ViewMatchID_Desc"									"Masukkan ID pertandingan untuk melihat rincian pertandingan"
 		"Citadel_ViewMatchID_Prompt"								"ID Pertandingan"
@@ -4619,6 +4626,8 @@
 		"Citadel_Ranked_InternalError"				"Eror Internal."
 		"Citadel_RankedSeason_ViewNote"				"Dapat dilihat saat musim berakhir"
 
+		"Citadel_RankedSeasonReward_Interact"		"{g:citadel_persona:nl:account_id} mencapai ranking {g:citadel_packed_rank_name:packed_rank} selama {s:season_name}."
+
 		// Old Rank Names
 		"Citadel_ranks_rank0"						"Amatir"
 		"Citadel_ranks_rank1"						"Pemula"
@@ -4628,7 +4637,7 @@
 		"Citadel_ranks_rank5"						"Ritualis"
 		"Citadel_ranks_rank6"						"Utusan"
 		"Citadel_ranks_rank7"						"Pengatur"
-		"Citadel_ranks_rank8"						"Bijaksana"
+		"Citadel_ranks_rank8"						"Peramal"
 		"Citadel_ranks_rank9"						"Bayangan"
 		"Citadel_ranks_rank10"						"Penguasa"
 		"Citadel_ranks_rank11"						"Abadi"
@@ -6078,7 +6087,7 @@
 		"map_district_canal"			"Kanal : "
 		"map_district_sunkenplaza"		"Plaza Bawah"
 
-		"map_district_building_base"			"Dasar"
+		"map_district_building_base"			"Markas"
 		"map_district_building_docks"			"Dermaga"
 		"map_district_building_times_square"	"Times Square"
 		"map_district_building_central_park"	"Central Park"
