@@ -884,7 +884,7 @@
 
 		//Shadow Weave
 		"upgrade_cloaking_device_active_desc"		"Trở nên <span class=\"highlight\">Tàng hình</span>. Mỗi khi bạn nhận sát thương khi đang tàng hình, bạn bị lộ diện trong thời gian ngắn."
-		"upgrade_cloaking_device_active_ambush_desc"	"<br>Tấn công hoặc dùng kỹ năng sẽ kết thúc tàng hình và bắt đầu một <span class=\"highlight\">phục kích</span>, tạm thời cho bạn <span class=\"highlight\">Tốc độ bắn</span>, <span class=\"highlight\">Sức mạnh phép thuật</span> và <span class=\"highlight\">Sát thương cận chiến</span> cộng thêm."
+		"upgrade_cloaking_device_active_ambush_desc"	"<br>Tấn công hoặc dùng kỹ năng sẽ kết thúc tàng hình và bắt đầu một <span class=\"highlight\">cuộc phục kích</span>, tạm thời tăng <span class=\"highlight\">sát thương vũ khí</span> và <span class=\"highlight\">sức mạnh phép thuật</span> của bạn."
 		"modifier_cloaking_device_active_stealth"		"Dệt bóng - Tàng hình"
 		"modifier_cloaking_device_active_ambush"		"Dệt bóng - Phục kích"
 		"AmbushBonusTechPower_prefix"					"+"

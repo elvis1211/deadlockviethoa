@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"La siguiente bala aplica una potente desventaja que reduce el daño, la curación y la velocidad de movimiento del enemigo. También inflige {g:citadel_inline_attribute:'BonusSpiritDamage'} en función de la vida actual del objetivo. <br><br>La bala es más grande y atraviesa a los objetivos."
-		"upgrade_cloak_of_opportunity_desc"		"Bloquea la próxima desventaja que aplique <span class=\"highlight\">bloqueo de movimiento, aturdimiento, encadenamiento, inmovilización o sueño</span> y te vuelves <span class=\"highlight\">imparable</span>. Además, obtienes una <span class=\"highlight\">barrera</span> y {g:citadel_inline_attribute:'MoveSpeed'} adicional."
+		"upgrade_cloak_of_opportunity_desc"		"Bloquea la próxima desventaja que aplique <span class=\"highlight\">bloqueo de movimiento, aturdimiento, encadenamiento, inmovilización, sueño o miedo</span> y te vuelves <span class=\"highlight\">imparable</span>. Además, obtienes una <span class=\"highlight\">barrera</span> y {g:citadel_inline_attribute:'MoveSpeed'} adicional."
 		"upgrade_runed_gauntlets_desc"			"Cada vez que asestas un golpe cuerpo a cuerpo pesado, se reducen los tiempos de recarga actuales."
 		"upgrade_runed_gauntlets_parry_desc"		"Ignora los contrataques."
 		"upgrade_electric_slippers_desc"		"Al deslizarte, esquivas las balas, aumenta tu cadencia de tiro e infliges daño a los enemigos que te rodean. <span class=\"diminish\"><br><br>El tiempo de recarga es por objetivo.</span>"

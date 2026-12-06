@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Twój następny nabój nakłada potężne osłabienie zmniejszające zadawane przez wroga obrażenia, leczenie i szybkość ruchu. Zadaje również {g:citadel_inline_attribute:'BonusSpiritDamage'} pkt. obrażeń na podstawie aktualnego poziomu zdrowia celu.<br><br>Nabój jest większy i przebija cele."
-		"upgrade_cloak_of_opportunity_desc"		"Zablokuj kolejne osłabienie, które nałożyłoby <span class=\"highlight\">blokadę ruchu, ogłuszenie, skucie, unieruchomienie lub sen</span> i stań się <span class=\"highlight\">nie do powstrzymania</span>. Zyskaj również <span class=\"highlight\">barierę</span> oraz {g:citadel_inline_attribute:'BonusMoveSpeed'}."
+		"upgrade_cloak_of_opportunity_desc"		"Zablokuj kolejne osłabienie, które nałożyłoby <span class=\"highlight\">blokadę ruchu, ogłuszenie, skucie, unieruchomienie, sen lub przerażenie</span> i stań się <span class=\"highlight\">nie do powstrzymania</span>. Zyskaj również <span class=\"highlight\">barierę</span> oraz {g:citadel_inline_attribute:'BonusMoveSpeed'}."
 		"upgrade_runed_gauntlets_desc"			"Za każdym razem, gdy trafisz mocnym atakiem wręcz, twoje czasy odnowienia zostają skrócone."
 		"upgrade_runed_gauntlets_parry_desc"		"Przebija się przez parowanie."
 		"upgrade_electric_slippers_desc"		"Podczas ślizgu unikasz nabojów, masz zwiększoną szybkostrzelność i zadajesz obrażenia wrogom wokół siebie. <span class=\"diminish\"><br><br>Czas odnowienia jest osobny dla każdego celu.</span>"

@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "적군을 추적해 날아가는 카드를 던집니다."
 		"citadel_ability_card_toss_desc" "무기 피해를 입혀 무작위 무늬의 카드를 소환합니다. 카드를 던지면 피해를 입히고 무늬에 따라 각기 다른 효과를 적용합니다. 던져진 카드는 적군이나 조준선이 가리키는 위치로 날아갑니다. <br><br><span class=\"diminish\">대체 시전으로 첫 번째 카드를 던질 수 있습니다.</span>"
 		"citadel_ability_card_toss_t2_desc" "피해 +{s:Damage} 및 마력 배수 증가"
-		"citadel_ability_card_toss_t3_desc" "모든 무늬 개선 및 <span class=\"highlight\">조커</span> 등장 확률 증가"
+		"citadel_ability_card_toss_t3_desc" "모든 카드 무늬 효과 강화 및 <span class=\"highlight\">조커</span> 등장 확률 증가<br>+{s:CardResourceGenPctScale}% 카드 충전 속도"
 		"CardResourceGenPctScale_label"				"카드 충전 속도"
 		"CardResourceGenPctScale_postvalue_label"				"카드 충전 속도"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1150,6 +1150,7 @@
 		"ability_warden_high_alert"				"투지"
 		"ability_warden_high_alert_quip"			"방벽과 이동 속도를 얻습니다."
 		"ability_warden_high_alert_desc"			"<span class=\"highlight\">방벽</span>과 <span class=\"highlight\">보너스 이동 속도</span>를 얻습니다."
+		"ability_warden_high_alert_t1_desc"		"이동 속도 <span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> 및 방벽 <span class=\"highlight\">+{s:CombatBarrier}</span> 증가"
 		"ability_warden_high_alert_t2_desc"		"쿨다운 {s:AbilityCooldown}초 감소 및 지속 시간 +{s:AbilityDuration}초 증가"
 		"ability_warden_high_alert_t3_desc"		"약화 저항 <span class=\"highlight\">+{s:StatusResistancePercent}%</span> 및 방벽 배수 증가"
 
@@ -1177,7 +1178,7 @@
 		"ability_warden_riot_protocol"			"최후의 저항"
 		"ability_warden_riot_protocol_quip"		"적군의 체력을 흡수하는 파동을 방출합니다."
 		"ability_warden_riot_protocol_desc"		"{s:AbilityCastDelay}초 충전 후 적군에게 <span class=\"highlight\">피해를 입히고</span> 입힌 피해의 일정 비율로 <span class=\"highlight\">자신을 치유하는 파동을 방출</span>합니다.<br>능력 집중 시간 동안 <span class=\"highlight\">총탄 및 마법 저항</span>이 대폭 증가합니다. <br><br><span class=\"small_diminish\">최후의 저항이 활성화된 동안 공포에 면역이 됩니다.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "초당 피해 +{s:PulseDPS}<br>쿨다운 {s:AbilityCooldown}초"
+		"ability_warden_riot_protocol_t2_desc"  "초당 피해 +{s:PulseDPS}<br>쿨다운 {s:AbilityCooldown}초 감소<br>영웅 체력 흡수 +{s:HealthStealPctHero}%"
 		"ability_warden_riot_protocol_t3_desc"  "지속 시간 +{s:AbilityDuration}초<br>능력 집중 중 절대 저항 및 저항 +{s:BulletResist}%"
 		"modifier_warden_riot_protocol"			"최후의 저항"
 		"modifier_warden_riot_protocol_enemy_debuff"	"둔화"
@@ -1421,7 +1422,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"극지 광선"
 		"ability_icebeam_quip"				"적군의 이동 속도가 점차 느려집니다."
-		"ability_icebeam_desc"				"전방에 얼어붙을 정도로 차가운 에너지를 발사하여 <span class=\"highlight\">대상에 피해</span>를 입히고 <span class=\"highlight\">이동 속도와 연사 속도를 점차적으로 둔화</span>시킵니다. 대상이 광선을 오래 맞을수록 둔화 효과가 증가합니다. 극지 광선을 발사하는 동안에는 자신의 이동 속도가 감소합니다. 광선으로도 영혼을 획득할 수 있습니다."
+		"ability_icebeam_desc"				"전방에 얼어붙을 정도로 차가운 에너지를 발사하여 <span class=\"highlight\">대상에 피해</span>를 입히고 <span class=\"highlight\">이동 속도와 연사 속도를 점차적으로 둔화</span>시킵니다. 대상이 광선을 오래 맞을수록 피해량과 둔화 효과가 증가합니다. 극지 광선을 발사하는 동안에는 자신의 이동 속도가 감소합니다. 광선으로도 영혼을 획득할 수 있습니다."
 		"ability_icebeam_t1_desc"			"대상의 발사 속도 및 이동 속도 <span class=\"highlight\">-{s:MaxSlowPercent}%</span> 감소"
 		"ability_icebeam_t2_desc"			"초당 피해 <span class=\"highlight\">+{s:DPS}</span> 및 마력 배수 증가"
 		"ability_icebeam_t3_desc"			"쿨다운 <span class=\"highlight\">{s:AbilityCooldown}초</span> 감소 및 광선을 맞은 적군의 반경 {s:BeamSplit}m 내에 있는 다른 적군에게 <span class=\"highlight\">극지 광선이 추가로 {s:BeamSplitCount}번</span> 튕김."
@@ -2298,9 +2299,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"돌격 대시"
 		"modifier_shiv_dash_heal_reduction"		"돌격 대시 치유 약화"
 		"BurstFireOnHeroHit_postfix"				"초"
-		"citadel_ability_shiv_dash_t2_desc"		"마법 저항 <span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>대시 거리 <span class=\"highlight\">+{s:DashRange}m</span> 증가"
+		"citadel_ability_shiv_dash_t2_desc"		"충돌 피해 <span class=\"highlight\">+{s:ImpactDamage}</span> 증가<br>대시 거리 <span class=\"highlight\">+{s:DashRange}m</span> 증가"
 
-		"citadel_ability_shiv_dash_t3_desc"		"충돌 피해 <span class=\"highlight\">+{s:ImpactDamage}</span> 증가<br>적중한 영웅 하나당 쿨다운 <span class=\"highlight\">-{s:CooldownReductionOnHit}초</span> 감소"
+		"citadel_ability_shiv_dash_t3_desc"		"마법 저항 <span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>적중한 영웅 하나당 쿨다운 <span class=\"highlight\">-{s:CooldownReductionOnHit}초</span> 감소"
 
 
 		"citadel_ability_shiv_defer_damage"		"유혈"
@@ -2477,7 +2478,7 @@
 
 		"mirage_teleport"		"여행자"
 		"mirage_teleport_quip"	"아군 또는 적군 영웅의 위치로 순간이동합니다."
-		"mirage_teleport_desc"	"미니맵에서 위치를 지정합니다. 잠시 후 해당 위치로 <span class=\"highlight\">순간이동</span>합니다. 대기 중 피해를 입거나 기절, 이동 불가, 수면 상태가 되거나 이동 능력 사용이 차단되면 순간이동이 중단됩니다.<br><br>순간이동 후 <span class=\"highlight\">방벽</span>을 얻습니다."
+		"mirage_teleport_desc"	"미니맵에서 위치를 지정합니다. 잠시 후 해당 위치로 <span class=\"highlight\">순간이동</span>합니다. 대기 중 피해를 입거나 기절, 이동 불가, 수면 상태가 되거나 이동 능력 사용이 차단되면 순간이동이 중단됩니다.<br><br>순간이동 후 <span class=\"highlight\">방벽</span>을 얻습니다.<br><br>{g:citadel_binding:'AltCast'} 키를 누르면 아군 기지의 치유 구역을 대상으로 지정합니다."
 		"MirageTeleportMoveSpeed_conditional"	"순간이동 이후"
 		"mirage_teleport_movespeed"		"여행자 - 보너스 이동 속도"
 		"mirage_teleport_t1_desc"	"이동 속도 +{s:BonusMoveSpeed}m 및 연사 속도 +{s:BonusFireRate}% 증가"
@@ -2551,7 +2552,7 @@
 		"citadel_ability_tengu_stone_form"			"석화"
 		"citadel_ability_tengu_stone_form_quip"		"파괴되지 않는 돌로 변하여 근처 적군을 기절시킵니다."
 		"citadel_ability_tengu_stone_form_desc"		"<span class=\"highlight\">파괴되지 않는 돌</span>로 변하여 지면을 강타합니다. 근처 적군을 <span class=\"highlight\">기절시키고 피해</span>를 입힙니다. 최대 체력의 일정 비율만큼 치유됩니다."
-		"citadel_ability_tengu_stone_form_t3_desc"	"기절 지속 시간 <span class=\"highlight\">+{s:StunDuration}초</span> 및 피해 마력 배수 증가"
+		"citadel_ability_tengu_stone_form_t3_desc"	"쿨다운 <span class=\"highlight\">{s:AbilityCooldown}초</span> 감소 및 피해 마력 배수 증가"
 		"MaxHealthRegen_label"						"최대 체력 치유"
 		"MaxHealthRegen_postvalue_label"						"최대 체력 치유"
 		"MaxHealthRegen_postfix"					"%"
@@ -2585,8 +2586,8 @@
 		"citadel_ability_tengu_airlift"				"공중 투하"
 		"citadel_ability_tengu_airlift_quip"		"공중에서 공격합니다! 비행하며 적군 위로 아군을 낙하시킵니다."
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">아군을 잡아 들고</span> 아군과 함께 <span class=\"highlight\">비행</span>합니다. 아군을 낙하시키면 {g:citadel_inline_attribute:'SpiritDamage'}를 입히는 폭발을 일으킵니다. 비행 종료 시 자신과 아군이 입히는 피해가 증가합니다. <span class=\"diminish\"><br><br>아군에게 사용 시 쿨다운이 {s:CooldownReductionPctOnOthers}% 감소합니다.<br>피해를 입으면 능력 사용이 잠시 중단됩니다.<br>공중에 떠 있는 동안, 아군은 공격할 수 없으며 {s:AllyOutgoingDamagePercent}%의 피해만 입힙니다.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"비행 종료 시: {s:hero_name}와 아군에게 마력에 비례하는 방벽 <span class=\"highlight\">{s:AirDropBulletShield}</span> 부여"
-		"citadel_ability_tengu_airlift_t2_desc"		"적군 적중 시 <span class=\"highlight\">{s:AirDropDebuffDuration}초</span> 동안 둔화 <span class=\"highlight\">+{s:SlowPercent}%</span>"
+		"citadel_ability_tengu_airlift_t1_desc"		"적군 적중 시 <span class=\"highlight\">{s:AirDropDebuffDuration}초</span> 동안 둔화 <span class=\"highlight\">+{s:SlowPercent}%</span>"
+		"citadel_ability_tengu_airlift_t2_desc"		"비행 종료 시: {s:hero_name}와 아군에게 마력에 비례하는 방벽 <span class=\"highlight\">{s:AirDropBulletShield}</span> 부여"
 		"citadel_ability_tengu_airlift_t3_desc"		"적군 적중 시 <span class=\"highlight\">{s:AirDropSilenceDuration}초</span> 동안 <span class=\"highlight\">침묵</span> 적용<br>피해와 방벽 배수 증가"
 		"modifier_airlift_ally"						"공중 투하"
 
@@ -3738,7 +3739,7 @@
 		"ability_vampirebat_lovebites_desc" "총탄이 추가 {g:citadel_inline_attribute:'SpiritDamage'}를 입힙니다. 능력으로 피해를 입히면 잔인한 <span class=\"highlight\">고통</span>이 중첩되며, 폭발적인 {g:citadel_inline_attribute:'BonusSpiritDamage'}를 입힙니다. <br><br><span class=\"diminish\">사랑의 고통은 대상마다 별도의 쿨다운이 적용됩니다.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "사랑의 고통"
 		"ability_vampirebat_lovebites_t1_desc" "발동 시: {s:SlowDuration}초 동안 <span class=\"highlight\">+{s:SlowPercent}%</span> 둔화 적용"
-		"ability_vampirebat_lovebites_t2_desc" "총탄당 마법 피해 <span class=\"highlight\">+{s:MagicDamagePerBullet}</span> 및 보너스 피해 <span class=\"highlight\">+{s:BonusDamage}</span> 증가"
+		"ability_vampirebat_lovebites_t2_desc" "총탄당 마법 피해 <span class=\"highlight\">+{s:MagicDamagePerBullet}</span> 증가<br>보너스 피해 <span class=\"highlight\">+{s:BonusDamage}</span> 및 마력 배수 증가"
 		"ability_vampirebat_lovebites_t3_desc" "쿨다운 <span class=\"highlight\">{s:PerTargetCooldown}초</span> 감소<br>발동 시: {s:BuffDuration}초 동안 연사 속도 <span class=\"highlight\">+{s:BonusFireRate}%</span> 증가"
 
 		"vampirebat_lovebites" "사랑의 고통"
@@ -4833,7 +4834,7 @@
 		"ability_fencer_lunge_on_proc"		"최대 중첩 시 발동"
 
 		"ability_fencer_riposte"	"반격"
-		"ability_fencer_riposte_desc" "다음 공격을 <span class=\"highlight\">튕겨낼</span> 준비를 합니다. 튕겨내기에 성공하면 잠시 동안 <span class=\"highlight\">무적</span> 상태가 되며, 적군 영웅을 지정해 대상에게 돌진합니다. 해당 적군 영웅은 <span class=\"highlight\">이동 불가</span> 및 <span class=\"highlight\">무장 해제</span> 상태가 되고 <span class=\"highlight\">방어</span>할 수 없으며 <span class=\"highlight\">근거리 공격 저항</span>이 감소합니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'} 키를 눌러 대상을 선택합니다.<br>트루퍼 및 중립 유닛의 피해에는 발동하지 않습니다.</span>"
+		"ability_fencer_riposte_desc" "받는 모든 <span class=\"highlight\">능력</span> 피해와 <span class=\"highlight\">근거리 공격</span> 피해를 <span class=\"highlight\">튕겨낼</span> 준비를 합니다. 튕겨내기에 성공하면 잠시 동안 <span class=\"highlight\">무적</span> 상태가 되며, 해당 공격을 가한 적군 영웅에게 대시할 수 있습니다. 대상에게 적중하면 {g:citadel_inline_attribute:'SpiritDamage'}를 입히고 대상을 밀쳐내며, {g:citadel_inline_attribute:'Slow'} 효과를 적용하고 <span class=\"highlight\">활력 사용</span>을 차단합니다.<br><br>튕겨내기 상태에서는 <span class=\"highlight\">총탄</span>을 공격자에게 반사합니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'} 키를 눌러 반격합니다.<br>반사한 총탄으로는 반격이 발동하지 않습니다.</span>"
 		"RiposteChannelTime_postvalue_label"	"튕겨내기 지속 시간"
 		"RiposteChannelTime_postfix"			"초"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4853,11 +4854,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"반격"
-		"ability_fencer_riposte_attack_desc"	"전방으로 빠르게 대시하여 무기 손잡이 끝으로 적군을 가격해 이동 불가 및 무장 해제 상태로 만들고, 방어하지 못하게 합니다."
+		"ability_fencer_riposte_attack_desc"	"튕겨낸 공격을 가한 적군 영웅 중 지정한 대상에게 빠르게 대시하여 무기 손잡이 끝으로 가격해 피해를 입히고, 대상을 밀쳐내며 둔화시키고 활력 사용을 차단합니다."
 		"MeleeResistReductionDuration_label"			"근거리 공격 저항 감소 지속 시간"
 		"MeleeResistReductionDuration_postvalue_label"	"약화 지속 시간"
 		"MeleeResistReductionDuration_postfix"			"초"
-		"ability_fencer_riposte_t2_desc"	"근거리 공격 저항 <span class=\"highlight\">{s:MeleeResistReduction}%</span> 감소 및 이동 불가 지속 시간 <span class=\"highlight\">+{s:ImmobilizeDuration}초</span> 증가"
+		"ability_fencer_riposte_t2_desc"	"피해 <span class=\"highlight\">+{s:Damage}</span> 증가<br>약화 지속 시간 <span class=\"highlight\">+{s:SlowDuration}초</span> 증가"
 		"ability_fencer_riposte_t3_desc"	"{s:TargetLifestealDuration}초 동안 반격 대상을 상대로 총탄, 마법, 근거리 공격 체력 흡수 <span class=\"highlight\">{s:TargetLifesteal}%</span> 획득"
 		"modifier_fencer_riposte_target_lifesteal"		"체력 흡수의 대상"
 		"TargetLifesteal_label"				"대상을 상대로 총탄, 마법 체력 흡수"
@@ -5027,7 +5028,7 @@
 
 		"ability_baba_bench_run"			"키다리 할머니"
 		"ability_baba_bench_run_quip"	"키다리 할머니: 높이 뛰어오르고 마력이 깃든 다리로 주변의 적군을 걷어찹니다."
-		"ability_baba_bench_run_desc"	"벤치 다리가 길어져 {g:citadel_inline_attribute:'BonusMoveSpeed'}를 얻고 더 높이 점프할 수 있습니다. <span class=\"highlight\">약화 효과 저항</span>과 <span class=\"highlight\">근거리 공격 저항</span>이 증가합니다.<br><br><span class=\"diminish\">약한 근거리 공격:</span> 적군을 밀쳐내는 <span class=\"highlight\">발차기</span>를 합니다.<br><span class=\"diminish\">강한 근거리 공격:</span> 지면을 <span class=\"highlight\">내려찍어</span> {g:citadel_inline_attribute:'KnockUp'} 및 {g:citadel_inline_attribute:'Slow'} 효과를 적용하고 {g:citadel_inline_attribute:'SpiritDamage'}를 입힙니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'} 키를 길게 눌러 힘을 모으고, 키에서 손을 떼면 높이 점프합니다.</span>"
+		"ability_baba_bench_run_desc"	"벤치 다리가 길어져 {g:citadel_inline_attribute:'BonusMoveSpeed'}를 얻고 더 높이 점프할 수 있습니다. <span class=\"highlight\">약화 효과 저항</span>과 <span class=\"highlight\">근거리 공격 저항</span>이 증가합니다.<br><br><span class=\"diminish\">약한 근거리 공격:</span> 적군을 밀쳐내며 {g:citadel_inline_attribute:'SpiritDamage'}를 입히는 <span class=\"highlight\">발차기</span>를 합니다.<br><span class=\"diminish\">강한 근거리 공격:</span> 지면을 <span class=\"highlight\">내려찍어</span> {g:citadel_inline_attribute:'KnockUp'} 및 {g:citadel_inline_attribute:'Slow'} 효과를 적용하고 {g:citadel_inline_attribute:'SpiritDamage'}를 입힙니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'} 키를 길게 눌러 힘을 모으고, 키에서 손을 떼면 높이 점프합니다.</span>"
 		"ability_baba_bench_run_t1_desc"	"이동 속도 +{s:BonusMoveSpeed}m 증가"
 		"ability_baba_bench_run_t2_desc"	"쿨다운 {s:AbilityCooldown}초 감소"
 		"ability_baba_bench_run_t3_desc"	"저항 +{s:MeleeResist}% 증가<br>근거리 공격 체력 흡수 +{s:MeleeLifesteal}% 증가"
@@ -5379,7 +5380,7 @@
 		"ability_artist_homingbrush/active" "살아있는 잉크"
 		"ability_artist_homingbrush_t2_desc" "강화 시: {s:StackDuration}초 동안 연사 속도 +{s:BonusFireRatePerStack}% 증가, 최대 {s:MaxStacks}회 중첩"
 		"ability_artist_homingbrush_t1_desc" "쿨다운 {s:AbilityCooldown}초 감소<br>최대 그리기 거리 +{s:MaxDrawDistance}m 증가"
-		"ability_artist_homingbrush_t3_desc" "적중당 쿨다운 감소 +{s:CooldownReductionPerHit}초<br>배수 증가"
+		"ability_artist_homingbrush_t3_desc" "총탄 피해 +{s:BulletDamageMultiplier}% 증가<br>적중당 쿨다운 +{s:CooldownReductionPerHit}초 감소<br>마법 피해 마력 배수 증가"
 		
 		"MaxDrawDistance_label" "최대 그리기 거리"
 		"MaxDrawDistance_postvalue_label" "최대 그리기 거리"
@@ -5684,6 +5685,10 @@
 		
 		"citadel_weapon_bebop_set"				"겸허의 광선"
 		"citadel_weapon_bebop_set_desc"		"총탄 대신 광선을 연속적으로 발사합니다."
+		"citadel_weapon_shiv_set_alt_desc"		"탄약을 추가로 소모하여 강력한 산탄을 발사합니다."
+		"citadel_weapon_yamato_set_alt_desc"	"탄약을 추가로 소모하여 폭발성 다트를 발사합니다."
+		"citadel_weapon_viscous_set_alt_desc"	"탄약을 추가로 소모하여 충돌 시 폭발하는 끈적이 공을 던집니다."
+		"citadel_weapon_deadpack_set_alt_desc"	"발사 버튼을 길게 눌러 강력한 단발 사격을 충전합니다."
 
 		"citadel_weapon_nano_set"				"달콤한 거짓말"
 		"citadel_weapon_dynamo_set"			"보니건"

@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Vlastníkova příští střela aplikuje silný debuff, který redukuje odchozí poškození cíle, jeho léčení a jeho rychlost pohybu. Střela také udělí {g:citadel_inline_attribute:'BonusSpiritDamage'} odvíjející se od momentálního zdraví cíle.<br><br>Střela je větší a může prolétnout skrze nepřátele."
-		"upgrade_cloak_of_opportunity_desc"		"Vyblokuje příští debuff, který by na vlastníka aplikoval <span class=\"highlight\">uzamčení pohybu, omráčení, přivázání, znehybnění nebo uspání</span> a učiní vlastníka <span class=\"highlight\">nezastavitelným</span>. Vlastník získá také <span class=\"highlight\">bariéru</span> a bonus k {g:citadel_inline_attribute:'MoveSpeed'}."
+		"upgrade_cloak_of_opportunity_desc"		"Vyblokuje příští debuff, který by na vlastníka aplikoval <span class=\"highlight\">uzamčení pohybu, omráčení, přivázání, znehybnění, uspání nebo vystrašení</span> a učiní vlastníka <span class=\"highlight\">nezastavitelným</span>. Vlastník získá také <span class=\"highlight\">bariéru</span> a bonus k {g:citadel_inline_attribute:'MoveSpeed'}."
 		"upgrade_runed_gauntlets_desc"			"Kdykoli vlastník zasáhne nepřítele silným úderem, dojde k redukci jeho aktivních dob obnovení."
 		"upgrade_runed_gauntlets_parry_desc"		"Vlastníkovy údery projdou přes vykrytí."
 		"upgrade_electric_slippers_desc"		"Vlastník získá při skluzu bonus k balistickému úhybu, bonus k rychlosti střelby a udělí poškození nepřátelům kolem sebe. <span class=\"diminish\"><br><br>Doba obnovení je za cíl.</span>"

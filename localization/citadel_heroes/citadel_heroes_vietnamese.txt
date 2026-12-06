@@ -372,7 +372,7 @@
 		"citadel_ability_card_toss_quip" "Ném các lá bài tự dẫn"
 		"citadel_ability_card_toss_desc" "Gây sát thương vũ khí để triệu hồi các lá bài thuộc một chất ngẫu nhiên. Mỗi lá bài có thể được ném đi, gây sát thương và áp một hiệu ứng khác nhau tùy theo chất của nó. Các lá bài được ném sẽ bay về phía kẻ địch hoặc điểm dưới tâm ngắm của bạn. <br><br><span class=\"diminish\">Dùng phím phụ để ném lá bài đầu tiên</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} Sát thương và hệ số tăng theo phép thuật được cải thiện"
-		"citadel_ability_card_toss_t3_desc" "Mọi chất đều được cải thiện và tỉ lệ ra <span class=\"highlight\">Joker</span> cao hơn"
+		"citadel_ability_card_toss_t3_desc" "Mọi chất đều được cải thiện và tỉ lệ ra <span class=\"highlight\">Joker</span> cao hơn<br>+{s:CardResourceGenPctScale}% Tốc độ triệu hồi bài"
 		"CardResourceGenPctScale_label"				"Tốc độ triệu hồi bài"
 		"CardResourceGenPctScale_postvalue_label"				"Tốc độ triệu hồi bài"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -786,7 +786,7 @@
 		"ability_fire_bomb_quip"		"Làm choáng mọi kẻ địch ở gần sau một khoảng trễ ngắn"
 		"ability_fire_bomb_desc"		"Biến thành một quả bom sống, gây {g:citadel_inline_attribute:'SpiritDamage'} và gây {g:citadel_inline_attribute:'Stun'} lên mọi kẻ địch ở gần sau một khoảng trễ.<br><br><span class=\"diminish\">Một khi đã thi triển, Bùng cháy chấn động không thể bị ngắt.</span>"
 		"ability_fire_bomb_t2_desc"		"Thời gian hồi chiêu <span class=\"highlight\">{s:AbilityCooldown}s</span> và <span class=\"highlight\">+{s:LifeStealPercentOnHit}%</span> Hút máu từ vụ nổ"
-		"ability_fire_bomb_t3_desc"		"<span class=\"highlight\">+{s:StunDuration}s</span> Thời gian choáng và <span class=\"highlight\">+{s:Radius}m</span> Bán kính"
+		"ability_fire_bomb_t3_desc"		"<span class=\"highlight\">+{s:StunDuration}s</span> Thời gian choáng và <span class=\"highlight\">+{s:Radius}m</span> Bán kính<br>Tăng hệ số sức mạnh phép thuật"
 		//"ability_fire_bomb/modifier_progressbar"		"Harnessing Power"
 
 		"BurnDPS_label"					"DPS thiêu đốt"
@@ -1158,6 +1158,7 @@
 		"ability_warden_high_alert"				"Ý chí"
 		"ability_warden_high_alert_quip"			"Nhận một Lá chắn và tốc độ di chuyển"
 		"ability_warden_high_alert_desc"			"Nhận một <span class=\"highlight\">Lá chắn</span> và <span class=\"highlight\">tốc độ di chuyển cộng thêm</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> Tốc độ di chuyển và <span class=\"highlight\">+{s:CombatBarrier}</span> Lá chắn"
 		"ability_warden_high_alert_t2_desc"		"Thời gian hồi chiêu {s:AbilityCooldown}s và +{s:AbilityDuration}s Thời gian"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent}%</span> Kháng hiệu ứng tiêu cực và hệ số tăng của Lá chắn được cải thiện"
 
@@ -1185,7 +1186,7 @@
 		"ability_warden_riot_protocol"			"Tử thủ"
 		"ability_warden_riot_protocol_quip"		"Phát ra các xung hút máu từ kẻ địch"
 		"ability_warden_riot_protocol_desc"		"Sau khi tích năng lượng trong {s:AbilityCastDelay}s, <span class=\"highlight\">phát ra các xung gây sát thương cho kẻ địch và hồi máu cho bạn</span> dựa trên sát thương gây ra. <br>Khi đang niệm Tử thủ, bạn có <span class=\"highlight\">kháng đạn và kháng phép thuật</span> tăng mạnh.<br><br><span class=\"small_diminish\">Miễn nhiễm sợ hãi khi Tử thủ đang kích hoạt.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} DPS<br>Thời gian hồi chiêu {s:AbilityCooldown}s"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} DPS<br>Thời gian hồi chiêu {s:AbilityCooldown}s<br>+{s:HealthStealPctHero}% Hút máu từ tướng"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration}s Thời gian<br>Không thể cản phá và +{s:BulletResist}%  Kháng khi đang niệm"
 		"modifier_warden_riot_protocol"			"Tử thủ"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Bị làm chậm"
@@ -1429,7 +1430,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"Tia băng cực"
 		"ability_icebeam_quip"				"Gây hiệu ứng làm chậm tăng dần"
-		"ability_icebeam_desc"				"Bắn năng lượng băng giá ra phía trước, <span class=\"highlight\">gây sát thương cho mục tiêu</span> và giảm dần <span class=\"highlight\">tốc độ di chuyển và tốc độ bắn</span> của chúng càng lâu khi bạn duy trì tia lên chúng. Bạn bị giảm tốc độ di chuyển khi dùng Tia băng cực. Tia này cũng có thể lấy Linh hồn."
+		"ability_icebeam_desc"				"Bắn năng lượng băng giá về phía trước, <span class=\"highlight\">gây sát thương cho mục tiêu</span>. Càng duy trì tia trên mục tiêu lâu, sát thương bạn gây ra càng tăng và <span class=\"highlight\">tốc độ di chuyển và tốc độ bắn</span> của mục tiêu càng giảm. Bạn bị giảm tốc độ di chuyển khi sử dụng Tia băng cực. Tia này cũng có thể thu Souls."
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent}%</span> Tốc độ bắn và Tốc độ di chuyển"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> DPS và hệ số tăng theo phép thuật được tăng lên"
 		"ability_icebeam_t3_desc"			"Thời gian hồi chiêu <span class=\"highlight\">{s:AbilityCooldown}s</span> và bắn <span class=\"highlight\">thêm {s:BeamSplitCount} Tia băng cực</span> trong phạm vi {s:BeamSplit}m quanh mục tiêu trúng cuối cùng."
@@ -2177,7 +2178,7 @@
 		"ability_burrow2"			"Đào hang"
 		"ability_burrow_quip"		"Di chuyển dưới lòng đất, trồi lên với sát thương xoay"
 		"ability_burrow_desc"		"Đào hang xuống lòng đất, <span class=\"highlight\">di chuyển nhanh hơn,</span> và nhận <span class=\"highlight\">giáp phép thuật và giáp đạn</span>. Sát thương từ tướng địch sẽ làm giảm phần thưởng tốc độ. <br><br>Khi bạn nhảy ra, gây {g:citadel_inline_attribute:'SpiritDamage'}, {g:citadel_inline_attribute:'Slow'}, và {g:citadel_inline_attribute:'KnockUp'}."
-		"ability_burrow2_desc"		"Đào hang xuống lòng đất, nhận  <span class=\"highlight\">Tốc độ di chuyển</span> và <Panel class=\"AbilityPropertyIcon prop_bullet_armor_up\"> <span class=\"highlight\">Giáp</span>. Nhảy ra gây <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">Sát thương</span> và hất kẻ địch lên không trung."
+		"ability_burrow2_desc"		"Đào hang xuống lòng đất, nhận <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">Tốc độ di chuyển</span> và <Panel class=\"AbilityPropertyIcon prop_bullet_armor_up\"> <span class=\"highlight\">Giáp</span>. Nhảy ra gây <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">Sát thương</span> và hất kẻ địch lên không trung."
 	
 		"ability_digger_entertunnel" "Đang đào..."
 
@@ -3527,7 +3528,7 @@
 		"HalfHeight_postfix"	"m"
 
 		"ability_viper_petrifybola" "Bom Bola Hóa Đá"
-		"ability_viper_petrifybola_desc" "Ném một quả bom bola phát nổ. Khi phát nổ, quả bola  <span class=\"highlight\">làm chậm</span> và <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">gây sát thương</span> lên tất cả kẻ địch trong khu vực. <br><br>Đòn đánh trúng trực tiếp gây <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">sát thương bổ sung</span> và <span class=\"highlight\">hóa đá</span> mục tiêu. Các đơn vị <span class=\"highlight\">bị hóa đá</span> chặn toàn bộ sát thương nhưng không thể thực hiện hành động."
+		"ability_viper_petrifybola_desc" "Ném một quả bom bola phát nổ. Khi phát nổ, quả bola <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">làm chậm</span> và <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">gây sát thương</span> lên tất cả kẻ địch trong khu vực. <br><br>Đòn đánh trúng trực tiếp gây <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">sát thương bổ sung</span> và <span class=\"highlight\">hóa đá</span> mục tiêu. Các đơn vị <span class=\"highlight\">bị hóa đá</span> chặn toàn bộ sát thương nhưng không thể thực hiện hành động."
 		"PetrifyDamage_label" "Sát thương hóa đá"
 		"PetrifyDamage_postvalue_label" "Sát thương hóa đá"
 		"PetrifyRadius_label" "Bán kính hóa đá"
@@ -3592,7 +3593,7 @@
 
 
 		"ability_magician_escape" "Nghệ Sĩ Thoát Thân"
-		"ability_magician_escape_desc" "Dịch chuyển tức thời đến vị trí mục tiêu. Khi đến nơi, trong chốc lát, nhận  <span class=\"highlight\">tốc độ di chuyển</span> và trở nên <span class=\"highlight\">tàng hình</span>. <br><br><span class=\"highlight\">[Thi triển]</span> Xuất hiện tại vị trí mục tiêu.<br><span class=\"highlight\">{g:citadel_binding:'AltCast'}</span> Xuất hiện tại chỗ.<br><span class=\"diminish\">Kẻ địch sẽ không biết bạn đã sử dụng cách thi triển nào.</span>"
+		"ability_magician_escape_desc" "Dịch chuyển tức thời đến vị trí mục tiêu. Khi đến nơi, trong chốc lát, nhận <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">tốc độ di chuyển</span> và trở nên <span class=\"highlight\">tàng hình</span>. <br><br><span class=\"highlight\">[Thi triển]</span> Xuất hiện tại vị trí mục tiêu.<br><span class=\"highlight\">{g:citadel_binding:'AltCast'}</span> Xuất hiện tại chỗ.<br><span class=\"diminish\">Kẻ địch sẽ không biết bạn đã sử dụng cách thi triển nào.</span>"
 		"ability_magician_escape/escape_buff_modifier" "Sẵn Sàng Thoát Thân"
 		"ability_magician_escape/escape_escaped_modifier" "Đã Thoát Thân!"
 		"InvisibilityDuration_label" "Thời gian tàng hình"
@@ -3604,7 +3605,7 @@
 
 
 		"ability_magician_animalcurse" "Lời Nguyền Thỏ"
-		"ability_magician_animalcurse_desc" "Nguyền rủa một mục tiêu, biến chúng thành <span class=\"highlight\">thỏ</span> trong một khoảng thời gian giới hạn.<br><br>Thỏ có kích thước nhỏ và  <span class=\"highlight\">di chuyển nhanh hơn</span>, nhưng phải chịu <Panel class=\"AbilityPropertyIcon prop_damage\"><span class=\"highlight\">sát thương</span> tăng thêm và <Panel class=\"AbilityPropertyIcon prop_cast\"><span class=\"highlight\">không thể thực hiện hầu hết hành động</span>.<br><span class=\"diminish\">Lời nguyền không làm gián đoạn kỹ năng.</span>"
+		"ability_magician_animalcurse_desc" "Nguyền rủa một mục tiêu, biến chúng thành <span class=\"highlight\">thỏ</span> trong một khoảng thời gian giới hạn.<br><br>Thỏ có kích thước nhỏ và <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">di chuyển nhanh hơn</span>, nhưng phải chịu <Panel class=\"AbilityPropertyIcon prop_damage\"><span class=\"highlight\">sát thương</span> tăng thêm và <Panel class=\"AbilityPropertyIcon prop_cast\"><span class=\"highlight\">không thể thực hiện hầu hết hành động</span>.<br><span class=\"diminish\">Lời nguyền không làm gián đoạn kỹ năng.</span>"
 		"ability_magician_animalcurse/animalhex_curse_modifier" "Bị nguyền rủa!"
 		"ability_magician_animalcurse_t3_desc" "<span class=\"highlight\">Nguyền rủa</span> tất cả kẻ địch trong phạm vi <span class=\"highlight\">{s:Radius}m</span>"
 		"DamageAmpPercentage_label" "Khuếch đại sát thương"
@@ -3616,7 +3617,7 @@
 		"HexMoveSpeedLimit_postfix" "m"
 
 		"ability_magician_animalhexarea" "Lời Nguyền Thỏ"
-		"ability_magician_animalhexarea_desc" "Nguyền rủa một khu vực mục tiêu, biến tất cả kẻ địch bên trong thành <span class=\"highlight\">thỏ</span> trong một khoảng thời gian giới hạn.<br><br>Thỏ có kích thước nhỏ và  <span class=\"highlight\">di chuyển nhanh hơn</span>, nhưng phải chịu <Panel class=\"AbilityPropertyIcon prop_damage\"><span class=\"highlight\">sát thương</span> tăng thêm và <Panel class=\"AbilityPropertyIcon prop_cast\"><span class=\"highlight\">không thể thực hiện hầu hết hành động</span>.<br><span class=\"diminish\">Lời nguyền không làm gián đoạn kỹ năng.</span>"
+		"ability_magician_animalhexarea_desc" "Nguyền rủa một khu vực mục tiêu, biến tất cả kẻ địch bên trong thành <span class=\"highlight\">thỏ</span> trong một khoảng thời gian giới hạn.<br><br>Thỏ có kích thước nhỏ và <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">di chuyển nhanh hơn</span>, nhưng phải chịu <Panel class=\"AbilityPropertyIcon prop_damage\"><span class=\"highlight\">sát thương</span> tăng thêm và <Panel class=\"AbilityPropertyIcon prop_cast\"><span class=\"highlight\">không thể thực hiện hầu hết hành động</span>.<br><span class=\"diminish\">Lời nguyền không làm gián đoạn kỹ năng.</span>"
 		"ability_magician_animalhexarea_t3_desc" "<span class=\"highlight\">+{s:DamageAmpPercentage}%</span> khuếch đại sát thương và <span class=\"highlight\">+{s:Radius}m</span> bán kính"
 		"ability_magician_animalhexarea/hexarea_modifier/animalhex_curse_modifier" "Bị nguyền rủa!"
 		"HexDuration_label" "Thời gian nguyền rủa"
@@ -3665,7 +3666,7 @@
 		// Hero Trapper
 		//-----------------------------------------------------------------------------
 		"ability_trapper_poisonjar" "Lọ Diệt Ảo Ảnh"
-		"ability_trapper_poisonjar_desc" "Ném một chiếc lọ tạo ra <span class=\"highlight\">vũng độc lan rộng</span>. Kẻ địch mắc kẹt trong vũng độc sẽ bị </Panel><span class=\"highlight\">Làm chậm</span> và <Panel class=\"AbilityPropertyIcon prop_silence\"> <span class=\"highlight\">Bị câm lặng</span>."
+		"ability_trapper_poisonjar_desc" "Ném một chiếc lọ tạo ra <span class=\"highlight\">vũng độc lan rộng</span>. Kẻ địch mắc kẹt trong vũng độc sẽ bị <Panel class=\"AbilityPropertyIcon prop_move_speed\"></Panel><span class=\"highlight\">Làm chậm</span> và <Panel class=\"AbilityPropertyIcon prop_silence\"> <span class=\"highlight\">Bị câm lặng</span>."
 		"RadiusPerSecond_label" "Tốc độ tăng bán kính"
 		"RadiusPerSecond_postvalue_label" "Tốc độ tăng bán kính"
 		"RadiusPerSecond_postfix" "m"
@@ -3674,7 +3675,7 @@
 
 
 		"ability_trapper_spidershield" "Rào Chắn Sâu Bọ"
-		"ability_trapper_spidershield_desc" "Tạo Rào Chắn Chiến Đấu cho một đồng minh mục tiêu và định kỳ gây <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">Sát thương phép thuật</span> đồng thời  <span class=\"highlight\">Làm chậm</span>."
+		"ability_trapper_spidershield_desc" "Tạo Rào Chắn Chiến Đấu cho một đồng minh mục tiêu và định kỳ gây <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">Sát thương phép thuật</span> đồng thời <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">Làm chậm</span>."
 		"ability_trapper_spidershield_quip" "Tạo rào chắn gây sát thương"
 
 		"ability_trapper_fear" "Tơ Ma Ảnh"
@@ -3687,7 +3688,7 @@
 		"BuildUpProcDamage_postvalue_label" "Sát thương kích hoạt"
 
 		"ability_trapper_webwall" "Bẫy Tơ"
-		"ability_trapper_webwall_desc" "Tạo một sợi tơ giữa hai bề mặt. Kẻ địch chạm vào sợi tơ sẽ chịu <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">Sát thương theo thời gian</span>, bị  <span class=\"highlight\">Làm chậm</span> và bị <Panel class=\"AbilityPropertyIcon prop_revealed\"> <span class=\"highlight\">Lộ diện</span>."
+		"ability_trapper_webwall_desc" "Tạo một sợi tơ giữa hai bề mặt. Kẻ địch chạm vào sợi tơ sẽ chịu <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">Sát thương theo thời gian</span>, bị <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">Làm chậm</span> và bị <Panel class=\"AbilityPropertyIcon prop_revealed\"> <span class=\"highlight\">Lộ diện</span>."
 		"MinWallToWallDistance_label" "Khoảng cách tơ tối thiểu"
 		"MinWallToWallDistance_postvalue_label" "Khoảng cách tơ tối thiểu"
 		"MinWallToWallDistance_postfix" "m"
@@ -3779,7 +3780,7 @@
 		"BatPerSecond_postvalue_label" "Số dơi mỗi giây"
 
 		"ability_vampirebat_steallife" "Cào Xé"
-		"ability_vampirebat_steallife_desc""<span class=\"diminish\">Active:</span> Slash with your umbrella, dealing {g:citadel_inline_attribute:'SpiritDamage'}, increasing with their missing health. Receive a {g:citadel_inline_attribute:'Heal'} for every target killed.<br><br><span class=\"diminish\">Passive: </span>Holding {g:citadel_binding:'ADS'} causes you to briefly float.<br><span class=\"diminish\">Rake executes non-heroes below {s:TrooperExecuteThreshold} health.</span>"
+		"ability_vampirebat_steallife_desc""<span class=\"diminish\">Kích hoạt:</span> Vung ô chém, gây {g:citadel_inline_attribute:'SpiritDamage'}, tăng theo lượng máu đã mất của mục tiêu. Nhận {g:citadel_inline_attribute:'Heal'} với mỗi mục tiêu bị hạ gục.<br><br><span class=\"diminish\">Nội tại: </span>Giữ {g:citadel_binding:'ADS'} để lơ lửng trong chốc lát.<br><span class=\"diminish\">Rake kết liễu đơn vị không phải tướng có dưới {s:TrooperExecuteThreshold} máu.</span>"
 		"ability_vampirebat_steallife_t2_desc" "<span class=\"highlight\">+{s:RakeHealPerKill}</span> Hồi máu mỗi lần hạ gục <br>Thời gian hồi <span class=\"highlight\">{s:AbilityCooldown}s</span>"
 		"ability_vampirebat_steallife_t3_desc" "<span class=\"highlight\">+{s:MissingHealthDamagePercentage}%</span> Sát thương theo lượng máu đã mất và tăng hệ số sức mạnh phép thuật cho lượng hồi máu mỗi lần hạ gục"
 		"MissingHealthDamagePercentage_postvalue_label" "Máu đã mất chuyển thành sát thương"
@@ -4708,7 +4709,7 @@
 		"ability_priest_antispiritvest_t3_desc" "Khi lá chắn bị phá vỡ: Nhận <span class=\"highlight\">{s:BaseAttackDamagePercent}%</span> sát thương vũ khí trong <span class=\"highlight\">{s:BuffDuration}s</span>"
 
 		"ability_priest_silencebomb" "Hương làm nghẹt thở"
-		"ability_priest_silencebomb_desc" "Ném một lư hương tạo ra <span class=\"highlight\">đám khói lan rộng</span>. Kẻ địch mắc kẹt trong đám khói bị </Panel><span class=\"highlight\">Làm chậm</span> và <Panel class=\"AbilityPropertyIcon prop_silence\"> <span class=\"highlight\">Bị câm lặng</span>."
+		"ability_priest_silencebomb_desc" "Ném một lư hương tạo ra <span class=\"highlight\">đám khói lan rộng</span>. Kẻ địch mắc kẹt trong đám khói bị <Panel class=\"AbilityPropertyIcon prop_move_speed\"></Panel><span class=\"highlight\">Làm chậm</span> và <Panel class=\"AbilityPropertyIcon prop_silence\"> <span class=\"highlight\">Bị câm lặng</span>."
 		"ability_priest_silencebomb_t3_desc" "Khi áp dụng hiệu ứng tiêu cực: Ngăn sử dụng thể lực"
 
 		"ability_priest_flashbang" "Lựu đạn thánh hóa"
@@ -5038,7 +5039,7 @@
 
 		"ability_baba_bench_run"			"Bà chân dài"
 		"ability_baba_bench_run_quip"	"Bà chân dài: nhảy cao và đá bất kỳ ai ở gần bằng đôi chân nạp đầy phép thuật."
-		"ability_baba_bench_run_desc"	"Các chân của chiếc ghế dài kéo dài ra, giúp bạn nhận {g:citadel_inline_attribute:'BonusMoveSpeed'}, nhảy cao hơn, <span class=\"highlight\">Kháng hiệu ứng tiêu cực</span> và <span class=\"highlight\">Kháng cận chiến</span>.<br><br><span class=\"diminish\">Cận chiến nhẹ:</span> Tung một <span class=\"highlight\">cú đá</span> đẩy lùi kẻ địch.<br><span class=\"diminish\">Cận chiến nặng:</span> Tung một <span class=\"highlight\">cú đập đất</span> gây {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'}, và gây {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Giữ {g:citadel_binding:'Crouch'} để nạp lực cho cú nhảy cao, thả ra để nhảy.</span>"
+		"ability_baba_bench_run_desc"	"Các chân của chiếc ghế dài kéo dài ra, giúp bạn nhận {g:citadel_inline_attribute:'BonusMoveSpeed'}, nhảy cao hơn, <span class=\"highlight\">Kháng hiệu ứng tiêu cực</span> và <span class=\"highlight\">Kháng cận chiến</span>.<br><br><span class=\"diminish\">Cận chiến nhẹ:</span> Tung một <span class=\"highlight\">cú đá</span> đẩy lùi kẻ địch và gây {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Cận chiến nặng:</span> Tung một <span class=\"highlight\">cú đập đất</span> gây {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'}, và gây {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Giữ {g:citadel_binding:'Crouch'} để nạp lực cho cú nhảy cao, thả ra để nhảy.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed}m Tốc độ di chuyển"
 		"ability_baba_bench_run_t2_desc"	"Thời gian hồi chiêu {s:AbilityCooldown}s"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist}% Kháng<br>+{s:MeleeLifesteal}% Hút máu cận chiến"
@@ -5232,8 +5233,8 @@
 		//---------Ability 4
 		"ability_chessmaster_queen" "Phát triển quân Hậu"
 		"ability_chessmaster_queen_trigger" "Phát triển quân Hậu"
-		"ability_chessmaster_queen_desc_active" "Triệu hồi một <span class=\"highlight\">quân Hậu</span> giáng xuống, gây {g:citadel_inline_attribute:'SpiritDamage'} trong một vùng. Sau một khoảng trễ, quân Hậu giải phóng các ô theo đường thẳng, gây {g:citadel_inline_attribute:'SpiritDamage'} lần nữa và gây {g:citadel_inline_attribute:'Stun'}.  <br><br><span class=\"diminish\">Di chuyển ({g:citadel_binding:'ADS'}):</span> Quân Hậu nhảy đến vị trí mục tiêu, gây lại các hiệu ứng tương tự. <span class=\"diminish\"><br><br>Kích hoạt lại để thu hồi quân Hậu sớm, kết thúc kỹ năng.</span>"
-		"ability_chessmaster_queen_t2_desc" "+{s:SlowPercent}% Làm chậm. Chiếu hết các tướng dưới {s:CheckmateThreshold} máu, hạ gục tức thì."
+		"ability_chessmaster_queen_desc_active" "Triệu hồi một <span class=\"highlight\">quân Hậu</span> giáng xuống, gây {g:citadel_inline_attribute:'SpiritDamage'} trong một vùng. Sau một khoảng trễ, quân Hậu giải phóng các ô theo đường thẳng, gây {g:citadel_inline_attribute:'SpiritDamage'} lần nữa và gây {g:citadel_inline_attribute:'Stun'}. <br><br>Tướng trúng chiêu có lượng máu thấp sẽ bị <span class=\"highlight\">chiếu hết</span> và hạ gục ngay.  <br><br><span class=\"diminish\">Di chuyển ({g:citadel_binding:'ADS'}):</span> Quân Hậu nhảy đến vị trí mục tiêu, gây lại các hiệu ứng tương tự. <span class=\"diminish\"><br><br>Kích hoạt lại để thu hồi quân Hậu sớm, kết thúc kỹ năng.</span>"
+		"ability_chessmaster_queen_t2_desc" "+{s:SlowPercent}% Làm chậm<br>+{s:CheckmateThreshold} Ngưỡng chiếu hết"
 		"ability_chessmaster_queen_t3_desc" "+{s:QueenBonusMoves} Nước đi<br>+{s:TileSteps} Tầm ô"
 		"ability_chessmaster_queen/active" "Phát triển quân Hậu"
 		"ability_chessmaster_queen/lift" "Chiếu..."
@@ -5697,6 +5698,10 @@
 		
 		"citadel_weapon_bebop_set"				"Humble Pie"
 		"citadel_weapon_bebop_set_desc"		"Bắn tia liên tục, không có thời gian đạn bay."
+		"citadel_weapon_shiv_set_alt_desc"		"Bắn một loạt đạn ghém mạnh, tiêu tốn thêm đạn"
+		"citadel_weapon_yamato_set_alt_desc"	"Phóng phi tiêu phát nổ, tiêu tốn thêm đạn"
+		"citadel_weapon_viscous_set_alt_desc"	"Ném một khối chất nhầy phát nổ khi va chạm, tiêu tốn thêm đạn"
+		"citadel_weapon_deadpack_set_alt_desc"	"Giữ nút bắn để tích lực cho một phát bắn mạnh"
 
 		"citadel_weapon_nano_set"				"Lời dối ngọt ngào nhất"
 		"citadel_weapon_dynamo_set"			"The Vonnegun"
@@ -5975,12 +5980,6 @@
 		"hero_deadpack_lore"			"\"Ladies and Gentlemen, I'm going to tell you a shocking secret: at Fairfax Industries we know nothing about safety. Now let me tell you something even MORE shocking... that's a good thing! Now in my tenure here I have been shot, stabbed, impaled, defenestrated, blown up, atomized, and decapitated-not once. not twice. not thrice. but quice. That's right, my head has been cut off enough times that I had to use a made up word to quantify it.<br><br>But I put myself through figurative and sometimes literal hell because it's not enough to THINK about how things go wrong, we need to KNOW how things go wrong.<br><br>Now the demonstration you are about to witness is extremely dangerous. So sit back. Put on your safety googles. And bear witness to the miracle of flight courtesy of Fairfax Industries, and the Chimera Mark 1.\"<br><br><span class=\"italics\">- This transcription of Danny's opening remarks at The Military Technology Expo has been provided by Fairfax Industries</span>"
 		"hero_artist_lore"			"Violet immigrated to The Cursed Apple when she was 12, and while there was a certain amount of culture shock to adapting to New York, she quickly fell in love with the vibrance of the city.   Dedicating herself to the pursuit of the arts, Violet's passion lead her to successes far beyond most of her peers.<br><br>First, a full ride to art school.<br><br>Then in her junior year, inclusion in MOMA'S prestigious celebration of student artists: \"The Upstart Gallery\".<br><br>By any measure she's doing phenomenal for her age, however Violet has not been able shake her existential dread of dying a failure. She knows that commercial success as a fine artist isn't about being good enough. It's not even about being great. It's about being seen by the right person at the right time.  And so she has set her sights on The Ritual... not to embellish on her own talent, but just to have a chance to show the world what she can do."
 		"hero_nurse_lore"			"Là nhân vật được kính trọng tại Khu Điều trị Nhập Hồn Marble Hill, y tá Harrow đã dành cả đời chống lại những hiểm họa từ việc bị thế lực siêu nhiên chiếm hữu. Vừa chu đáo, nghiêm khắc, vừa thực dụng đến lạnh lùng, Harrow được một số bệnh nhân gọi là thánh nhân, số khác lại ví như bà quản giáo độc đoán. Có lẽ cả hai đều đúng.<br><br>Và dù người bình thường nào cũng có thể đặt câu hỏi về việc Harrow cất giữ nỗi đau của bệnh nhân trong túi y tế như thế nào, vì sao lại làm thế, chẳng ai phủ nhận được hiệu quả của cách điều trị ấy… dù nó có khắc nghiệt đến đâu."
-
-		"mirage_teleport_t2_desc"		"{s:CombatBarrier} Khiên hấp thụ sát thương tăng theo sức mạnh phép thuật"
-		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> Tốc độ di chuyển và <span class=\"highlight\">+{s:CombatBarrier}</span> Lá chắn"
-		"citadel_weapon_shiv_set_alt_desc"		"Bắn một loạt đạn ghém mạnh, tiêu tốn thêm đạn"
-		"citadel_weapon_yamato_set_alt_desc"		"Phóng phi tiêu phát nổ, tiêu tốn thêm đạn"
-		"citadel_weapon_viscous_set_alt_desc"		"Ném một khối chất nhầy phát nổ khi va chạm, tiêu tốn thêm đạn"
-		"citadel_weapon_deadpack_set_alt_desc"		"Giữ nút bắn để tích lực cho một phát bắn mạnh"
+
 	}
 }

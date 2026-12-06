@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "Lance des cartes à tête chercheuse"
 		"citadel_ability_card_toss_desc" "Quand {s:hero_name} inflige des dégâts des armes, elle invoque des cartes d'une couleur aléatoire qui peuvent être lancées. Les cartes lancées sont projetées vers les cibles ou le point visé. <br><br><span class=\"diminish\">L'utilisation secondaire permet de lancer la première carte.</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} de dégâts et multiplicateur spirituel augmenté"
-		"citadel_ability_card_toss_t3_desc" "Toutes les couleurs sont améliorées et les chances d'obtenir des <span class=\"highlight\">Jokers</span> sont plus élevées"
+		"citadel_ability_card_toss_t3_desc" "Toutes les couleurs sont améliorées et les <span class=\"highlight\">Jokers</span> ont plus de chances d'apparaitre<br>+{s:CardResourceGenPctScale} % de vitesse d'obtention des cartes"
 		"CardResourceGenPctScale_label"				"Seuil d'invocation d'une carte"
 		"CardResourceGenPctScale_postvalue_label"				"Seuil d'invocation d'une carte"
 		"CardResourceGenPctScale_postfix"			" %"
@@ -1150,6 +1150,7 @@
 		"ability_warden_high_alert"				"Bravoure"
 		"ability_warden_high_alert_quip"			"Gagne une protection et de la vitesse de déplacement"
 		"ability_warden_high_alert_desc"			"{s:hero_name} gagne une <span class=\"highlight\">protection</span> et de la <span class=\"highlight\">vitesse de déplacement</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct} %</span> de vitesse de déplacement et <span class=\"highlight\">+{s:CombatBarrier}</span> de protection"
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown} s de temps de récupération  et +{s:AbilityDuration} s de durée"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent} %</span> de résistance aux effets négatifs et augmentation du multiplicateur spirituel"
 
@@ -1177,7 +1178,7 @@
 		"ability_warden_riot_protocol"			"Charge ultime"
 		"ability_warden_riot_protocol_quip"		"Émet des impulsions qui volent les PV des adversaires"
 		"ability_warden_riot_protocol_desc"		"Après {s:AbilityCastDelay} s de canalisation, {s:hero_name} <span class=\"highlight\">émet des impulsions qui infligent des dégâts et le soignent</span> en fonction des dégâts infligés. <br>Durant la canalisation de Charge ultime, {s:hero_name} bénéficie d'une meilleure <span class=\"highlight\">résistance spirituelle et aux balles</span>.<br><br><span class=\"small_diminish\">Accorde l'immunité à la peur tant que Charge ultime est active.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} de DPS<br>{s:AbilityCooldown} s de temps de récupération"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} de DPS<br>{s:AbilityCooldown} s de temps de récupération<br>+{s:HealthStealPctHero} % de vol de vie (occultistes)"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration} s de durée<br>Intouchable et +{s:BulletResist} % de résistance pendant la canalisation"
 		"modifier_warden_riot_protocol"			"Charge ultime"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Ralentissement"
@@ -1421,7 +1422,7 @@
 		"StaminaCooldownIncrease_postfix"		" %"
 		"ability_icebeam"					"Rayon arctique"
 		"ability_icebeam_quip"				"Applique un ralentissement croissant"
-		"ability_icebeam_desc"				"{s:hero_name} projette de l'énergie glaciale devant lui. Les cibles <span class=\"highlight\">subissent des dégâts</span> et <span class=\"highlight\">leur vitesse de déplacement et leur cadence de tir sont réduites</span>. Plus elles sont ciblées longtemps par le rayon, plus la réduction est importante. La vitesse de déplacement de {s:hero_name} est réduite quand il utilise Rayon arctique. Le rayon peut être utilisé pour collecter des âmes."
+		"ability_icebeam_desc"				"{s:hero_name} projette de l'énergie glaciale devant lui. Les cibles <span class=\"highlight\">subissent des dégâts</span> qui augmentent avec le temps et <span class=\"highlight\">leur vitesse de déplacement et leur cadence de tir sont réduites</span>. Plus elles sont ciblées longtemps par le rayon, plus la réduction est importante. La vitesse de déplacement de {s:hero_name} est réduite quand il utilise Rayon arctique. Le rayon peut être utilisé pour collecter des âmes."
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent} %</span> de cadence de tir et de vitesse de déplacement"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> de DPS et multiplicateur spirituel augmenté"
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown} s</span> de temps de récupération et tire <span class=\"highlight\">{s:BeamSplitCount} rayons arctiques supplémentaires</span> à moins de {s:BeamSplit} m de la dernière cible touchée"
@@ -2298,9 +2299,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"Élan incisif"
 		"modifier_shiv_dash_heal_reduction"		"Réduction du soin"
 		"BurstFireOnHeroHit_postfix"				" s"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction} %</span> de résistance spirituelle<br><span class=\"highlight\">+{s:DashRange} m</span> de portée d'élan"
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> de dégâts d'impact<br><span class=\"highlight\">+{s:DashRange} m</span> de portée d'élan"
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> de dégâts à l'impact<br><span class=\"highlight\">−{s:CooldownReductionOnHit} s</span> de temps de récupération par cible occultiste touchée"
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction} %</span> de résistance spirituelle<br><span class=\"highlight\">−{s:CooldownReductionOnHit} s</span> de temps de récupération par cible occultiste touchée"
 
 
 		"citadel_ability_shiv_defer_damage"		"Saignée"
@@ -2477,7 +2478,7 @@
 
 		"mirage_teleport"		"Voyage"
 		"mirage_teleport_quip"	"Se téléporte vers une unité occultiste alliée ou ennemie"
-		"mirage_teleport_desc"	"Ciblez un endroit sur la minicarte. Après une brève attente, <span class=\"highlight\">{s:hero_name} se téléporte</span> vers l'endroit choisi. La téléportation est interrompue s'il subit des dégâts, s'il est étourdi, immobilisé, endormi ou réduit au silence pendant le délai d'attente.<br><br>Après la téléportation, {s:hero_name} reçoit une <span class=\"highlight\">protection</span>."
+		"mirage_teleport_desc"	"Ciblez un endroit sur la minicarte. Après une brève attente, <span class=\"highlight\">{s:hero_name} se téléporte</span> vers l'endroit choisi. La téléportation est interrompue s'il subit des dégâts, s'il est étourdi, immobilisé, endormi ou réduit au silence pendant le délai d'attente.<br><br>Après la téléportation, {s:hero_name} reçoit une <span class=\"highlight\">protection</span>.<br><br>{g:citadel_binding:'AltCast'} pour cibler la zone de soin de votre base."
 		"MirageTeleportMoveSpeed_conditional"	"Post-téléportation"
 		"mirage_teleport_movespeed"		"Voyage : vitesse de déplacement bonus"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed} m/s de vitesse de déplacement et +{s:BonusFireRate} % de cadence de tir"
@@ -2551,7 +2552,7 @@
 		"citadel_ability_tengu_stone_form"			"Pétrification"
 		"citadel_ability_tengu_stone_form_quip"		"Se transforme en pierre, étourdit les adversaires proches et devient invulnérable"
 		"citadel_ability_tengu_stone_form_desc"		"Transforme {s:hero_name} en <span class=\"highlight\">pierre</span> et la rend invulnérable. Elle tombe au sol, et <span class=\"highlight\">étourdit et inflige des dégâts</span> aux adversaires proches. {s:hero_name} est soignée selon un pourcentage de ses PV max."
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration} s</span> de durée d'étourdissement et augmentation du multiplicateur spirituel pour les dégâts"
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown} s</span> de temps de récupération et multiplicateur spirituel des dégâts augmenté"
 		"MaxHealthRegen_label"						"Soins selon les PV max."
 		"MaxHealthRegen_postvalue_label"						"Soins selon les PV max."
 		"MaxHealthRegen_postfix"					" %"
@@ -2585,8 +2586,8 @@
 		"citadel_ability_tengu_airlift"				"Largage aérien"
 		"citadel_ability_tengu_airlift_quip"		"S'envole et largue une unité alliée sur ses adversaires."
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">{s:hero_name} attrape une unité alliée</span> et <span class=\"highlight\">s'envole</span> avec elle. Quand l'unité alliée est lâchée, elle provoque une explosion qui inflige des {g:citadel_inline_attribute:'SpiritDamage'}. {s:hero_name} et l'unité alliée infligent des dégâts supplémentaires à la fin du vol. <span class=\"diminish\"><br><br>Le temps de récupération est réduit de {s:CooldownReductionPctOnOthers} % si la capacité est utilisée sur une cible alliée.<br>Si {s:hero_name} subit des dégâts, la capacité est brièvement désactivée.<br>Dans les airs, l'unité alliée ne peut pas attaquer et inflige {s:AllyOutgoingDamagePercent} % de dégâts.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"À la fin du vol : accorde <span class=\"highlight\">{s:AirDropBulletShield}</span> de protection à {s:hero_name} et à l'unité alliée (augmente selon le pouvoir spirituel)"
-		"citadel_ability_tengu_airlift_t2_desc"		"<span class=\"highlight\">+{s:SlowPercent} %</span> de ralentissement pendant <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> sur les cibles touchées"
+		"citadel_ability_tengu_airlift_t1_desc"		"<span class=\"highlight\">+{s:SlowPercent} %</span> de ralentissement pendant <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> sur les cibles touchées"
+		"citadel_ability_tengu_airlift_t2_desc"		"À la fin du vol : accorde <span class=\"highlight\">{s:AirDropBulletShield}</span> de protection à {s:hero_name} et à l'unité alliée (augmente selon le pouvoir spirituel)"
 		"citadel_ability_tengu_airlift_t3_desc"		"Réduit au <span class=\"highlight\">silence</span> pendant <span class=\"highlight\">{s:AirDropSilenceDuration} s</span> les cibles ennemies touchées.<br>Augmente le multiplicateur spirituel de dégâts et de la protection"
 		"modifier_airlift_ally"						"Largage aérien"
 
@@ -3738,7 +3739,7 @@
 		"ability_vampirebat_lovebites_desc" "Vos balles infligent des {g:citadel_inline_attribute:'SpiritDamage'} supplémentaires. Les dégâts infligés par vos capacités s'accumulent jusqu'à déclencher une vilaine <span class=\"highlight\">morsure</span> qui inflige une explosion de {g:citadel_inline_attribute:'BonusSpiritDamage'}. <br><br><span class=\"diminish\">Le temps de récupération de Morsures passionnelles est unique à chaque cible.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "Morsures passionnelles"
 		"ability_vampirebat_lovebites_t1_desc" "À l'activation : <span class=\"highlight\">+{s:SlowPercent} %</span> de ralentissement pendant {s:SlowDuration} s"
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> de dégâts spirituels par balle et <br><span class=\"highlight\">+{s:BonusDamage}</span> de dégâts bonus"
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> de dégâts spirituels par balle et <br><span class=\"highlight\">+{s:BonusDamage}</span> de dégâts bonus avec un multiplicateur spirituel amélioré."
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown}</span> de temps de récupération <br>À l'activation : <span class=\"highlight\">+{s:BonusFireRate} %</span> de cadence de tir pendant {s:BuffDuration} s"
 
 		"vampirebat_lovebites" "Morsures passionnelles"
@@ -4833,7 +4834,7 @@
 		"ability_fencer_lunge_on_proc"		"Activation en cas de charges max."
 
 		"ability_fencer_riposte"	"Riposte"
-		"ability_fencer_riposte_desc" "{s:hero_name} se prépare à <span class=\"highlight\">dévier</span> la prochaine attaque dont il est la cible. Quand il y parvient, il devient brièvement <span class=\"highlight\">invulnérable</span> puis il bondit vers une cible occultiste ennemie pour <span class=\"highlight\">l'immobiliser</span>, <span class=\"highlight\">la désarmer</span>, l'empêcher de <span class=\"highlight\">parer</span> et réduire sa <span class=\"highlight\">résistance aux attaques de mêlée</span>.<br><br><span class=\"diminish\">Appuyez sur {g:citadel_binding:'Ability2'} pour choisir une cible.<br>Ne se déclenche pas contre les attaques des troupiers ou des créatures neutres.</span>"
+		"ability_fencer_riposte_desc" "{s:hero_name} se prépare à <span class=\"highlight\">dévier</span> tous les dégâts de <span class=\"highlight\">capacités</span> et de <span class=\"highlight\">mêlée</span> qui le visent. Si la déviation réussit, il devient brièvement <span class=\"highlight\">invulnérable</span> et peut effectuer un élan vers une cible occultiste ennemie dont il a dévié l'attaque. En cas d'impact, la cible subit des {g:citadel_inline_attribute:'SpiritDamage'} et un {g:citadel_inline_attribute:'Slow'}. Elle est également repoussée et devient incapable d'<span class=\"highlight\">utiliser son endurance</span>.<br><br>Pendant la déviation, les <span class=\"highlight\">balles</span> sont renvoyées vers l'unité qui attaque.<br><br><span class=\"diminish\">Appuyez sur {g:citadel_binding:'Ability2'} pour contrattaquer.<br>Les balles renvoyées ne déclenchent pas la contrattaque.</span>"
 		"RiposteChannelTime_postvalue_label"	"Durée de parade"
 		"RiposteChannelTime_postfix"			" s"
 		"LungeCooldownReduction_prefix"			"–"
@@ -4853,11 +4854,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Riposte"
-		"ability_fencer_riposte_attack_desc"	"{s:hero_name} s'élance rapidement vers l'avant, puis immobilise et désarme une cible ennemie avec le pommeau de son arme, ce qui l'empêche de parer."
+		"ability_fencer_riposte_attack_desc"	"{s:hero_name} se rue vers la cible occultiste adverse dont l'attaque a été déviée, lui infligeant des dégâts du pommeau de son épée, la repoussant, la ralentissant et l'empêchant d'utiliser son endurance."
 		"MeleeResistReductionDuration_label"			"Durée de réduct. de résist. aux atq. de mêlée"
 		"MeleeResistReductionDuration_postvalue_label"	"Durée de l'effet négatif"
 		"MeleeResistReductionDuration_postfix"			" s"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction} %</span> de résist. aux atq. de mêlée et <span class=\"highlight\">+{s:ImmobilizeDuration} s</span> d'immobilisation"
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> de dégâts et <br><span class=\"highlight\">+{s:SlowDuration} s</span> de durée de l'effet négatif"
 		"ability_fencer_riposte_t3_desc"	"{s:hero_name} gagne <span class=\"highlight\">{s:TargetLifesteal} % </span> de vol de vie des balles, spirituel et de mêlée contre la cible de Riposte pendant {s:TargetLifestealDuration} s"
 		"modifier_fencer_riposte_target_lifesteal"		"Cible marquée pour le vol de vie"
 		"TargetLifesteal_label"				"Vol de vie spirituel et des balles contre la cible"
@@ -5027,7 +5028,7 @@
 
 		"ability_baba_bench_run"			"Mamie gambettes"
 		"ability_baba_bench_run_quip"	"Mamie gambettes : Baba effectue un super saut et distribue des coups de pied chargés de pouvoir spirituel"
-		"ability_baba_bench_run_desc"	"Les pieds du banc de {s:hero_name} s'allongent. Elle bénéficie alors de {g:citadel_inline_attribute:'BonusMoveSpeed'}, de hauteur de saut supplémentaire, de <span class=\"highlight\">résistance aux effets négatifs</span> et de <span class=\"highlight\">résistance aux attaques de mêlée</span>.<br><br><span class=\"diminish\">Attaque de mêlée légère :</span> {s:hero_name} donne un <span class=\"highlight\">coup de pied</span> qui repousse les adversaires.<br><span class=\"diminish\">Attaque de mêlée lourde :</span> {s:hero_name} <span class=\"highlight\">frappe le sol</span>, ce qui applique une {g:citadel_inline_attribute:'KnockUp'} et un {g:citadel_inline_attribute:'Slow'}, et inflige des {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Maintenez {g:citadel_binding:'Crouch'} pour charger un saut propulsé, puis relâchez pour sauter.</span>"
+		"ability_baba_bench_run_desc"	"Les pieds du banc de {s:hero_name} s'allongent. Elle bénéficie alors de {g:citadel_inline_attribute:'BonusMoveSpeed'}, de hauteur de saut supplémentaire, de <span class=\"highlight\">résistance aux effets négatifs</span> et de <span class=\"highlight\">résistance aux attaques de mêlée</span>.<br><br><span class=\"diminish\">Attaque de mêlée légère :</span> {s:hero_name} donne un <span class=\"highlight\">coup de pied</span> qui repousse les adversaires et inflige des {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Attaque de mêlée lourde :</span> {s:hero_name} <span class=\"highlight\">frappe le sol</span>, ce qui applique une {g:citadel_inline_attribute:'KnockUp'} et un {g:citadel_inline_attribute:'Slow'}, et inflige des {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Maintenez {g:citadel_binding:'Crouch'} pour charger un saut propulsé, puis relâchez pour sauter.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed} m de vitesse de déplacement"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown} s de temps de récupération"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist} % de résistance<br>+{s:MeleeLifesteal} % de vol de vie en mêlée"
@@ -5379,7 +5380,7 @@
 		"ability_artist_homingbrush/active" "Encre vive"
 		"ability_artist_homingbrush_t2_desc" "À l'amplification : accorde +{s:BonusFireRatePerStack} % de cadence de tir pendant {s:StackDuration} s, cumulable {s:MaxStacks} fois"
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown} s de temps de récupération<br>{s:MaxDrawDistance} m de taille max. du dessin"
-		"ability_artist_homingbrush_t3_desc" "−{s:CooldownReductionPerHit} s de temps de récupération par impact<br>Améliore le multiplicateur"
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier} % de dégâts balistiques<br>+{s:CooldownReductionPerHit} s de réduction du temps de récupération par coup<br>Multiplicateur spirituel augmenté"
 		
 		"MaxDrawDistance_label" "Taille max. du dessin"
 		"MaxDrawDistance_postvalue_label" "Taille max. du dessin"
@@ -5684,6 +5685,10 @@
 		
 		"citadel_weapon_bebop_set"				"Dose d'humilité"
 		"citadel_weapon_bebop_set_desc"		"Tire un rayon laser en continu, sans délai."
+		"citadel_weapon_shiv_set_alt_desc"		"Tire une puissante salve de plombs qui consomme davantage de munitions."
+		"citadel_weapon_yamato_set_alt_desc"	"Lance une fléchette explosive qui consomme davantage de munitions."
+		"citadel_weapon_viscous_set_alt_desc"	"Lance une boule de glu qui explose à l'impact et consomme davantage de munitions."
+		"citadel_weapon_deadpack_set_alt_desc"	"Maintenez la touche de tir enfoncée pour charger un seul tir puissant."
 
 		"citadel_weapon_nano_set"				"Doux mensonge"
 		"citadel_weapon_dynamo_set"			"Le Vonnegun"

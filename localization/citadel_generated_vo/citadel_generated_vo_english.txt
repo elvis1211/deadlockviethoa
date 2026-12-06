@@ -63184,8 +63184,7 @@
 		"punkgoat_kill_necro_01_hero_3d"		"Nhóc, về ghi chuyện này vào nhật ký đi."
 		"punkgoat_kill_necro_02_hero_3d"		"Đã hạ tên gọi hồn của chúng rồi."
 		"punkgoat_kill_necro_03_hero_3d"		"Tỉnh ngộ đi Graves, kẻo cũng thành con rối của người khác."
-		"punkgoat_kill_necro_04_hero_3d"		"Let me guess, you don't care. Hey everybody! Graves wanted 
-you to know she doesn't care."
+		"punkgoat_kill_necro_04_hero_3d"		"Để tôi đoán nhé, cô chẳng quan tâm. Này mọi người! Graves muốn cả thế giới biết rằng cô ta chẳng thèm quan tâm gì đâu!"
 		"punkgoat_kill_necro_05_hero_3d"		"Tao không thích cách bàn tay đó nhìn mình."
 		"punkgoat_kill_unicorn_01_hero_3d"		"Không ai cần lấp lánh đến thế."
 		"punkgoat_kill_unicorn_02_hero_3d"		"Coney đúng là trò hề. Chương trình của mày cũng thế. Và mày cũng thế."

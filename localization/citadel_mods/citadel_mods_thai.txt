@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"กระสุนนัดถัดไปของคุณจะส่งผลดีบัฟที่ทรงพลัง ซึ่งจะลดความเสียหายที่สร้าง การรักษา และความเร็วในการเคลื่อนที่ของศัตรู นอกจากนี้ยังสร้าง {g:citadel_inline_attribute:'BonusSpiritDamage'} ตามพลังชีวิตที่เหลืออยู่ของเป้าหมาย <br><br>กระสุนดังกล่าวใหญ่กว่าเดิมและเจาะผ่านเป้าหมายต่าง ๆ"
-		"upgrade_cloak_of_opportunity_desc"		"บล็อกดีบัฟครั้งถัดไปที่จะ <span class=\"highlight\">ล็อกการเคลื่อนที่ สตัน ล่าม ตรึง หรือทำให้หลับ</span> และกลายเป็น<span class=\"highlight\">​อันสต็อป​เอเบิล​</span> นอกจากนี้ยังได้รับ<span class=\"highlight\">แบร์ริเออร์​</span> และเพิ่ม {g:citadel_inline_attribute:'MoveSpeed'}"
+		"upgrade_cloak_of_opportunity_desc"		"บล็อกดีบัฟครั้งถัดไปที่จะ<span class=\"highlight\">ล็อกการเคลื่อนที่ สตัน ล่าม ตรึง ทำให้หลับ หรือทำให้หวาดกลัว</span> และกลายเป็น<span class=\"highlight\">อันสต็อปเอเบิล</span> นอกจากนี้ยังได้รับ<span class=\"highlight\">แบร์ริเออร์</span> และเพิ่ม {g:citadel_inline_attribute:'MoveSpeed'}"
 		"upgrade_runed_gauntlets_desc"			"ทุกครั้งที่คุณโจมตีประชิดรุนแรงโดนศัตรู จะลดคูลดาวน์ที่มีอยู่ของคุณ"
 		"upgrade_runed_gauntlets_parry_desc"		"ทะลุผ่านการปัดป้อง"
 		"upgrade_electric_slippers_desc"		"เมื่อสไลด์ จะหลบกระสุน เพิ่มอัตรายิง และสร้างความเสียหายแก่ศัตรูรอบตัวคุณ <span class=\"diminish\"><br><br>คูลดาวน์แยกแต่ละเป้าหมาย</span>"

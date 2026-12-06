@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "Lanza cartas que persiguen al objetivo"
 		"citadel_ability_card_toss_desc" "Inflige daño con el arma para invocar cartas de un palo aleatorio. Las cartas se pueden lanzar para infligir daño y aplicar un efecto diferente dependiendo del palo. Las cartas lanzadas vuelan hacia el enemigo o hacia donde apuntes con la mira.<br><br><span class=\"diminish\">Usa el lanzamiento alternativo para lanzar la primera carta.</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} de daño y escalado espiritual aumentado"
-		"citadel_ability_card_toss_t3_desc" "Todos los palos mejoran y hay más probabilidades de que aparezcan <span class=\"highlight\">comodines</span>"
+		"citadel_ability_card_toss_t3_desc" "Mejoran todos los palos, hay más probabilidades de que aparezcan <span class=\"highlight\">comodines</span> y +{s:CardResourceGenPctScale} % de tasa de invocación de cartas"
 		"CardResourceGenPctScale_label"				"Tasa de invocación de cartas"
 		"CardResourceGenPctScale_postvalue_label"				"de tasa de invocación de cartas"
 		"CardResourceGenPctScale_postfix"			" %"
@@ -1150,6 +1150,7 @@
 		"ability_warden_high_alert"				"Fuerza de Voluntad"
 		"ability_warden_high_alert_quip"			"Obtienes una barrera y velocidad de movimiento"
 		"ability_warden_high_alert_desc"			"Obtienes una <span class=\"highlight\">barrera</span> y <span class=\"highlight\">velocidad de movimiento adicional</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct} %</span> de velocidad de movimiento y <span class=\"highlight\">+{s:CombatBarrier}</span> de barrera"
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown} s de tiempo de recarga y +{s:AbilityDuration} s de duración"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent} %</span> de resistencia a desventajas y escalado mejorado de la barrera"
 
@@ -1177,7 +1178,7 @@
 		"ability_warden_riot_protocol"			"Última Defensa"
 		"ability_warden_riot_protocol_quip"		"Emite pulsaciones que roban la vida de los enemigos"
 		"ability_warden_riot_protocol_desc"		"Tras cargar durante {s:AbilityCastDelay} s, <span class=\"highlight\">emite pulsaciones que infligen daño a los enemigos y te curan</span> en función del daño infligido.<br>Mientras canalices Última Defensa, aumentarás considerablemente tu <span class=\"highlight\">resistencia a balas y espiritual</span>.<br><br><span class=\"small_diminish\">Mientras Última Defensa esté activa, eres inmune al miedo.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} de DPS<br>{s:AbilityCooldown} s de tiempo de recarga"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} de DPS, {s:AbilityCooldown} s de tiempo de recarga y +{s:HealthStealPctHero} % de robo de vida en héroes"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration} s de duración, y eres imparable y +{s:BulletResist} % de resistencia al canalizar"
 		"modifier_warden_riot_protocol"			"Última Defensa"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Ralentizado⁠/⁠a"
@@ -1421,7 +1422,7 @@
 		"StaminaCooldownIncrease_postfix"		" %"
 		"ability_icebeam"					"Rayo Ártico"
 		"ability_icebeam_quip"				"Aplica una ralentización cada vez mayor"
-		"ability_icebeam_desc"				"Dispara energía helada frente a ti que <span class=\"highlight\">inflige daño a los objetivos</span> y reduce progresivamente su <span class=\"highlight\">velocidad de movimiento y cadencia de tiro</span> a medida que el rayo impacta contra ellos. Mientras usas Rayo Ártico, tienes una velocidad de movimiento reducida. El rayo también recoge almas."
+		"ability_icebeam_desc"				"Dispara energía helada frente a ti que <span class=\"highlight\">inflige daño a los objetivos</span>, aumenta progresivamente tu daño y reduce su <span class=\"highlight\">velocidad de movimiento y cadencia de tiro</span> a medida que el rayo impacta contra ellos. Mientras usas Rayo Ártico, tienes una velocidad de movimiento reducida. El rayo también recoge almas."
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent} %</span> de cadencia de tiro y velocidad de movimiento"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> de DPS y escalado espiritual aumentado"
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown} s</span> de tiempo de recarga y dispara <span class=\"highlight\">{s:BeamSplitCount} rayos árticos adicionales</span> en un radio de {s:BeamSplit} m del último objetivo alcanzado"
@@ -2298,9 +2299,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"Cortar y Trocear"
 		"modifier_shiv_dash_heal_reduction"		"Reducción de curación por Cortar y Trocear"
 		"BurstFireOnHeroHit_postfix"				" s"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction} %</span> de resistencia espiritual y <span class=\"highlight\">+{s:DashRange} m</span> de alcance del impulso"
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> de daño por impacto y <span class=\"highlight\">+{s:DashRange} m</span> de alcance del impulso"
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> de daño por impacto y <span class=\"highlight\">-{s:CooldownReductionOnHit} s</span> de tiempo de recarga por héroe alcanzado"
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction} %</span> de resistencia espiritual y <span class=\"highlight\">-{s:CooldownReductionOnHit} s</span> de tiempo de recarga por héroe alcanzado"
 
 
 		"citadel_ability_shiv_defer_damage"		"Baño de Sangre"
@@ -2477,7 +2478,7 @@
 
 		"mirage_teleport"		"Viajero"
 		"mirage_teleport_quip"	"Teletranspórtate a la posición de un héroe aliado o enemigo"
-		"mirage_teleport_desc"	"Elige una ubicación del minimapa como objetivo para <span class=\"highlight\">teletransportarte</span> a ese punto tras un breve retraso. Si recibes daño o quedas aturdido/⁠⁠a, inmovilizado/⁠⁠a, dormido/a⁠⁠ o con el movimiento silenciado durante la espera, el teletransporte se interrumpe.<br><br>Tras teletransportarte, obtienes una <span class=\"highlight\">barrera</span>."
+		"mirage_teleport_desc"	"Elige una ubicación del minimapa como objetivo para <span class=\"highlight\">teletransportarte</span> a ese punto tras un breve retraso. Si recibes daño o quedas aturdido⁠/⁠a, inmovilizado⁠/⁠a, dormido⁠/⁠a⁠⁠ o con el movimiento silenciado durante la espera, el teletransporte se interrumpe.<br><br>Tras teletransportarte, obtienes una <span class=\"highlight\">barrera</span>.<br><br>Usa {g:citadel_binding:'AltCast'} para elegir el área de curación de tu base."
 		"MirageTeleportMoveSpeed_conditional"	"tras el teletransporte"
 		"mirage_teleport_movespeed"		"Viajero - Vel. de movimiento adicional"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed} m/s de velocidad de movimiento y +{s:BonusFireRate} % de cadencia de tiro"
@@ -2551,7 +2552,7 @@
 		"citadel_ability_tengu_stone_form"			"Forma Pétrea"
 		"citadel_ability_tengu_stone_form_quip"		"Conviértete en piedra impenetrable y aturde a los enemigos cercanos"
 		"citadel_ability_tengu_stone_form_desc"		"Conviértete en <span class=\"highlight\">piedra impenetrable</span> y choca contra el suelo para <span class=\"highlight\">aturdir e infligir daño</span> a los enemigos cercanos. Cura un porcentaje de tu vida máxima."
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration} s</span> de duración del aturdimiento y escalado espiritual de daño aumentado"
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown} s</span> de tiempo de recarga y escalado espiritual del daño aumentado"
 		"MaxHealthRegen_label"						"Curación de vida máxima"
 		"MaxHealthRegen_postvalue_label"						"de curación de vida máxima"
 		"MaxHealthRegen_postfix"					" %"
@@ -2585,8 +2586,8 @@
 		"citadel_ability_tengu_airlift"				"Transporte Aéreo"
 		"citadel_ability_tengu_airlift_quip"		"¡Muerte desde las alturas! Vuela y suelta a un aliado sobre los enemigos"
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">Agarra a un aliado</span> y <span class=\"highlight\">alza el vuelo</span> con él. Déjalo caer para provocar una explosión que inflige {g:citadel_inline_attribute:'SpiritDamage'}. Tú y tu aliado infligís más daño al dejar de volar. <span class=\"diminish\"><br><br>El tiempo de recarga se reduce un {s:CooldownReductionPctOnOthers} % cuando se usa en aliados.<br>Al recibir daño, la habilidad se desactiva brevemente.<br>Durante el vuelo, tu aliado no puede atacar e inflige un {s:AllyOutgoingDamagePercent} % de daño.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"Al dejar de volar, <span class=\"highlight\">{s:AirDropBulletShield}</span> de barrera para {s:hero_name} y el aliado que aumenta con el poder espiritual"
-		"citadel_ability_tengu_airlift_t2_desc"		"<span class=\"highlight\">+{s:SlowPercent} %</span> de ralentización durante <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> en los enemigos alcanzados"
+		"citadel_ability_tengu_airlift_t1_desc"		"<span class=\"highlight\">+{s:SlowPercent} %</span> de ralentización durante <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> en los enemigos alcanzados"
+		"citadel_ability_tengu_airlift_t2_desc"		"Al dejar de volar, <span class=\"highlight\">{s:AirDropBulletShield}</span> de barrera para {s:hero_name} y el aliado que aumenta con el poder espiritual"
 		"citadel_ability_tengu_airlift_t3_desc"		"<span class=\"highlight\">Silencia</span> durante <span class=\"highlight\">{s:AirDropSilenceDuration} s</span> a los enemigos alcanzados, y aumenta el daño y el escalado de la barrera"
 		"modifier_airlift_ally"						"Transporte Aéreo"
 
@@ -3738,7 +3739,7 @@
 		"ability_vampirebat_lovebites_desc" "Tus balas aplican {g:citadel_inline_attribute:'SpiritDamage'} adicional. Infligir daño con tus habilidades acumula una <span class=\"highlight\">mordedura</span> feroz, que inflige una ráfaga de {g:citadel_inline_attribute:'BonusSpiritDamage'}. <br><br><span class=\"diminish\">Mordeduras Cariñosas tiene diferentes tiempos de recarga por objetivo.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "Mordeduras Cariñosas"
 		"ability_vampirebat_lovebites_t1_desc" "<span class=\"highlight\">+{s:SlowPercent} %</span> de ralentización durante {s:SlowDuration} s al activarse"
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> de daño espiritual por bala y <span class=\"highlight\">+{s:BonusDamage}</span> de daño adicional"
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> de daño espiritual por bala y <span class=\"highlight\">+{s:BonusDamage}</span> de daño adicional con escalado espiritual aumentado"
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown}</span> de tiempo de recarga y, al activarse, <span class=\"highlight\">+{s:BonusFireRate} %</span> de cadencia de tiro durante {s:BuffDuration} s"
 
 		"vampirebat_lovebites" "Mordeduras Cariñosas"
@@ -4758,7 +4759,7 @@
 		
 		"ability_unicorn_luminousstrike"				"Dagas Radiantes"
 		"ability_unicorn_luminousstrike_desc"			"Invoca un rayo de luz desde el cielo. Tras un breve intervalo, el rayo se forma por completo y provoca una explosión que inflige {g:citadel_inline_attribute:'SpiritDamage'} a todos los objetivos en el área.<br><br>Celeste recibirá una mejora acumulable que aumentará su daño espiritual cada vez que alcance a un héroe enemigo."
-		"ability_unicorn_luminousstrike_t3_desc"		"+{s:MagicIncreasePerStack} % de amplificación espiritual y +{s:FireRatePerStack} % de cadencia de tiro por acumulación"
+		"ability_unicorn_luminousstrike_t2_desc"		"{s:AbilityCooldown} s de tiempo de recarga, +{s:ImpactDamage} de daño por impacto y +{s:AbilityCastRange} m de alcance de lanzamiento"						"ability_unicorn_luminousstrike_t3_desc"		"+{s:MagicIncreasePerStack} % de amplificación espiritual y +{s:FireRatePerStack} % de cadencia de tiro por acumulación"
 		"ability_unicorn_luminousstrike/luminous_strike_dot_enemy"				"Quemadura por Ataque Luminoso"
 		"ability_unicorn_luminousstrike/luminous_strike_buff"				"Dagas Radiantes"
 
@@ -4833,6 +4834,7 @@
 		"ability_fencer_lunge_on_proc"		"Al activarse con el máximo de acumulaciones"
 
 		"ability_fencer_riposte"	"Contrataque"
+		"ability_fencer_riposte_desc" "Prepárate para <span class=\"highlight\">desviar</span> el daño de todas las <span class=\"highlight\">habilidades</span> y <span class=\"highlight\">cuerpo a cuerpo</span> que recibas. Si consigues desviarlo, te vuelves <span class=\"highlight\">invulnerable</span> brevemente y obtienes la habilidad de impulsarte hacia el héroe enemigo cuyo ataque desviaste. Al alcanzar al enemigo, le infliges {g:citadel_inline_attribute:'SpiritDamage'}, haces que retroceda, le aplicas {g:citadel_inline_attribute:'Slow'} e impides que <span class=\"highlight\">use el aguante</span>.<br><br>Mientras desvías el daño, las <span class=\"highlight\">balas</span> regresan hacia el atacante.<br><br><span class=\"diminish\">Pulsa {g:citadel_binding:'Ability2'} para contratacar.<br>Las balas reflejadas no activan el contrataque.</span>"
 		"RiposteChannelTime_postvalue_label"	"de duración de la desviación"
 		"RiposteChannelTime_postfix"			" s"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4852,10 +4854,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Contrataque"
+		"ability_fencer_riposte_attack_desc"	"Impúlsate rápidamente hacia el héroe enemigo objetivo cuyo ataque desviaste, infligiéndole daño con el pomo de tu arma, haciéndolo retroceder, ralentizándolo e impidiendo que use el aguante."
 		"MeleeResistReductionDuration_label"			"Reducción de la resistencia c. a cuerpo"
 		"MeleeResistReductionDuration_postvalue_label"	"de duración de la desventaja"
 		"MeleeResistReductionDuration_postfix"			" s"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction} %</span> de resistencia cuerpo a cuerpo y <span class=\"highlight\">+{s:ImmobilizeDuration} s</span> de inmovilización"
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> de daño y <span class=\"highlight\">+{s:SlowDuration} s</span> de duración de la desventaja"
 		"ability_fencer_riposte_t3_desc"	"Obtienes un <span class=\"highlight\">{s:TargetLifesteal} %</span> de robo de vida balístico, espiritual y cuerpo a cuerpo contra el objetivo de Contrataque durante {s:TargetLifestealDuration} s"
 		"modifier_fencer_riposte_target_lifesteal"		"Objetivo del robo de vida"
 		"TargetLifesteal_label"				"Robo de vida balístico y espiritual contra el objetivo"
@@ -4966,6 +4969,7 @@
 		"AllyDamageReduction_postfix"	" %"
 		"AllyDamageReduction_label" "Reducción del daño"
 		"ability_ratking_standard_bearer_desc" "Embiste e invoca la bandera de Ratannia para otorgar {g:citadel_inline_attribute:'MoveSpeed'} aumentada, <span class=\"highlight\">inmunidad a las ralentizaciones</span> y <span class=\"highlight\">reducción del daño recibido</span> a todos los aliados cercanos mientras estén cerca de la bandera."
+		"ability_ratking_standard_bearer_t1_desc" "+{s:BonusMoveSpeed} m de velocidad de movimiento y {s:AbilityCooldown} s de tiempo de recarga"
 		"ability_ratking_standard_bearer_t2_desc" "+{s:FlagDuration} s de duración de la bandera y +{s:Radius} m de radio"
 		"ability_ratking_standard_bearer_t3_desc" "+{s:Damage} de daño y +{s:AllyDamageReduction} % de reducción del daño"
 		
@@ -5024,7 +5028,7 @@
 
 		"ability_baba_bench_run"			"Abuelita Patas Largas"
 		"ability_baba_bench_run_quip"	"Salta alto y da una patada con piernas cargadas de Espíritu a cualquiera que esté cerca"
-		"ability_baba_bench_run_desc"	"Las patas de tu banco se extienden, lo que otorga {g:citadel_inline_attribute:'BonusMoveSpeed'}, saltos más altos, <span class=\"highlight\">resistencia a desventajas</span> y <span class=\"highlight\">resistencia cuerpo a cuerpo</span>.<br><br><span class=\"diminish\">Cuerpo a cuerpo ligero:</span> Da una <span class=\"highlight\">patada</span> que hace retroceder a los enemigos.<br><span class=\"diminish\">Cuerpo a cuerpo pesado:</span> Realiza un <span class=\"highlight\">golpe contra el suelo</span> que {g:citadel_inline_attribute:'KnockUp'}, aplica {g:citadel_inline_attribute:'Slow'} e inflige {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Mantén pulsado {g:citadel_binding:'Crouch'} para cargar un salto de gran altura y suéltalo para saltar.</span>"
+		"ability_baba_bench_run_desc"	"Las patas de tu banco se extienden, lo que otorga {g:citadel_inline_attribute:'BonusMoveSpeed'}, saltos más altos, <span class=\"highlight\">resistencia a desventajas</span> y <span class=\"highlight\">resistencia cuerpo a cuerpo</span>.<br><br><span class=\"diminish\">Cuerpo a cuerpo ligero:</span> Da una <span class=\"highlight\">patada</span> que hace retroceder a los enemigos e inflige {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Cuerpo a cuerpo pesado:</span> Realiza un <span class=\"highlight\">golpe contra el suelo</span> que {g:citadel_inline_attribute:'KnockUp'}, aplica {g:citadel_inline_attribute:'Slow'} e inflige {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Mantén pulsado {g:citadel_binding:'Crouch'} para cargar un salto de gran altura y suéltalo para saltar.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed} m⁠/⁠s de velocidad de movimiento"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown} s de tiempo de recarga"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist} % de resistencia y +{s:MeleeLifesteal} % de robo de vida cuerpo a cuerpo"
@@ -5376,7 +5380,7 @@
 		"ability_artist_homingbrush/active" "Tinta Viva"
 		"ability_artist_homingbrush_t2_desc" "Al potenciar, obtienes +{s:BonusFireRatePerStack} % de cadencia de tiro durante {s:StackDuration} s (se acumula hasta {s:MaxStacks} veces)"
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown} s de tiempo de recarga y +{s:MaxDrawDistance} m de distancia máxima del trazo"
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit} s de reducción de los tiempos de recarga por impacto y mejora el escalado"
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier} % de daño balístico, +{s:CooldownReductionPerHit} s de reducción del tiempo de recarga por impacto y escalado del daño espiritual aumentado"
 		
 		"MaxDrawDistance_label" "Tamaño máximo del trazo"
 		"MaxDrawDistance_postvalue_label" "de tamaño máx. del trazo"
@@ -5681,6 +5685,10 @@
 		
 		"citadel_weapon_bebop_set"				"Cura de Humildad"
 		"citadel_weapon_bebop_set_desc"		"Dispara un rayo continuo sin tiempo de recorrido."
+		"citadel_weapon_shiv_set_alt_desc"		"Dispara una fuerte ráfaga de perdigones que consume munición adicional."
+		"citadel_weapon_yamato_set_alt_desc"	"Lanza un dardo explosivo que consume munición adicional."
+		"citadel_weapon_viscous_set_alt_desc"	"Lanza por lo alto una bola pegajosa que explota al impactar y consume munición adicional."
+		"citadel_weapon_deadpack_set_alt_desc"	"Mantén pulsada la tecla de disparar para cargar un disparo potente."
 
 		"citadel_weapon_nano_set"				"La Más Dulce Mentira"
 		"citadel_weapon_dynamo_set"			"La Vonnegun"

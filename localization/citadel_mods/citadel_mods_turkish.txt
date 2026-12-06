@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Bir sonraki merminiz güçlü bir zayıflatma uygulayarak düşmanın hasarını, iyileştirmesini ve hareket hızını azaltır. Ayrıca hedefin mevcut Sağlığına bağlı olarak {g:citadel_inline_attribute:'BonusSpiritDamage'} verir. <br><br>Bu mermi diğerlerinden daha büyüktür ve hedeflerin içinden geçer."
-		"upgrade_cloak_of_opportunity_desc"		"<span class=\"highlight\">Hareket engelleme, sersemletme, zincirleme, hareketsizleştirme veya uyutma</span> uygulayacak bir sonraki zayıflatmayı engeller ve kahramanı <span class=\"highlight\">durdurulamaz</span> hâle getirir. Ayrıca <span class=\"highlight\">bariyer</span> ve fazladan {g:citadel_inline_attribute:'MoveSpeed'} sağlar."
+		"upgrade_cloak_of_opportunity_desc"		"Size <span class=\"highlight\">Sabitleme, Sersemletme, Zincirlenme, Hareketsizleştirme, Uyutma veya Korkutma</span> uygulayabilecek bir sonraki zayıflatmayı engellerseniz <span class=\"highlight\">Durdurulamaz</span> olursunuz. Ayrıca bir <span class=\"highlight\">Bariyer</span> ve ilave {g:citadel_inline_attribute:'MoveSpeed'} kazanırsınız."
 		"upgrade_runed_gauntlets_desc"			"Ağır yakın dövüş saldırısıyla yaptığınız her vuruş mevcut dolum sürenizi azaltır."
 		"upgrade_runed_gauntlets_parry_desc"		"Savuşturmayı yok sayar."
 		"upgrade_electric_slippers_desc"		"Kayarken, mermilerden kaçının, atış hızı kazanın ve etrafınızdaki düşmanlara hasar verin. <span class=\"diminish\"><br><br>Her hedef için dolum süresi ayrıdır.</span>"

@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "投掷魔法卡牌"
 		"citadel_ability_card_toss_desc" "造成武器伤害会召唤随机花色的卡牌。每张卡牌都可以掷出，造成伤害并根据花色施加不同效果。掷出的卡牌会飞向准星下的敌人或目标点。<br><br><span class=\"diminish\">副施法可以掷出第一张卡牌</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage}伤害<br>提升元灵增强系数"
-		"citadel_ability_card_toss_t3_desc" "所有花色都得到增强<br>更高几率出现<span class=\"highlight\">小丑</span>"
+		"citadel_ability_card_toss_t3_desc" "所有花色均得到强化，<span class=\"highlight\">小丑牌</span>的几率更高<br>+{s:CardResourceGenPctScale}% 卡牌召唤速率"
 		"CardResourceGenPctScale_label"				"卡牌召唤速率"
 		"CardResourceGenPctScale_postvalue_label"				"卡牌召唤速率"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1151,6 +1151,7 @@
 		"ability_warden_high_alert"				"意志力"
 		"ability_warden_high_alert_quip"			"获得屏障和移动速度"
 		"ability_warden_high_alert_desc"			"获得一个<span class=\"highlight\">屏障</span>和<span class=\"highlight\">移动速度加成</span>。"
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span>移动速度<br><span class=\"highlight\">+{s:CombatBarrier}</span>屏障"
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown}秒冷却时间<br>+{s:AbilityDuration}秒持续时间"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent}%</span>减益抗性<br>提升屏障增强系数"
 
@@ -1178,7 +1179,7 @@
 		"ability_warden_riot_protocol"			"屹立不倒"
 		"ability_warden_riot_protocol_quip"		"发出脉冲，从敌人身上吸取生命"
 		"ability_warden_riot_protocol_desc"		"充能{s:AbilityCastDelay}秒后，<span class=\"highlight\">发出脉冲，对敌人造成伤害，并基于造成的伤害治疗自身</span>。<br>施放“屹立不倒”期间，<span class=\"highlight\">子弹抗性和元灵抗性</span>会极大提高。<br><br><span class=\"small_diminish\">屹立不倒生效时免疫恐惧。</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS}每秒伤害<br>{s:AbilityCooldown}秒冷却时间"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} 每秒伤害<br>{s:AbilityCooldown}秒 冷却时间<br>+{s:HealthStealPctHero}% 英雄吸血"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration}秒持续时间<br>持续施法期间势不可挡且+{s:BulletResist}%抗性"
 		"modifier_warden_riot_protocol"			"屹立不倒"
 		"modifier_warden_riot_protocol_enemy_debuff"	"减速"
@@ -1422,7 +1423,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"极寒光束"
 		"ability_icebeam_quip"				"施加不断提高的减速效果"
-		"ability_icebeam_desc"				"向前方射出冰冷的冻结能量，<span class=\"highlight\">对目标造成伤害</span> ，并在持续照射目标时逐渐降低其<span class=\"highlight\">移动速度和射速</span>。使用极寒光束时，自身移动速度会降低。该光束还可获取魂魄。"
+		"ability_icebeam_desc"				"向前方射出冰冷的冻结能量，<span class=\"highlight\">对目标造成伤害</span> ，并在持续照射目标时逐渐提升自身伤害，并逐渐降低其<span class=\"highlight\">移动速度和射速</span>。使用极寒光束时，自身移动速度会降低。该光束还可获取魂魄。"
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent}%</span>射速和移动速度"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span>每秒伤害<br>提升元灵增强系数"
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown}秒</span>冷却时间<br>向上次命中目标{s:BeamSplit}米内的敌人额外射出<span class=\"highlight\">{s:BeamSplitCount}道极寒光束</span>"
@@ -2299,9 +2300,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"一网打尽"
 		"modifier_shiv_dash_heal_reduction"		"一网打尽治疗减益"
 		"BurstFireOnHeroHit_postfix"				"秒"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span>元灵抗性<br><span class=\"highlight\">+{s:DashRange}米</span>冲刺距离"
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span>撞击伤害<br><span class=\"highlight\">+{s:DashRange}米</span>冲刺距离"
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span>冲击伤害<br>每次击中英雄<span class=\"highlight\">-{s:CooldownReductionOnHit}秒</span>冷却时间"
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span>元灵抗性<br>每次击中英雄<span class=\"highlight\">-{s:CooldownReductionOnHit}s</span>冷却"
 
 
 		"citadel_ability_shiv_defer_damage"		"缓伤之法"
@@ -2478,7 +2479,7 @@
 
 		"mirage_teleport"		"旅行者"
 		"mirage_teleport_quip"	"传送至友方或敌方英雄所在的位置"
-		"mirage_teleport_desc"	"以小地图上的一个地点为目标。经过短暂等待后会<span class=\"highlight\">传送</span>至该地点。在等待期间受到伤害，或者被眩晕、定身、睡眠或位移类沉默都会使传送中断。<br><br>传送后会获得<span class=\"highlight\">屏障</span>。"
+		"mirage_teleport_desc"	"以小地图上的一个地点为目标。经过短暂等待后会<span class=\"highlight\">传送</span>至该地点。在等待期间受到伤害，或者被眩晕、定身、睡眠或位移类沉默都会使传送中断。<br><br>传送后会获得<span class=\"highlight\">屏障</span>。<br><br>{g:citadel_binding:'AltCast'}能以己方基地的治疗区域为目标。"
 		"MirageTeleportMoveSpeed_conditional"	"传送后"
 		"mirage_teleport_movespeed"		"旅行者 - 额外移动速度"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed}米移动速度<br>+{s:BonusFireRate}%射速"
@@ -2552,7 +2553,7 @@
 		"citadel_ability_tengu_stone_form"			"石像形态"
 		"citadel_ability_tengu_stone_form_quip"		"变身坚石，对附近的敌人造成眩晕"
 		"citadel_ability_tengu_stone_form_desc"		"将自己变为<span class=\"highlight\">坚石</span>砸向地面，对附近的敌人造成<span class=\"highlight\">眩晕和伤害</span>。为自己带来相当于最大生命值一定比例的治疗。"
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration}秒</span>眩晕时间并提升元灵增强系数"
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown}秒</span>冷却时间<br>提升伤害元灵增强系数"
 		"MaxHealthRegen_label"						"最大生命值治疗"
 		"MaxHealthRegen_postvalue_label"						"最大生命值治疗"
 		"MaxHealthRegen_postfix"					"%"
@@ -2586,8 +2587,8 @@
 		"citadel_ability_tengu_airlift"				"空投"
 		"citadel_ability_tengu_airlift_quip"		"死亡从天而降！飞行并向敌人投放友军"
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">抓住一名友军</span>并与其<span class=\"highlight\">一起飞翔</span>。投下友军会引发爆炸，造成{g:citadel_inline_attribute:'SpiritDamage'}。你和友军在飞行结束后获得伤害输出提升。<span class=\"diminish\"><br><br>对友军使用时冷却时间减少{s:CooldownReductionPctOnOthers}%。<br>承受伤害会使本技能暂时无法使用。<br>在空中时，友军无法攻击，造成{s:AllyOutgoingDamagePercent}%伤害。</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"飞行结束时：<br>对{s:hero_name}和友军施加<span class=\"highlight\">{s:AirDropBulletShield}</span>的屏障，会根据元灵力量增强"
-		"citadel_ability_tengu_airlift_t2_desc"		"对击中的敌人施加<span class=\"highlight\">+{s:SlowPercent}%</span>减速，持续<span class=\"highlight\">{s:AirDropDebuffDuration}秒</span>"
+		"citadel_ability_tengu_airlift_t1_desc"		"对击中的敌人施加<span class=\"highlight\">+{s:SlowPercent}%</span>减速，持续<span class=\"highlight\">{s:AirDropDebuffDuration}秒</span>"
+		"citadel_ability_tengu_airlift_t2_desc"		"飞行结束时：<br>对{s:hero_name}和友军施加<span class=\"highlight\">{s:AirDropBulletShield}</span>的屏障，会根据元灵力量增强"
 		"citadel_ability_tengu_airlift_t3_desc"		"<span class=\"highlight\">沉默</span>击中的敌人，持续<span class=\"highlight\">{s:AirDropSilenceDuration}秒</span><br>提升伤害和屏障增强系数"
 		"modifier_airlift_ally"						"空投"
 
@@ -3739,7 +3740,7 @@
 		"ability_vampirebat_lovebites_desc" "子弹会造成额外{g:citadel_inline_attribute:'SpiritDamage'}。技能造成伤害时会积累形成猛烈的<span class=\"highlight\">啮痕</span>，造成{g:citadel_inline_attribute:'BonusSpiritDamage'}.。<br><br><span class=\"diminish\">爱的轻啮对每个目标拥有单独的冷却时间。</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "爱的轻啮"
 		"ability_vampirebat_lovebites_t1_desc" "触发时：<br><span class=\"highlight\">+{s:SlowPercent}%</span>减速，持续{s:SlowDuration}秒"
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span>每颗子弹元灵伤害<br><span class=\"highlight\">+{s:BonusDamage}</span>额外伤害"
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span>每颗子弹元灵伤害<br><span class=\"highlight\">+{s:BonusDamage}</span>额外伤害，元灵增强系数提升"
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown}</span>冷却时间<br>触发时：<span class=\"highlight\">+{s:BonusFireRate}%</span>射速，持续{s:BuffDuration}秒"
 
 		"vampirebat_lovebites" "爱的轻啮"
@@ -4834,7 +4835,7 @@
 		"ability_fencer_lunge_on_proc"		"最高叠加层数触发时"
 
 		"ability_fencer_riposte"	"还击"
-		"ability_fencer_riposte_desc" "准备好<span class=\"highlight\">偏转</span>即将到来的攻击。在成功偏转时，暂时变得<span class=\"highlight\">无敌</span>并选定一个敌方英雄冲向他们，造成<span class=\"highlight\">定身</span>和<span class=\"highlight\">缴械</span>，阻止他们<span class=\"highlight\">格挡</span>并降低他们的<span class=\"highlight\">近战抗性</span>。<br><br><span class=\"diminish\">按{g:citadel_binding:'Ability2'}选择目标。<br>不会对士兵或中立生物触发。</span>"
+		"ability_fencer_riposte_desc" "准备<span class=\"highlight\">偏转</span>所有受到的<span class=\"highlight\">技能</span>和<span class=\"highlight\">近战</span>伤害。成功偏转后，你会短暂<span class=\"highlight\">无敌</span>，并获得向被你偏转了攻击的敌方英雄<span class=\"highlight\">冲刺</span>的能力。击中目标会造成{g:citadel_inline_attribute:'SpiritDamage'}，将其击退，施加{g:citadel_inline_attribute:'Slow'}，并使其无法<span class=\"highlight\">使用耐力</span>。<br><br>偏转期间，<span class=\"highlight\">子弹</span>会被反弹给攻击者。<br><br><span class=\"diminish\">按下{g:citadel_binding:'Ability2'}进行反击。<br>被反弹的子弹不会触发反击。</span>"
 		"RiposteChannelTime_postvalue_label"	"偏转持续时间"
 		"RiposteChannelTime_postfix"			"秒"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4854,11 +4855,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"还击"
-		"ability_fencer_riposte_attack_desc"	"快速向前冲刺，用武器的剑柄击中敌人将其定身并缴械，阻止他们格挡。"
+		"ability_fencer_riposte_attack_desc"	"对你偏了转攻击的目标敌方英雄进行快速冲刺，用武器的剑柄伤害他们，将他们击退，减慢他们的速度并阻止使用耐力。"
 		"MeleeResistReductionDuration_label"			"近战抗性降低持续时间"
 		"MeleeResistReductionDuration_postvalue_label"	"减益持续时间"
 		"MeleeResistReductionDuration_postfix"			"秒"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction}%</span>近战抗性<br><span class=\"highlight\">+{s:ImmobilizeDuration}秒</span>定身时间"
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span>伤害<br><span class=\"highlight\">+{s:SlowDuration}秒</span>减益持续时间"
 		"ability_fencer_riposte_t3_desc"	"对还击目标获得<span class=\"highlight\">{s:TargetLifesteal}%</span>子弹、元灵和近战吸取生命，持续{s:TargetLifestealDuration}秒"
 		"modifier_fencer_riposte_target_lifesteal"		"标记为生命吸取"
 		"TargetLifesteal_label"				"对目标拥有子弹和元灵生命吸取"
@@ -5028,7 +5029,7 @@
 
 		"ability_baba_bench_run"			"长腿老妪"
 		"ability_baba_bench_run_quip"	"长腿老妪：高高跳起再用充满灵力的腿踢飞附近的任何人。"
-		"ability_baba_bench_run_desc"	"你的长凳伸展双腿，获得{g:citadel_inline_attribute:'BonusMoveSpeed'}、更高的跳跃、<span class=\"highlight\">减益抗性</span>和<span class=\"highlight\">近战抗性</span>。<br><br><span class=\"diminish\">近战轻击：</span>发动<span class=\"highlight\">踢腿</span>将敌人击退。<br><span class=\"diminish\">近战重击：</span>发动<span class=\"highlight\">地面重击</span>，施加{g:citadel_inline_attribute:'KnockUp'}、{g:citadel_inline_attribute:'Slow'}，并造成{g:citadel_inline_attribute:'SpiritDamage'}。<br><br><span class=\"diminish\">按住{g:citadel_binding:'Crouch'}为高跳蓄力，然后释放进行跳跃。</span>"
+		"ability_baba_bench_run_desc"	"你的长凳伸展双腿，获得{g:citadel_inline_attribute:'BonusMoveSpeed'}、更高的跳跃、<span class=\"highlight\">减益抗性</span>和<span class=\"highlight\">近战抗性</span>。<br><br><span class=\"diminish\">近战轻击：</span>发动<span class=\"highlight\">踢腿</span>将敌人击退并造成{g:citadel_inline_attribute:'SpiritDamage'}。<br><span class=\"diminish\">近战重击：</span>发动<span class=\"highlight\">地面重击</span>，施加{g:citadel_inline_attribute:'KnockUp'}、{g:citadel_inline_attribute:'Slow'}，并造成{g:citadel_inline_attribute:'SpiritDamage'}。<br><br><span class=\"diminish\">按住{g:citadel_binding:'Crouch'}为高跳蓄力，然后释放进行跳跃。</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed}米移动速度"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown}秒冷却时间"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist}%抗性<br>+{s:MeleeLifesteal}%近战吸取生命"
@@ -5380,7 +5381,7 @@
 		"ability_artist_homingbrush/active" "浓墨重彩"
 		"ability_artist_homingbrush_t2_desc" "强化时：<br>获得+{s:BonusFireRatePerStack}%射速，持续{s:StackDuration}秒，可叠加{s:MaxStacks}次"
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown}秒冷却时间<br>+{s:MaxDrawDistance}米最大绘制距离"
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit}秒每次击中减少冷却<br>提升增强系数"
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier}%子弹伤害<br>+{s:CooldownReductionPerHit}秒每次击中冷却时间减少<br>提升元灵伤害增强系数"
 		
 		"MaxDrawDistance_label" "最大绘图尺寸"
 		"MaxDrawDistance_postvalue_label" "最大绘图尺寸"
@@ -5685,6 +5686,10 @@
 		
 		"citadel_weapon_bebop_set"				"谦卑之训"
 		"citadel_weapon_bebop_set_desc"		"发射连续的激光束，没有子弹飞出"
+		"citadel_weapon_shiv_set_alt_desc"		"发射一团强力的霰弹，会消耗额外弹药"
+		"citadel_weapon_yamato_set_alt_desc"	"发射一枚爆炸飞镖，会消耗额外弹药"
+		"citadel_weapon_viscous_set_alt_desc"	"投掷一团撞击后会爆炸的粘液球，并消耗额外弹药"
+		"citadel_weapon_deadpack_set_alt_desc"	"按住开火键可蓄力发射一发重弹"
 
 		"citadel_weapon_nano_set"				"至甜谎言"
 		"citadel_weapon_dynamo_set"			"冯内古枪"

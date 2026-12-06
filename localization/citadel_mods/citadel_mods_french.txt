@@ -999,7 +999,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Votre prochaine balle applique un effet négatif puissant qui réduit les dégâts infligés, les soins et la vitesse de déplacement de l'adversaire. Elle inflige également des {g:citadel_inline_attribute:'BonusSpiritDamage'} en fonction des PV actuels de la cible. <br><br>La balle est plus grande et traverse les cibles."
-		"upgrade_cloak_of_opportunity_desc"		"Bloque le prochain effet négatif qui appliquerait un <span class=\"highlight\">déplacement bloqué, un étourdissement, un piège, une immobilisation ou un endormissement</span> et deviendra <span class=\"highlight\">intouchable</span>. Accorde également une <span class=\"highlight\">barrière</span> et de la {g:citadel_inline_attribute:'MoveSpeed'} bonus."
+		"upgrade_cloak_of_opportunity_desc"		"Bloque le prochain effet négatif qui appliquerait un <span class=\"highlight\">déplacement bloqué, un étourdissement, un piège, une immobilisation, un endormissement ou une peur</span> et deviendra <span class=\"highlight\">intouchable</span>. Accorde également une <span class=\"highlight\">protection</span> et de la {g:citadel_inline_attribute:'MoveSpeed'} bonus."
 		"upgrade_runed_gauntlets_desc"			"Chaque fois que vous touchez une cible avec une attaque de mêlée lourde, vos temps de recharge existants sont réduits."
 		"upgrade_runed_gauntlets_parry_desc"		"Perce la parade."
 		"upgrade_electric_slippers_desc"		"Pendant une glissade, vous fait éviter les balles, accorde de la cadence de tir et inflige des dégâts aux unités ennemies autour de vous. <span class=\"diminish\"><br><br>Le temps de récupération est propre à chaque cible.</span>"

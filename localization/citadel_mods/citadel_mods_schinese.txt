@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"你的下一颗子弹会施加一个强力的减益效果，降低敌人的伤害输出、治疗和移动速度。还会根据目标的当前生命值造成{g:citadel_inline_attribute:'BonusSpiritDamage'}伤害。<br><br>子弹体积更大，可以穿透目标。"
-		"upgrade_cloak_of_opportunity_desc"		"下一个施加<span class=\"highlight\">移动锁定、眩晕、连锁、定身或睡眠</span>的减益效果会被抵挡，并变为<span class=\"highlight\">势不可挡</span>。还会获得<span class=\"highlight\">屏障</span>和额外{g:citadel_inline_attribute:'MoveSpeed'}"
+		"upgrade_cloak_of_opportunity_desc"		"下一个施加<span class=\"highlight\">移动锁定、眩晕、连锁、定身、睡眠或恐惧</span>的减益效果会被抵挡，并变为<span class=\"highlight\">势不可挡</span>。还会获得<span class=\"highlight\">屏障</span>和额外{g:citadel_inline_attribute:'MoveSpeed'}"
 		"upgrade_runed_gauntlets_desc"			"每次你成功使出近战重击，现有技能的冷却时间都会减少。"
 		"upgrade_runed_gauntlets_parry_desc"		"会穿透格挡。"
 		"upgrade_electric_slippers_desc"		"滑行时，可以躲避子弹，提升射速并对周围敌人造成伤害。<span class=\"diminish\"><br><br>对每个目标的冷却时间相互独立。</span>"

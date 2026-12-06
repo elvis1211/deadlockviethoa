@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Akumulasi:"
 		"HalloweenCandy_postvalue_label"		"Akumulasi:"
+
+		"turkey_pickup_label"		"Kalkun"
+		"modifier_eat_turkey_buff"		"Kenyang"
+		"modifier_eat_turkey_overstuffed"		"Terlalu Kenyang"
 	}
 }

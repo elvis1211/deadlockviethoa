@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"중첩:"
 		"HalloweenCandy_postvalue_label"		"중첩:"
+
+		"turkey_pickup_label"		"칠면조"
+		"modifier_eat_turkey_buff"		"포만"
+		"modifier_eat_turkey_overstuffed"		"과식"
 	}
 }

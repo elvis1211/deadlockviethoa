@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Эффекты:"
 		"HalloweenCandy_postvalue_label"		"Эффекты:"
+
+		"turkey_pickup_label"		"Индейка"
+		"modifier_eat_turkey_buff"		"Сытость"
+		"modifier_eat_turkey_overstuffed"		"Обжорство"
 	}
 }

@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Il tuo prossimo proiettile applica un potente debuff che riduce i danni inflitti, la guarigione e la velocità di movimento del nemico. Inoltre infligge {g:citadel_inline_attribute:'BonusSpiritDamage'} in base alla salute attuale del bersaglio. <br><br>La pallottola è più grande e attraversa i bersagli."
-		"upgrade_cloak_of_opportunity_desc"		"Blocchi il prossimo debuff che applicherebbe <span class=\"highlight\">blocco del movimento, stordimento, incatenamento, immobilizzazione o sonno</span> e diventi <span class=\"highlight\">inarrestabile</span>. Ottieni anche una <span class=\"highlight\">barriera</span> e un bonus alla {g:citadel_inline_attribute:'MoveSpeed'}."
+		"upgrade_cloak_of_opportunity_desc"		"Blocchi il prossimo debuff che applicherebbe <span class=\"highlight\">blocco del movimento, stordimento, incatenamento, immobilizzazione, sonno o paura</span> e diventi <span class=\"highlight\">Inarrestabile</span>. Ottieni anche una <span class=\"highlight\">barriera</span> e un bonus alla {g:citadel_inline_attribute:'MoveSpeed'}."
 		"upgrade_runed_gauntlets_desc"			"Ogni volta che sferri un attacco corpo a corpo pesante, i tuoi tempi di ricarica esistenti si riducono."
 		"upgrade_runed_gauntlets_parry_desc"		"Ignora le parate."
 		"upgrade_electric_slippers_desc"		"Quando scivoli, eviti i proiettili, aumenti la cadenza di fuoco e infliggi danni ai nemici intorno a te. <span class=\"diminish\"><br><br>Il tempo di ricarica è per bersaglio.</span>"

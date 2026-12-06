@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"叠加层数："
 		"HalloweenCandy_postvalue_label"		"叠加层数："
+
+		"turkey_pickup_label"		"火鸡"
+		"modifier_eat_turkey_buff"		"吃饱了"
+		"modifier_eat_turkey_overstuffed"		"吃撑了"
 	}
 }

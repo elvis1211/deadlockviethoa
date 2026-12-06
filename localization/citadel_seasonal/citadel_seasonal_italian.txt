@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Istanze:"
 		"HalloweenCandy_postvalue_label"		"istanze"
+
+		"turkey_pickup_label"		"Tacchino"
+		"modifier_eat_turkey_buff"		"Pancia piena"
+		"modifier_eat_turkey_overstuffed"		"Pancia strapiena"
 	}
 }

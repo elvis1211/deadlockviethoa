@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"次に放たれる弾薬が、敵の与ダメージ、回復効果、移動速度を低下させる強力なデバフを付与する。さらに、対象の現在のHPに応じた{g:citadel_inline_attribute:'BonusSpiritDamage'}も与える<br><br>この弾薬はサイズが大きく、対象を貫通する"
-		"upgrade_cloak_of_opportunity_desc"		"次に付与される<span class=\"highlight\">スタン、束縛、移動不能、睡眠</span>のいずれかのデバフを無効化し、<span class=\"highlight\">アンストッパブル</span>状態になる。さらに、<span class=\"highlight\">バリア</span>と{g:citadel_inline_attribute:'MoveSpeed'}ボーナスを獲得する"
+		"upgrade_cloak_of_opportunity_desc"		"次に付与される<span class=\"highlight\">スタン、束縛、移動不能、睡眠、恐慌</span>のいずれかのデバフを無効化し、<span class=\"highlight\">アンストッパブル</span>状態になる。さらに、<span class=\"highlight\">バリア</span>と{g:citadel_inline_attribute:'MoveSpeed'}ボーナスを獲得する"
 		"upgrade_runed_gauntlets_desc"			"近接強攻撃を命中させるたびに、クールダウンが短縮される"
 		"upgrade_runed_gauntlets_parry_desc"		"パリィを貫通する"
 		"upgrade_electric_slippers_desc"		"スライディング中、弾薬を回避し、発射速度が上昇し、付近にいる敵にダメージを与える<span class=\"diminish\"><br><br>クールダウンは対象ごとに適用される</span>"

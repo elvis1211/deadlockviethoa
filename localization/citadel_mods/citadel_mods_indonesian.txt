@@ -111,7 +111,7 @@
 
 		//Spiritual Overflow
 		"upgrade_tech_overflow_desc"	"Mendapatkan bonus <span class=\"highlight\">Tingkat Tembakan</span>, <span class=\"highlight\">Kekuatan Spirit</span>, dan <span class=\"highlight\">Curi HP Spirit</span> dengan <span class=\"highlight\">mengisi daya</span> saat menembak hero musuh."
-		"modifier_tech_overflow_building" "Meningkatkan Luapan Spirit..."
+		"modifier_tech_overflow_building" "Meningkatkan Luapan Spiritual..."
 
 		"OverflowTechPower_label"		"Kekuatan Spirit"
 
@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Peluru berikutnya menerapkan debuff kuat yang mengurangi damage, kecepatan penyembuhan, dan kecepatan gerakan musuh. Peluru ini juga memberikan {g:citadel_inline_attribute:'BonusSpiritDamage'} berdasarkan Health target saat ini.<br><br>Peluru lebih besar dan menembus target."
-		"upgrade_cloak_of_opportunity_desc"		"Memblokir debuff berikutnya yang akan menerapkan <span class=\"highlight\">penguncian gerakan, Stun, Rantai, Kelumpuhan, atau Tidur</span> dan menjadi <span class=\"highlight\">Tak Terhentikan</span>. Kemudian, mendapatkan <span class=\"highlight\">Pengaman</span> serta bonus {g:citadel_inline_attribute:'MoveSpeed'}"
+		"upgrade_cloak_of_opportunity_desc"		"Memblokir debuff berikutnya yang akan menerapkan <span class=\"highlight\">penguncian gerakan, Stun, Rantai, Kelumpuhan, Tidur, atau Takut</span> dan menjadi <span class=\"highlight\">Tak Terhentikan</span>. Kemudian, mendapatkan <span class=\"highlight\">Pengaman</span> serta bonus {g:citadel_inline_attribute:'MoveSpeed'}"
 		"upgrade_runed_gauntlets_desc"			"Setiap kali kamu melakukan serangan jarak dekat berat, waktu cooldown saat ini dikurangi."
 		"upgrade_runed_gauntlets_parry_desc"		"Menusuk menembus tangkisan."
 		"upgrade_electric_slippers_desc"		"Saat meluncur, kamu menghindari peluru, mendapatkan tingkat tembakan, dan memberikan damage ke musuh di sekitarmu. <span class=\"diminish\"><br><br>Cooldown berlaku per target.</span>"

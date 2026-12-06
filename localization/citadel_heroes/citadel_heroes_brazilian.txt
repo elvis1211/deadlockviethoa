@@ -366,7 +366,7 @@
 		"citadel_ability_card_toss_quip" "Lança cartas teleguiadas"
 		"citadel_ability_card_toss_desc" "Cause dano bélico para invocar cartas. Cada carta pode ser lançada, causando dano e aplicando um efeito diferente dependendo do naipe. Cartas lançadas voam na direção do inimigo ou do ponto sob a sua mira.<br><br><span class=\"diminish\">O uso alternativo lança a primeira carta.</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} de dano e maior multiplicador espiritual"
-		"citadel_ability_card_toss_t3_desc" "Todos os naipes são aprimorados e aumenta a probabilidade de tirar um <span class=\"highlight\">Curinga</span>"
+		"citadel_ability_card_toss_t3_desc" "Todos os naipes são aprimorados e aumenta a probabilidade de tirar um <span class=\"highlight\">Curinga</span><br>+{s:CardResourceGenPctScale}% de taxa de invocação de cartas"
 		"CardResourceGenPctScale_label"				"Taxa de invocação de cartas"
 		"CardResourceGenPctScale_postvalue_label"				"de taxa de invocação de cartas"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1128,6 +1128,7 @@
 		"ability_warden_high_alert"				"Força de Vontade"
 		"ability_warden_high_alert_quip"			"Ganha uma barreira e velocidade de movimento"
 		"ability_warden_high_alert_desc"			"Ganhe uma <span class=\"highlight\">barreira</span> e <span class=\"highlight\">velocidade de movimento adicional</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> de velocidade de movimento e <span class=\"highlight\">+{s:CombatBarrier}</span> de barreira"
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown}s de recarga e +{s:AbilityDuration}s de duração"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent}%</span> de resistência a malefícios e maior multiplicador espiritual para a barreira"
 
@@ -1155,7 +1156,7 @@
 		"ability_warden_riot_protocol"			"Agora ou Nunca"
 		"ability_warden_riot_protocol_quip"		"Emite pulsos que roubam a vida dos inimigos"
 		"ability_warden_riot_protocol_desc"		"Após uma carga de {s:AbilityCastDelay}s, <span class=\"highlight\">libera pulsos que causam dano aos inimigos e converte parte em cura para você</span>.<br>Enquanto canaliza Agora ou Nunca, as suas <span class=\"highlight\">resistências balística e espiritual</span> são aumentadas significativamente.<br><br><span class=\"small_diminish\">Imune a amedrontamentos enquanto Agora ou Nunca estiver ativo.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} de dano por segundo<br>{s:AbilityCooldown}s de recarga"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} de dano por segundo<br>{s:AbilityCooldown}s de recarga<br>+{s:HealthStealPctHero}% de roubo em heróis"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration}s de duração<br>Irrefreável e +{s:BulletResist}% de resistências durante a canalização"
 		"modifier_warden_riot_protocol"			"Agora ou Nunca"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Desaceleração"
@@ -1391,7 +1392,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"Feixe Ártico"
 		"ability_icebeam_quip"				"Aplica uma desaceleração crescente"
-		"ability_icebeam_desc"				"Dispara energia congelada na sua frente, <span class=\"highlight\">causando dano aos alvos</span> e reduzindo progressivamente a <span class=\"highlight\">velocidade de movimento</span> e a <span class=\"highlight\">taxa de disparo</span> conforme mantém o feixe neles. Você tem movimentação desacelerada durante o Feixe Ártico. O feixe também pode colher almas."
+		"ability_icebeam_desc"				"Dispara energia congelada na sua frente, <span class=\"highlight\">causando dano aos alvos</span>, e progressivamente aumentando o seu dano e reduzindo a <span class=\"highlight\">velocidade de movimento</span> e a <span class=\"highlight\">taxa de disparo</span> deles conforme são atingidos pelo feixe. Você tem movimentação desacelerada durante o Feixe Ártico. O feixe também pode colher almas."
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent}%</span> de taxa de disparo e velocidade de movimento"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> de dano por segundo e maior multiplicador espiritual"
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown}s</span> de recarga e dispara <span class=\"highlight\">{s:BeamSplitCount} Feixes Árticos adicionais</span> em até {s:BeamSplit} m de distância do último alvo atingido"
@@ -2263,9 +2264,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"Fatiar e Picar"
 		"modifier_shiv_dash_heal_reduction"		"Redução de cura"
 		"BurstFireOnHeroHit_postfix"				"s"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> de resistência espiritual<br><span class=\"highlight\">+{s:DashRange} m</span> de alcance do avanço"
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> de dano do impacto<br><span class=\"highlight\">+{s:DashRange} m</span> de alcance do avanço"
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> de dano no impacto<br><span class=\"highlight\">-{s:CooldownReductionOnHit}s</span> de recarga por herói atingido"
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> de resistência espiritual<br><span class=\"highlight\">-{s:CooldownReductionOnHit}s</span> de recarga por herói atingido"
 
 
 		"citadel_ability_shiv_defer_damage"		"Sangria"
@@ -2442,7 +2443,7 @@
 		"mirage_teleport_quip"	"Teletransporta-se até um herói aliado ou inimigo"
 		"mirage_teleport_desc"	"Alveja um ponto no minimapa. Após um breve atraso, <span class=\"highlight\">teletransporta-se</span> para esse ponto. Sofrer dano, atordoamento,
 imobilização, adormecimento ou silenciamento de
-movimentação durante o atraso interrompe o teletransporte.<br><br>Após se teletransportar, ganha uma <span class=\"highlight\">barreira</span>."
+movimentação durante o atraso interrompe o teletransporte.<br><br>Após se teletransportar, ganha uma <span class=\"highlight\">barreira</span>.<br><br>{g:citadel_binding:'AltCast'} para alvejar a área curativa da sua base."
 		"MirageTeleportMoveSpeed_conditional"	"Após o teletransporte"
 		"mirage_teleport_movespeed"		"Aceleração do Viajante"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed} m/s de velocidade de movimento e +{s:BonusFireRate}% de taxa de disparo"
@@ -2516,7 +2517,7 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 		"citadel_ability_tengu_stone_form"			"Forma de Pedra"
 		"citadel_ability_tengu_stone_form_quip"		"Transforma-se em uma estátua de pedra e atordoa inimigos próximos"
 		"citadel_ability_tengu_stone_form_desc"		"Transforma-se em uma <span class=\"highlight\">estátua de pedra</span> e esmaga o chão, <span class=\"highlight\">causando dano e atordoamento</span> aos inimigos próximos. Cura você proporcionalmente à sua vida máxima."
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration}s</span> de atordoamento e maior multiplicador espiritual para o dano"
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown}s</span> de recarga e maior multiplicador espiritual para o dano"
 		"MaxHealthRegen_label"						"Vida máxima curada"
 		"MaxHealthRegen_postvalue_label"						"de vida máxima curada"
 		"MaxHealthRegen_postfix"					"%"
@@ -2550,8 +2551,8 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 		"citadel_ability_tengu_airlift"				"Entrega Aérea"
 		"citadel_ability_tengu_airlift_quip"		"Morte aérea! Voe e largue um aliado em inimigos"
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">Agarra um aliado</span> e <span class=\"highlight\">alça voo</span> com ele. Largue o aliado para causar uma explosão de {g:citadel_inline_attribute:'SpiritDamage'}. Aumenta o dano causado por você e pelo aliado ao término do voo.<span class=\"diminish\"><br><br>Tempo de recarga reduzido em {s:CooldownReductionPctOnOthers}% ao usar em aliados.<br>Sofrer dano desativa o uso da habilidade brevemente.<br>Enquanto estiver sendo carregado, o aliado não pode atacar e causa {s:AllyOutgoingDamagePercent}% de dano.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"Ao término do voo: <span class=\"highlight\">{s:AirDropBulletShield}</span> de barreira com multiplicador espiritual para {s:hero_name} e o aliado"
-		"citadel_ability_tengu_airlift_t2_desc"		"<span class=\"highlight\">{s:SlowPercent}%</span> de desaceleração por <span class=\"highlight\">{s:AirDropDebuffDuration}s</span> aos inimigos atingidos"
+		"citadel_ability_tengu_airlift_t1_desc"		"<span class=\"highlight\">{s:SlowPercent}%</span> de desaceleração por <span class=\"highlight\">{s:AirDropDebuffDuration}s</span> aos inimigos atingidos"
+		"citadel_ability_tengu_airlift_t2_desc"		"Ao término do voo: <span class=\"highlight\">{s:AirDropBulletShield}</span> de barreira com multiplicador espiritual para {s:hero_name} e o aliado"
 		"citadel_ability_tengu_airlift_t3_desc"		"<span class=\"highlight\">Silencia</span> por <span class=\"highlight\">{s:AirDropSilenceDuration}s</span> os inimigos atingidos.<br>Aumenta o multiplicador espiritual do dano e da barreira"
 		"modifier_airlift_ally"						"Entrega Aérea"
 
@@ -3689,7 +3690,7 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 		"ability_vampirebat_lovebites_desc" "As suas balas aplicam {g:citadel_inline_attribute:'SpiritDamage'} adicional. Causar dano com as suas habilidades aplica um efeito que, quando carregado, causa uma explosão de {g:citadel_inline_attribute:'BonusSpiritDamage'}. <br><br><span class=\"diminish\">O Beijo da Vampira tem recargas distintas por alvo.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "Beijo da Vampira"
 		"ability_vampirebat_lovebites_t1_desc" "Ao ativar: <span class=\"highlight\">+{s:SlowPercent}%</span> de desaceleração por {s:SlowDuration}s"
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> de dano espiritual por bala<br><span class=\"highlight\">+{s:BonusDamage}</span> de dano adicional"
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> de dano espiritual por bala<br><span class=\"highlight\">+{s:BonusDamage}</span> de dano adicional com maior multiplicador espiritual"
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown}</span> de recarga<br>Ao ativar: <span class=\"highlight\">+{s:BonusFireRate}%</span> de taxa de disparo por {s:BuffDuration}s"
 
 		"vampirebat_lovebites" "Beijo da Vampira"
@@ -4681,7 +4682,7 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 		"LungeDistance_postfix"			" m"
 		"AttackDashRange_postfix"			" m"
 		"ability_fencer_riposte"	"Riposte"
-		"ability_fencer_riposte_desc" "Prepara-se para <span class=\"highlight\">defletir</span> o próximo ataque sofrido. Ao defletir com sucesso, torna-se temporariamente <span class=\"highlight\">invulnerável</span> e avança na direção de um herói inimigo, <span class=\"highlight\">imobilizando</span>, <span class=\"highlight\">desarmando</span>, impedindo de <span class=\"highlight\">aparar</span> e <span class=\"highlight\">reduzindo a resistência a golpes</span>.<br><br><span class=\"diminish\">Pressione {g:citadel_binding:'Ability2'} para selecionar um alvo.<br>Não considera dano de soldados ou inimigos neutros.</span>"
+		"ability_fencer_riposte_desc" "Prepara-se para <span class=\"highlight\">defletir</span> todo dano de <span class=\"highlight\">habilidades<span class=\"highlight\"> e de <span class=\"highlight\">golpes</span> que fosse sofrer. Ao defletir com sucesso, torna-se temporariamente <span class=\"highlight\">invulnerável</span> e ganha a habilidade de avançar até qualquer herói inimigo cujo ataque você defletiu. Ao atingir um deles, causa {g:citadel_inline_attribute:'SpiritDamage'}, empurra-o para trás, aplica {g:citadel_inline_attribute:'Slow'} e impede o <span class=\"highlight\">uso de vigor</span>.<br><br>Enquanto estiver defletindo, <span class=\"highlight\">balas</span> são defletidas na direção do atacante.<br><br><span class=\"diminish\">Pressione {g:citadel_binding:'Ability2'} para contra-atacar.<br>Balas defletidas não acionam o contra-ataque.</span>"
 		"RiposteChannelTime_postvalue_label"	"de duração da deflexão"
 		"RiposteChannelTime_postfix"			"s"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4699,11 +4700,11 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Riposte"
-		"ability_fencer_riposte_attack_desc"	"Avança rapidamente para a frente, usando o pomo da sua arma para imobilizar, desarmar e impedir aparadas de um inimigo."
+		"ability_fencer_riposte_attack_desc"	"Avança rapidamente até o herói inimigo cujo ataque você defletiu, causando dano a ele com o pomo da sua arma, empurrando-o para trás, desacelerando-o e impedindo o uso de vigor."
 		"MeleeResistReductionDuration_label"			"Redução da resist. a golpes"
 		"MeleeResistReductionDuration_postvalue_label"	"de malefício"
 		"MeleeResistReductionDuration_postfix"			"s"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction}%</span> de resistência a golpes e <span class=\"highlight\">+{s:ImmobilizeDuration}s</span> de imobilização"
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> de dano <br><span class=\"highlight\">+{s:SlowDuration}s</span> de duração do malefício"
 		"ability_fencer_riposte_t3_desc"	"Concede <span class=\"highlight\">{s:TargetLifesteal}%</span> de roubo de vida balístico, espiritual e de golpes contra o alvo do Riposte por {s:TargetLifestealDuration}s"
 		"modifier_fencer_riposte_target_lifesteal"		"Roubo de vida do Riposte"
 		"TargetLifesteal_label"				"Roubo de vida bal. e esp. contra o alvo"
@@ -4872,7 +4873,7 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 
 		"ability_baba_bench_run"			"Pernocas da Vovó"
 		"ability_baba_bench_run_quip"	"Pernocas da Vovó: pula alto e chuta qualquer um por perto com pernas espiritualizadas."
-		"ability_baba_bench_run_desc"	"As pernas do seu banco se estendem, concedendo {g:citadel_inline_attribute:'BonusMoveSpeed'}, pulos mais altos, <span class=\"highlight\">resistência a malefícios</span> e <span class=\"highlight\">resistência a golpes</span>.<br><br><span class=\"diminish\">Golpe leve:</span> dá um <span class=\"highlight\">chute</span> que empurra os inimigos para trás.<br><span class=\"diminish\">Golpe pesado:</span> dá um <span class=\"highlight\">salto bomba</span> que aplica {g:citadel_inline_attribute:'KnockUp'} e {g:citadel_inline_attribute:'Slow'}, além de causar {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Segure {g:citadel_binding:'Crouch'} para carregar um pulo impulsionado e solte para pular.</span>"
+		"ability_baba_bench_run_desc"	"As pernas do seu banco se estendem, concedendo {g:citadel_inline_attribute:'BonusMoveSpeed'}, pulos mais altos, <span class=\"highlight\">resistência a malefícios</span> e <span class=\"highlight\">resistência a golpes</span>.<br><br><span class=\"diminish\">Golpe leve:</span> dá um <span class=\"highlight\">chute</span> que empurra os inimigos para trás e causa {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Golpe pesado:</span> dá um <span class=\"highlight\">salto bomba</span> que aplica {g:citadel_inline_attribute:'KnockUp'} e {g:citadel_inline_attribute:'Slow'}, além de causar {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Segure {g:citadel_binding:'Crouch'} para carregar um pulo impulsionado e solte para pular.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed} m/s de velocidade de movimento"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown}s de recarga"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist}% para as resistências<br>+{s:MeleeLifesteal}% de roubo de vida com golpes"
@@ -5210,7 +5211,7 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 		"ability_artist_homingbrush/active" "Tinta Viva"
 		"ability_artist_homingbrush_t2_desc" "Ao fortalecer: ganha +{s:BonusFireRatePerStack}% de taxa de disparo por {s:StackDuration}s, acumulando-se {s:MaxStacks} vezes"
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown}s de recarga<br>+{s:MaxDrawDistance} m de distância máxima do traço"
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit}s de redução de recargas por acerto<br>Maior multiplicador espiritual"
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier}% de dano balístico<br>+{s:CooldownReductionPerHit}s de redução de recarga por acerto<br>Maior multiplicador espiritual"
 		
 		"MaxDrawDistance_label" "Distância máxima do traço"
 		"MaxDrawDistance_postvalue_label" "de distância máx. do traço"
@@ -5487,6 +5488,10 @@ movimentação durante o atraso interrompe o teletransporte.<br><br>Após se tel
 		
 		"citadel_weapon_bebop_set"				"A Singela"
 		"citadel_weapon_bebop_set_desc"		"Dispara um raio contínuo, sem tempo de deslocamento de balas."
+		"citadel_weapon_shiv_set_alt_desc"		"Dispara uma forte rajada de projéteis que usa munição adicional."
+		"citadel_weapon_yamato_set_alt_desc"	"Lança um dardo explosivo que usa munição adicional."
+		"citadel_weapon_viscous_set_alt_desc"	"Arremessa uma bola de gosma que explode no impacto e usa munição adicional."
+		"citadel_weapon_deadpack_set_alt_desc"	"Segure o botão de disparo para carregar um disparo potente."
 
 		"citadel_weapon_nano_set"				"Doce Mentira"
 		"citadel_weapon_dynamo_set"			"Espiã Americana"

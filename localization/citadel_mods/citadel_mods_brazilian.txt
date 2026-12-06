@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"A sua próxima bala aplica um malefício poderoso, que reduz o dano causado, a cura e a velocidade de movimento do inimigo. Além disso, ela causa {g:citadel_inline_attribute:'BonusSpiritDamage'} com base na vida atual do alvo. <br><br>A bala é maior e atravessa os alvos."
-		"upgrade_cloak_of_opportunity_desc"		"Bloqueia o próximo malefício de <span class=\"highlight\">enraizamento, atordoamento, acorrentamento, imobilização ou adormecimento</span> e torna-se <span class=\"highlight\">irrefreável</span>. Também concede uma <span class=\"highlight\">barreira</span> e {g:citadel_inline_attribute:'MoveSpeed'} adicional."
+		"upgrade_cloak_of_opportunity_desc"		"Bloqueia o próximo malefício de <span class=\"highlight\">enraizamento, atordoamento, acorrentamento, imobilização, adormecimento ou amedrontamento</span> e torna-se <span class=\"highlight\">irrefreável</span>. Também concede uma <span class=\"highlight\">barreira</span> e {g:citadel_inline_attribute:'MoveSpeed'} adicional."
 		"upgrade_runed_gauntlets_desc"			"Sempre que você acertar um golpe pesado, reduz as recargas existentes."
 		"upgrade_runed_gauntlets_parry_desc"		"Ignora aparadas."
 		"upgrade_electric_slippers_desc"		"Ao deslizar, esquiva-se de balas, aumenta a taxa de disparo e causa dano aos inimigos próximos. <span class=\"diminish\"><br><br>Recargas distintas por alvo.</span>"

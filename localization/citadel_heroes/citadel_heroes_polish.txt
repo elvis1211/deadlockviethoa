@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "Rzucaj naprowadzające karty."
 		"citadel_ability_card_toss_desc" "Zadawaj obrażenia od broni, aby przywoływać karty losowego koloru. Każdą kartę można rzucić. Rzucona karta zadaje obrażenia i nakłada efekt zależny od swojego koloru. Rzucone karty lecą w stronę wroga lub punktu na celowniku. <br><br><span class=\"diminish\">Użyj alternatywnego rzutu, aby cisnąć pierwszą kartę.</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} pkt. obrażeń oraz zwiększone duchowe skalowanie."
-		"citadel_ability_card_toss_t3_desc" "Wszystkie kolory kart są ulepszone oraz masz większą szansę na <span class=\"highlight\">dżokery</span>."
+		"citadel_ability_card_toss_t3_desc" "Wszystkie kolory są ulepszone, jest większa szansa na <span class=\"highlight\">jokera</span>.<br>+{s:CardResourceGenPctScale}% do przywołania karty."
 		"CardResourceGenPctScale_label"				"Szybkość przywoływania kart"
 		"CardResourceGenPctScale_postvalue_label"				"szybkości przywoływania kart"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1150,6 +1150,7 @@
 		"ability_warden_high_alert"				"Siła Woli"
 		"ability_warden_high_alert_quip"			"Zyskaj barierę i szybkość ruchu."
 		"ability_warden_high_alert_desc"			"Zyskaj <span class=\"highlight\">barierę</span> oraz <span class=\"highlight\">dodatkową szybkość ruchu</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> do szybkości ruchu i <span class=\"highlight\">+{s:CombatBarrier}</span> pkt. bariery."
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown} s do czasu odnowienia oraz +{s:AbilityDuration} s do czasu trwania."
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent}%</span> odporności na osłabienia oraz ulepszone skalowanie bariery."
 
@@ -1177,7 +1178,7 @@
 		"ability_warden_riot_protocol"			"Ostatni Bastion"
 		"ability_warden_riot_protocol_quip"		"Emituj impulsy, które kradną zdrowie wrogów."
 		"ability_warden_riot_protocol_desc"		"Po inkantacji przez {s:AbilityCastDelay} s <span class=\"highlight\">wyzwalasz impulsy, które zadają obrażenia wrogom i leczą cię</span> na podstawie zadanych obrażeń.<br>Podczas inkantowania Ostatniego Bastionu masz znacznie zwiększoną <span class=\"highlight\">odporność na naboje i duchową</span>. Zyskujesz niewrażliwość na przerażenie w czasie działania Ostatniego Bastionu."
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} pkt. obr./s.<br>{s:AbilityCooldown} s do czasu odnowienia."
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} obr./s.<br>{s:AbilityCooldown} s czasu odnowienia.<br>+{s:HealthStealPctHero}% kradzieży życia od bohaterów."
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration} s czasu trwania. Podczas inkantacji stajesz się nie do powstrzymania i otrzymujesz +{s:BulletResist}% odporności."
 		"modifier_warden_riot_protocol"			"Ostatni bastion"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Spowolniono"
@@ -1421,7 +1422,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"Arktyczny Promień"
 		"ability_icebeam_quip"				"Nałóż narastające spowolnienie."
-		"ability_icebeam_desc"				"Wystrzel przed siebie mroźną energię, zadając <span class=\"highlight\">obrażenia celom</span> oraz stopniowo redukując ich <span class=\"highlight\">szybkość ruchu i szybkostrzelność</span> tym więcej, im dłużej utrzymujesz na nich promień. Masz zmniejszoną szybkość ruchu podczas używania arktycznego promienia. Promień może także zbierać dusze."
+		"ability_icebeam_desc"				"Wystrzel przed siebie mroźną energię, która <span class=\"highlight\">zadaje obrażenia celom</span>. Im dłużej utrzymujesz na nich promień, tym bardziej rosną twoje obrażenia, a ich <span class=\"highlight\">prędkość ruchu i szybkostrzelność</span> spadają. Podczas używania Arktycznego Promienia twoja szybkość ruchu jest zmniejszona. Promień może również zabezpieczać dusze."
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent}%</span> szybkostrzelności i szybkości ruchu."
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> pkt. obrażeń na sekundę oraz zwiększone duchowe skalowanie."
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown} s</span> do czasu odnowienia. Wystrzeliwuje <span class=\"highlight\">{s:BeamSplitCount} dodatkowe promienie</span> w odległości {s:BeamSplit} m od ostatniego trafionego celu."
@@ -2298,9 +2299,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"Szatkowanie"
 		"modifier_shiv_dash_heal_reduction"		"Osłabienie leczenia od Szatkowania"
 		"BurstFireOnHeroHit_postfix"				" s"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> odporności duchowej oraz <span class=\"highlight\">+{s:DashRange} m</span> dystansu zrywu."
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> pkt. obrażeń od uderzenia.<br><span class=\"highlight\">+{s:DashRange} m</span> do zasięgu zrywu."
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> pkt. obrażeń po trafieniu.<br><span class=\"highlight\">-{s:CooldownReductionOnHit} s</span> do czasu odnowienia za każdego trafionego bohatera."
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> odporności duchowej.<br><span class=\"highlight\">-{s:CooldownReductionOnHit} s</span> od czasu odnowienia za trafionego bohatera."
 
 
 		"citadel_ability_shiv_defer_damage"		"Upust Krwi"
@@ -2477,7 +2478,7 @@
 
 		"mirage_teleport"		"Podróżnik"
 		"mirage_teleport_quip"	"Teleportuj się do sojuszniczego lub wrogiego bohatera."
-		"mirage_teleport_desc"	"Wskaż miejsce na minimapie. Po chwili <span class=\"highlight\">teleportujesz</span> się w to miejsce. Otrzymanie obrażeń, ogłuszenia, unieruchomienia, uśpienia lub uciszenia ruchu w trakcie oczekiwania przerywa teleportację.<br><br>Po teleportacji zyskujesz <span class=\"highlight\">barierę</span>."
+		"mirage_teleport_desc"	"Wskaż miejsce na minimapie. Po chwili <span class=\"highlight\">teleportuj się</span> w to miejsce. Otrzymanie obrażeń, ogłuszenia, unieruchomienia, uśpienia lub uciszenia ruchu w trakcie oczekiwania przerywa teleportację.<br><br>Po teleportacji zyskujesz <span class=\"highlight\">barierę</span>.<br><br>Naciśnij {g:citadel_binding:'AltCast'}, aby wskazać strefę leczenia w twojej bazie."
 		"MirageTeleportMoveSpeed_conditional"	"Po teleportacji"
 		"mirage_teleport_movespeed"		"Podróżnik – szybszy ruch"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed} m/s do szybkości ruchu i +{s:BonusFireRate}% do szybkostrzelności."
@@ -2551,7 +2552,7 @@
 		"citadel_ability_tengu_stone_form"			"Kamienna Postać"
 		"citadel_ability_tengu_stone_form_quip"		"Zmień się w nieprzepuszczalny kamień i ogłusz pobliskich wrogów."
 		"citadel_ability_tengu_stone_form_desc"		"Zmień się w <span class=\"highlight\">nieprzepuszczalny kamień</span> i uderz w ziemię, <span class=\"highlight\">ogłuszając i zadając obrażenia</span> pobliskim wrogom. Leczy cię o pewien procent twojego maksymalnego zdrowia."
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration} s</span> do czasu trwania ogłuszenia oraz zwiększone skalowanie obrażeń z mocą duchową."
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown} s</span> do czasu odnowienia i zwiększone duchowe skalowanie obrażeń."
 		"MaxHealthRegen_label"						"Przywracanie maksymalnego zdrowia"
 		"MaxHealthRegen_postvalue_label"						"przywracanego maks. zdrowia"
 		"MaxHealthRegen_postfix"					"%"
@@ -2585,8 +2586,8 @@
 		"citadel_ability_tengu_airlift"				"Zrzut z Powietrza"
 		"citadel_ability_tengu_airlift_quip"		"Śmierć z przestworzy! Leć i zrzuć sojusznika na wrogów."
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">Złap sojusznika</span> i <span class=\"highlight\">wzbij się z nim w powietrze</span>. Upuść sojusznika, by spowodować eksplozję, zadając {g:citadel_inline_attribute:'SpiritDamage'}. Ty i twój sojusznik zadajecie większe obrażenia po zakończeniu lotu. <span class=\"diminish\"><br><br>Czas odnowienia zostaje skrócony o {s:CooldownReductionPctOnOthers}% po użyciu na sojuszniku.<br>Otrzymanie obrażeń uniemożliwia użycie zdolności na kilka sekund.<br>Gdy sojusznik jest niesiony, nie może atakować i zadaje {s:AllyOutgoingDamagePercent}% obrażeń.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"Po zakończeniu lotu: <span class=\"highlight\">{s:AirDropBulletShield}</span> pkt. bariery dla {s:hero_name} i sojusznika. Bariera skaluje się z mocą duchową."
-		"citadel_ability_tengu_airlift_t2_desc"		"<span class=\"highlight\">{s:SlowPercent}%</span> spowolnienia na <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> na trafionych wrogach."
+		"citadel_ability_tengu_airlift_t1_desc"		"<span class=\"highlight\">{s:SlowPercent}%</span> spowolnienia na <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> na trafionych wrogach."
+		"citadel_ability_tengu_airlift_t2_desc"		"Po zakończeniu lotu: <span class=\"highlight\">{s:AirDropBulletShield}</span> pkt. bariery dla {s:hero_name} i sojusznika. Bariera skaluje się z mocą duchową."
 		"citadel_ability_tengu_airlift_t3_desc"		"<span class=\"highlight\">Ucisza</span> na <span class=\"highlight\">{s:AirDropSilenceDuration} s</span> po trafieniu wroga.<br>Zwiększa obrażenia i skalowanie bariery."
 		"modifier_airlift_ally"						"Zrzut z Powietrza"
 
@@ -3738,7 +3739,7 @@
 		"ability_vampirebat_lovebites_desc" "Twoje naboje zadają dodatkowo {g:citadel_inline_attribute:'SpiritDamage'}. Zadawanie obrażeń zdolnościami ładuje zjadliwe <span class=\"highlight\">ugryzienie</span>, które zadaje naraz {g:citadel_inline_attribute:'BonusSpiritDamage'}. <br><br><span class=\"diminish\">Malinki mają osobny czas odnowienia dla każdego celu.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "Malinki"
 		"ability_vampirebat_lovebites_t1_desc" "Po aktywacji: <span class=\"highlight\">+{s:SlowPercent}%</span> spowolnienia na {s:SlowDuration} s."
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> pkt. obrażeń duchowych za każdy nabój oraz <span class=\"highlight\">+{s:BonusDamage}</span> pkt. premii do obrażeń."
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> pkt. obrażeń duchowych na nabój oraz <span class=\"highlight\">+{s:BonusDamage}</span> pkt. dodatkowych obrażeń ze zwiększonym duchowym skalowaniem."
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown}</span> do czasu odnowienia.<br>Po aktywacji: <span class=\"highlight\">+{s:BonusFireRate}%</span> szybkostrzelności na {s:BuffDuration} s."
 
 		"vampirebat_lovebites" "Malinki"
@@ -4833,7 +4834,7 @@
 		"ability_fencer_lunge_on_proc"		"Przy aktywacji z maks. liczbą kumulacji:"
 
 		"ability_fencer_riposte"	"Riposta"
-		"ability_fencer_riposte_desc" "Przygotuj się na <span class=\"highlight\">odbicie</span> kolejnego nadchodzącego ataku. Po udanym odbiciu na krótko zyskaj <span class=\"highlight\">nietykalność</span> i namierz wrogiego bohatera, by wykonać zryw w jego stronę. Cel zostaje <span class=\"highlight\">unieruchomiony</span> oraz <span class=\"highlight\">rozbrojony</span>, nie może <span class=\"highlight\">parować</span>, a jego <span class=\"highlight\">odporność na atak wręcz</span> spada.<br><br><span class=\"diminish\">Wciśnij {g:citadel_binding:'Ability2'}, by wybrać cel.<br>Nie aktywuje się przy obrażeniach od żołnierzy ani stworów neutralnych.</span>"
+		"ability_fencer_riposte_desc" "Przygotuj się na <span class=\"highlight\">odbicie</span> wszystkich nadchodzących obrażeń <span class=\"highlight\">od zdolności</span> i <span class=\"highlight\">ataków wręcz</span>. Po udanym odbiciu zyskujesz na krótki czas <span class=\"highlight\">nietykalność</span> i możliwość wykonania zrywu w kierunku wroga, którego atak odbito. Trafienie tego wroga zadaje {g:citadel_inline_attribute:'SpiritDamage'}, odrzuca go, nakłada {g:citadel_inline_attribute:'Slow'} i uniemożliwia <span class=\"highlight\">korzystanie z wytrzymałości</span>.<br><br><span class=\"highlight\">Naboje</span> zostają odbite w kierunku atakującego.<br><br><span class=\"diminish\">Wciśnij {g:citadel_binding:'Ability2'}, by wykonać kontratak.<br>Odbite naboje nie aktywują kontrataku.</span>"
 		"RiposteChannelTime_postvalue_label"	"czasu trwania odbicia"
 		"RiposteChannelTime_postfix"			" s"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4853,11 +4854,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Riposta"
-		"ability_fencer_riposte_attack_desc"	"Wykonaj szybki zryw w przód i unieruchom oraz rozbrój wroga głowicą broni, uniemożliwiając mu parowanie."
+		"ability_fencer_riposte_attack_desc"	"Wykonaj szybki zryw w kierunku obranego za cel wrogiego bohatera, którego atak odbito, zadając mu obrażenia rękojeścią twojej broni, odrzucając go, spowalniając i uniemożliwiając korzystanie z wytrzymałości."
 		"MeleeResistReductionDuration_label"			"Czas trwania redukcji odporności na atak wręcz"
 		"MeleeResistReductionDuration_postvalue_label"	"osłabienia"
 		"MeleeResistReductionDuration_postfix"			" s"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction}%</span> do odporności na atak wręcz i <span class=\"highlight\">+{s:ImmobilizeDuration} s</span> do czasu trwania unieruchomienia."
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> pkt. obrażeń.<br><span class=\"highlight\">+{s:SlowDuration} s</span> do czasu trwania osłabienia."
 		"ability_fencer_riposte_t3_desc"	"Zyskaj <span class=\"highlight\">{s:TargetLifesteal}%</span> kradzieży życia z nabojów, obrażeń duchowych i ataków wręcz przeciwko celowi Riposty na {s:TargetLifestealDuration} s."
 		"modifier_fencer_riposte_target_lifesteal"		"Oznaczony do kradzieży życia"
 		"TargetLifesteal_label"				"Kradzież życia przeciw celowi"
@@ -5027,7 +5028,7 @@
 
 		"ability_baba_bench_run"			"Babcia Długonoga"
 		"ability_baba_bench_run_quip"	"Babcia Długonoga: skacz wysoko i kopnij każdego w pobliżu duchowo naładowanymi nogami."
-		"ability_baba_bench_run_desc"	"Nogi ławki wydłużają się, zapewniając {g:citadel_inline_attribute:'BonusMoveSpeed'}, wyższe skoki, <span class=\"highlight\">odporność na osłabienia</span> i <span class=\"highlight\">odporność na ataki wręcz</span>.<br><br><span class=\"diminish\">Lekki atak wręcz:</span> wykonaj <span class=\"highlight\">kopnięcie</span>, które odrzuca wrogów.<br><span class=\"diminish\">Mocny atak wręcz:</span> wykonaj <span class=\"highlight\">uderzenie w ziemię</span>, które <panel class=\"InlineAttributeIcon KnockUp\" replacechar=\"_\"><span class=\"InlineAttributeName KnockUp\">wyrzuca w powietrze</span> i nakłada na wrogów {g:citadel_inline_attribute:'Slow'} oraz zadaje {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Przytrzymaj {g:citadel_binding:'Crouch'}, aby naładować wysoki skok. Puść, aby skoczyć.</span>"
+		"ability_baba_bench_run_desc"	"Nogi ławki wydłużają się, zapewniając {g:citadel_inline_attribute:'BonusMoveSpeed'}, wyższe skoki, <span class=\"highlight\">odporność na osłabienia</span> i <span class=\"highlight\">odporność na ataki wręcz</span>.<br><br><span class=\"diminish\">Lekki atak wręcz:</span> wykonaj <span class=\"highlight\">kopnięcie</span>, które odrzuca wrogów i zadaje {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Mocny atak wręcz:</span> wykonaj <span class=\"highlight\">uderzenie w ziemię</span>, które <panel class=\"InlineAttributeIcon KnockUp\" replacechar=\"_\"><span class=\"InlineAttributeName KnockUp\">wyrzuca w powietrze</span> i nakłada na wrogów {g:citadel_inline_attribute:'Slow'} oraz zadaje {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Przytrzymaj {g:citadel_binding:'Crouch'}, aby naładować wysoki skok. Puść, aby skoczyć.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed} m/s do szybkości ruchu"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown} s czasu odnowienia."
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist}% odporności.<br>+{s:MeleeLifesteal}% kradzieży życia z ataków wręcz."
@@ -5379,7 +5380,7 @@
 		"ability_artist_homingbrush/active" "Żywy Tusz"
 		"ability_artist_homingbrush_t2_desc" "Po wzmocnieniu: zyskujesz +{s:BonusFireRatePerStack}% do szybkostrzelności na {s:StackDuration} s, kumuluje się do {s:MaxStacks} razy."
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown} s czasu odnowienia.<br>+{s:MaxDrawDistance} m maks. rozmiaru rysunku."
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit} s redukcji czasu odnowienia za trafienie.<br>Ulepszone duchowe skalowanie."
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier}% do obrażeń od nabojów.<br>+{s:CooldownReductionPerHit} s do skrócenia czasu odnowienia za trafienie.<br>Zwiększone skalowanie obrażeń duchowych."
 		
 		"MaxDrawDistance_label" "Maks. rozmiar rysunku"
 		"MaxDrawDistance_postvalue_label" "maks. rozmiaru rysunku"
@@ -5684,6 +5685,10 @@
 		
 		"citadel_weapon_bebop_set"				"Gorzka Pigułka"
 		"citadel_weapon_bebop_set_desc"		"Wystrzeliwuje nieprzerwaną wiązkę bez przemieszczania się pocisków."
+		"citadel_weapon_shiv_set_alt_desc"		"Wystrzeliwuje potężną salwę śrucin, która zużywa dodatkową amunicję."
+		"citadel_weapon_yamato_set_alt_desc"	"Wystrzeliwuje wybuchową strzałę, która zużywa dodatkową amunicję."
+		"citadel_weapon_viscous_set_alt_desc"	"Wyrzuca kulę mazi, która wybucha przy trafieniu i zużywa dodatkową amunicję."
+		"citadel_weapon_deadpack_set_alt_desc"	"Przytrzymaj przycisk strzału, aby naładować jeden mocny strzał."
 
 		"citadel_weapon_nano_set"				"Najsłodsze Kłamstwo"
 		"citadel_weapon_dynamo_set"			"Vonnegnat"

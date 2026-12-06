@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "Lanci delle carte autoguidate"
 		"citadel_ability_card_toss_desc" "Infliggi danni da arma per evocare carte di un seme a caso. Ogni carta può essere lanciata, infliggendo danni e applicando un effetto diverso a seconda del seme. Le carte lanciate volano verso il nemico o il punto a cui miri. <br><br><span class=\"diminish\">L'uso alternativo lancia la prima carta</span>."
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} danni e aumento del moltiplicatore spirituale"
-		"citadel_ability_card_toss_t3_desc" "Tutti i semi sono migliorati e le probabilità di ottenere <span class=\"highlight\">jolly</span> sono aumentate"
+		"citadel_ability_card_toss_t3_desc" "Tutti i semi sono potenziati, con una maggiore probabilità di essere <span class=\"highlight\">jolly</span> e +{s:CardResourceGenPctScale}% di velocità di evocazione delle carte"
 		"CardResourceGenPctScale_label"				"Frequenza di evocazione delle carte"
 		"CardResourceGenPctScale_postvalue_label"				"di frequenza di evocazione delle carte"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1150,6 +1150,7 @@
 		"ability_warden_high_alert"				"Forza di volontà"
 		"ability_warden_high_alert_quip"			"Ottieni una barriera e velocità di movimento"
 		"ability_warden_high_alert_desc"			"Ottieni una <span class=\"highlight\">barriera</span> e <span class=\"highlight\">velocità di movimento bonus</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> di velocità di movimento e <span class=\"highlight\">+{s:CombatBarrier}</span> di barriera"
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown} s di tempo di ricarica e +{s:AbilityDuration} s di durata"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent}%</span> di resistenza ai debuff e miglioramento del moltiplicatore della barriera"
 
@@ -1177,7 +1178,7 @@
 		"ability_warden_riot_protocol"			"Ultima spiaggia"
 		"ability_warden_riot_protocol_quip"		"Emetti impulsi che rubano salute ai nemici"
 		"ability_warden_riot_protocol_desc"		"Dopo una carica di {s:AbilityCastDelay} s, <span class=\"highlight\">emetti degli impulsi che danneggiano i nemici e ti guariscono</span> in base ai danni inflitti. <br>Durante la canalizzazione di Ultima spiaggia, la tua <span class=\"highlight\">resistenza balistica e spirituale</span> aumenta significativamente.<br><br><span class=\"small_diminish\">Immune alla paura mentre Ultima spiaggia è attiva.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} danni al secondo e {s:AbilityCooldown} s di tempo di ricarica"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} danni al secondo, {s:AbilityCooldown} s di tempo di ricarica e +{s:HealthStealPctHero}% di prosciugamento della salute degli eroi"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration} s di durata, inarrestabile e +{s:BulletResist}% di resistenza durante la canalizzazione"
 		"modifier_warden_riot_protocol"			"Ultima spiaggia"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Rallentamento"
@@ -1421,7 +1422,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"Raggio polare"
 		"ability_icebeam_quip"				"Provochi un rallentamento crescente"
-		"ability_icebeam_desc"				"Scagli un'energia gelida di fronte a te, <span class=\"highlight\">danneggiando i bersagli</span> e riducendone progressivamente la <span class=\"highlight\">cadenza di fuoco e la velocità di movimento</span> man mano che questi restano colpiti dal raggio. Hai una velocità di movimento ridotta durante l'uso di Raggio polare. Il raggio può anche recuperare le anime."
+		"ability_icebeam_desc"				"Scagli un'energia gelida di fronte a te, <span class=\"highlight\">danneggiando i bersagli</span>, aumentando progressivamente i tuoi danni e riducendo la loro <span class=\"highlight\">cadenza di fuoco e velocità di movimento</span> man mano che restano colpiti dal raggio. Hai una velocità di movimento ridotta durante l'uso di Raggio polare. Il raggio può anche recuperare le anime."
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent}%</span> di cadenza di fuoco e velocità di movimento"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> danni al secondo e aumento del moltiplicatore spirituale"
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown} s</span> di tempo di ricarica ed emette <span class=\"highlight\">{s:BeamSplitCount} Raggi polari aggiuntivi</span> entro {s:BeamSplit} m dall'ultimo bersaglio colpito"
@@ -2298,9 +2299,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"Fatto a pezzi"
 		"modifier_shiv_dash_heal_reduction"		"Debuff sulla guarigione per Fatto a pezzi"
 		"BurstFireOnHeroHit_postfix"				" s"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> di resistenza spirituale e <span class=\"highlight\">+{s:DashRange} m</span> di gittata dello scatto"
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> danni da impatto e <span class=\"highlight\">+{s:DashRange} m</span> di gittata dello scatto"
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> danni da impatto e <span class=\"highlight\">-{s:CooldownReductionOnHit} s</span> di tempo di ricarica per eroe colpito"
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> di resistenza spirituale e <span class=\"highlight\">-{s:CooldownReductionOnHit} s</span> di tempo di ricarica per eroe colpito"
 
 
 		"citadel_ability_shiv_defer_damage"		"Salasso"
@@ -2477,7 +2478,7 @@
 
 		"mirage_teleport"		"Viaggiatore"
 		"mirage_teleport_quip"	"Ti teletrasporti su un alleato o un eroe nemico"
-		"mirage_teleport_desc"	"Scegli un punto sulla minimappa. Dopo una breve attesa, <span class=\"highlight\">ti teletrasporti</span> in quella posizione. Se subisci danni o stordimenti, immobilizzazioni, addormentamenti o silenziamenti dei movimenti durante il periodo di attesa, il teletrasporto si interrompe.<br><br>Dopo il teletrasporto, ottieni una <span class=\"highlight\">barriera</span>."
+		"mirage_teleport_desc"	"Scegli un punto sulla minimappa. Dopo una breve attesa, <span class=\"highlight\">ti teletrasporti</span> in quella posizione. Se subisci danni o stordimenti, immobilizzazioni, addormentamenti o silenziamenti dei movimenti durante il periodo di attesa, il teletrasporto si interrompe.<br><br>Dopo il teletrasporto, ottieni una <span class=\"highlight\">barriera</span>.<br><br>{g:citadel_binding:'AltCast'} per selezionare l'area di guarigione della tua base."
 		"MirageTeleportMoveSpeed_conditional"	"Dopo il teletrasporto"
 		"mirage_teleport_movespeed"		"Viaggiatore - Movimento bonus"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed} m/s di velocità di movimento e +{s:BonusFireRate}% di cadenza di fuoco"
@@ -2551,7 +2552,7 @@
 		"citadel_ability_tengu_stone_form"			"Forma rocciosa"
 		"citadel_ability_tengu_stone_form_quip"		"Ti trasformi in una roccia impenetrabile e stordisci i nemici nelle vicinanze"
 		"citadel_ability_tengu_stone_form_desc"		"Ti trasformi in una <span class=\"highlight\">roccia impenetrabile</span> e ti schianti al suolo, <span class=\"highlight\">stordendo e danneggiando</span> i nemici vicini. Guarisci per una percentuale della tua salute max."
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration} s</span> di durata dello stordimento e aumento del moltiplicatore spirituale dei danni"
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown} s</span> di tempo di ricarica e aumento del moltiplicatore spirituale dei danni"
 		"MaxHealthRegen_label"						"Guarigione max"
 		"MaxHealthRegen_postvalue_label"						"di guarigione max"
 		"MaxHealthRegen_postfix"					"%"
@@ -2585,8 +2586,8 @@
 		"citadel_ability_tengu_airlift"				"Aviolancio"
 		"citadel_ability_tengu_airlift_quip"		"Morte dall'alto! Voli e sganci un alleato sui nemici"
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">Afferri un alleato</span> e <span class=\"highlight\">prendi il volo</span> con esso. Lo lasci cadere per provocare un'esplosione, infliggendo {g:citadel_inline_attribute:'SpiritDamage'}. Al termine del volo, tu e il tuo alleato aumentate i danni inflitti. <span class=\"diminish\">Tempo di ricarica ridotto del {s:CooldownReductionPctOnOthers}% quando si usa sugli alleati.<br>Subire danni disabilita brevemente l'uso dell'abilità.<br>Quando siete in volo, il tuo alleato non può attaccare e infligge {s:AllyOutgoingDamagePercent}% di danni.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"Al termine del volo: <span class=\"highlight\">{s:AirDropBulletShield}</span> di barriera con moltiplicatore del potere spirituale per {s:hero_name} e l'alleato"
-		"citadel_ability_tengu_airlift_t2_desc"		"<span class=\"highlight\">+{s:SlowPercent}%</span> di rallentamento per <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> quando si colpisce un nemico"
+		"citadel_ability_tengu_airlift_t1_desc"		"<span class=\"highlight\">+{s:SlowPercent}%</span> di rallentamento per <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> quando si colpisce un nemico"
+		"citadel_ability_tengu_airlift_t2_desc"		"Al termine del volo: <span class=\"highlight\">{s:AirDropBulletShield}</span> di barriera con moltiplicatore del potere spirituale per {s:hero_name} e l'alleato"
 		"citadel_ability_tengu_airlift_t3_desc"		"<span class=\"highlight\">Silenzi</span> per <span class=\"highlight\">{s:AirDropSilenceDuration} s</span> i nemici colpiti e il moltiplicatore dei danni e della barriera aumenta"
 		"modifier_airlift_ally"						"Aviolancio"
 
@@ -3738,7 +3739,7 @@
 		"ability_vampirebat_lovebites_desc" "I tuoi proiettili applicano {g:citadel_inline_attribute:'SpiritDamage'} extra. Infliggendo danni le tue abilità si caricano di un <span class=\"highlight\">morso</span> feroce, che infligge una raffica di {g:citadel_inline_attribute:'BonusSpiritDamage'}. <br><br><span class=\"diminish\">Morsi d'amore ha un tempo di ricarica unico per ogni bersaglio.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "Morsi d'amore"
 		"ability_vampirebat_lovebites_t1_desc" "All'attivazione: <span class=\"highlight\">+{s:SlowPercent}%</span> di rallentamento per {s:SlowDuration} s"
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> danni spirituali per proiettile e <span class=\"highlight\">+{s:BonusDamage}</span> danni bonus"
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> danni spirituali per proiettile e <br><span class=\"highlight\">+{s:BonusDamage}</span> danni bonus con moltiplicatore spirituale aumentato"
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown} s</span> di tempo di ricarica <br>All'attivazione: <span class=\"highlight\">+{s:BonusFireRate}%</span> di frequenza di fuoco per {s:BuffDuration} s"
 
 		"vampirebat_lovebites" "Morsi d'amore"
@@ -4194,7 +4195,7 @@
 		//-----------------------------------------------------------------------------
 		// BookWorm
 		//-----------------------------------------------------------------------------
-		"hero_bookworm_lore"			"Figlia di un commerciante di libri rari, Paige cresce in un ambiente domestico amorevole in cui regna la gentilezza, la magia e l'arte di narrare le storie. Mentre Paige, com'è naturale che sia, rispetta i valori impartiti dai suoi genitori, il suo fratellino Bryce è tutt'altra storia.\n\nAdolescente ribelle, Bryce non solo non riesce a sopportare i modi smielati della sua famiglia, ma anche il loro rifiuto di farlo dilettare nelle arti magiche, ritenute troppo pericolose. Paige le ha provate tutte per tenerlo lontano dai guai, ma come succede per la maggior parte degli adolescenti, più sua sorella maggiore cerca di dirgli cosa sia meglio per lui, più lui la respinge.\n\nPaige non sa cos'abbia fatto Bryce per essere cacciato di casa... sa solo che, tornata a casa dalla biblioteca, scopre che suo fratello se n'è andato e i suoi genitori sono in lacrime.\n\nI giorni diventano settimane, mesi e anni. Paige cresce e diventa una bibliomante di talento, guadagnandosi da vivere come narratrice nelle biblioteche dei cinque distretti; e mentre i suoi genitori non ne parlano più di cosa sia successo a Bryce, l'ossessione di Paige di ritrovarlo cresce sempre più. Scoprirà cos'è successo a suo fratello... e nessun uomo o divinità potrà ostacolarla."
+		"hero_bookworm_lore"			"Figlia di un commerciante di libri rari, Paige cresce in un ambiente domestico amorevole in cui regna la gentilezza, la magia e l'arte di narrare le storie. Mentre Paige, com'è naturale che sia, rispetta i valori impartiti dai suoi genitori, il suo fratellino Bryce è tutt'altra storia.\n\nAdolescente ribelle, Bryce non solo non riesce a sopportare i modi smielati della sua famiglia, ma anche il loro rifiuto di farlo dilettare nelle arti magiche, ritenute troppo pericolose. Paige le ha provate tutte per tenerlo lontano dai guai, ma come succede per la maggior parte degli adolescenti, più sua sorella maggiore cerca di dirgli cosa sia meglio per lui, più lui la respinge.\n\nPaige non sa cos'abbia fatto Bryce per essere cacciato di casa... sa solo che, tornata a casa dalla biblioteca, scopre che suo fratello se n'è andato e i suoi genitori sono in lacrime.\n\nI giorni diventano settimane, mesi e anni. Paige cresce e diventa una bibliomante di talento, guadagnandosi da vivere come raccontastorie nelle biblioteche dei cinque distretti; e mentre i suoi genitori non ne parlano più di cosa sia successo a Bryce, l'ossessione di Paige di ritrovarlo cresce sempre più. Scoprirà cos'è successo a suo fratello... e nessun uomo o divinità potrà ostacolarla."
 		
 		"Citadel_Bookworm_HeroTag_1" "Altruista"
 		"Citadel_Bookworm_HeroTag_2" "Protettrice"
@@ -4833,7 +4834,7 @@
 		"ability_fencer_lunge_on_proc"		"Attivazione con istanze max"
 
 		"ability_fencer_riposte"	"Parata e risposta"
-		"ability_fencer_riposte_desc" "Ti prepari a <span class=\"highlight\">parare</span> il prossimo attacco in arrivo. Se la parata ha successo, diventi <span class=\"highlight\">invulnerabile</span> per un breve periodo e avanzi con uno scatto in avanti verso un eroe nemico, <span class=\"highlight\">immobilizzandolo</span> e <span class=\"highlight\">disarmandolo</span>, impedendogli di <span class=\"highlight\">eseguire parate</span> e riducendone la <span class=\"highlight\">resistenza agli attacchi corpo a corpo</span>.<br><br><span class=\"diminish\">Premi {g:citadel_binding:'Ability2'} per selezionare un bersaglio.<br>Non si attiva contro i soldati o i danni di neutrali.</span>"
+		"ability_fencer_riposte_desc" "Ti prepari a <span class=\"highlight\">deviare</span> tutti i danni delle <span class=\"highlight\">abilità</span> e <span class=\"highlight\">corpo a corpo</span> ricevuti. Se la deviazione riesce, diventi brevemente <span class=\"highlight\">invulnerabile</span> e ottieni la capacità di scattare verso un eroe nemico di cui hai deviato l'attacco. Colpirlo infligge {g:citadel_inline_attribute:'SpiritDamage'}, lo respinge, applica {g:citadel_inline_attribute:'Slow'} e ne impedisce l'<span class=\"highlight\">uso della stamina</span>.<br><br>Durante la deviazione, le <span class=\"highlight\">pallottole</span> vengono riflesse contro l'attaccante.<br><br><span class=\"diminish\">Premi {g:citadel_binding:'Ability2'} per contrattaccare.<br>Le pallottole riflesse non attivano il contrattacco.</span>"
 		"RiposteChannelTime_postvalue_label"	"di durata della parata"
 		"RiposteChannelTime_postfix"			" s"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4853,11 +4854,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Parata e risposta"
-		"ability_fencer_riposte_attack_desc"	"Esegui un rapido scatto in avanti, immobilizzando e disarmando un nemico con il pomo della tua arma, impedendogli di parare."
+		"ability_fencer_riposte_attack_desc"	"Esegui un rapido scatto verso l'eroe nemico bersaglio di cui hai deviato l'attacco, infliggendogli danni con il pomolo della tua arma, respingendolo, applicando un rallentamento e impedendogli di usare la stamina."
 		"MeleeResistReductionDuration_label"			"Durata riduzione resist. corpo a corpo"
 		"MeleeResistReductionDuration_postvalue_label"	"di durata debuff"
 		"MeleeResistReductionDuration_postfix"			" s"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction}%</span> di resistenza corpo a corpo e <span class=\"highlight\">+{s:ImmobilizeDuration} s</span> di durata dell'immobilizzazione"
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> danni e <span class=\"highlight\">+{s:SlowDuration} s</span> di durata del debuff"
 		"ability_fencer_riposte_t3_desc"	"Ottieni <span class=\"highlight\">{s:TargetLifeSteal}%</span> di prosciugamento della salute balistico, spirituale e corpo a corpo contro il bersaglio di Parata e risposta per {s:targetLifestealDuration} s"
 		"modifier_fencer_riposte_target_lifesteal"		"Prosciug. salute Parata e risposta"
 		"TargetLifesteal_label"				"Prosciug. salute vs bersaglio"
@@ -5027,7 +5028,7 @@
 
 		"ability_baba_bench_run"			"Nonna gambelunghe"
 		"ability_baba_bench_run_quip"	"Nonna gambelunghe: salta in alto e calcia chiunque sia nelle vicinanze con gambe caricate spiritualmente."
-		"ability_baba_bench_run_desc"	"Le gambe della tua panchina si allungano, conferendoti {g:citadel_inline_attribute:'BonusMoveSpeed'}, salti più alti, <span class=\"highlight\">resistenza ai debuff</span> e <span class=\"highlight\">resistenza agli attacchi corpo a corpo</span>.<br><br><span class=\"diminish\">Corpo a corpo leggero:</span> esegui un <span class=\"highlight\">calcio</span> che respinge i nemici.<br><span class=\"diminish\">Corpo a corpo pesante:</span> esegui uno <span class=\"highlight\">schianto al suolo</span> che applica {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'} e infligge {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Tieni premuto {g:citadel_binding:'Crouch'} per caricare un salto alto, rilascia per saltare.</span>"
+		"ability_baba_bench_run_desc"	"Le gambe della tua panchina si allungano, conferendoti {g:citadel_inline_attribute:'BonusMoveSpeed'}, salti più alti, <span class=\"highlight\">resistenza ai debuff</span> e <span class=\"highlight\">resistenza agli attacchi corpo a corpo</span>.<br><br><span class=\"diminish\">Corpo a corpo leggero:</span> esegui un <span class=\"highlight\">calcio</span> che respinge i nemici e infligge {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Corpo a corpo pesante:</span> esegui uno <span class=\"highlight\">schianto al suolo</span> che applica {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'} e infligge {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Tieni premuto {g:citadel_binding:'Crouch'} per caricare un salto alto, rilascia per saltare.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed} m/s di velocità di movimento"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown} s di tempo di ricarica"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist}% di resistenza e +{s:MeleeLifesteal}% di prosciugamento della salute corpo a corpo"
@@ -5379,7 +5380,7 @@
 		"ability_artist_homingbrush/active" "Inchiostro vivente"
 		"ability_artist_homingbrush_t2_desc" "All'uso: ottieni +{s:BonusFireRatePerStack}% di cadenza di fuoco per {s:StackDuration} s, accumulando fino a {s:MaxStacks} istanze"
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown} s di tempo di ricarica e +{s:MaxDrawDistance} m di gittata massima"
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit} s di riduzione del tempo di ricarica per colpo e miglioramento del moltiplicatore"
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier}% di danni balistici,  +{s:CooldownReductionPerHit} s di riduzione del tempo di ricarica per colpo e moltiplicatore dei danni spirituali aumentato"
 		
 		"MaxDrawDistance_label" "Dimensione max disegno"
 		"MaxDrawDistance_postvalue_label" "di dimensione max disegno"
@@ -5684,6 +5685,10 @@
 		
 		"citadel_weapon_bebop_set"				"Bagno d'umiltà"
 		"citadel_weapon_bebop_set_desc"		"Spara un raggio continuo senza impiego di pallottole."
+		"citadel_weapon_shiv_set_alt_desc"		"Spara una pesante raffica di pallottole che consuma munizioni extra"
+		"citadel_weapon_yamato_set_alt_desc"	"Lancia un dardo esplosivo che consuma munizioni extra"
+		"citadel_weapon_viscous_set_alt_desc"	"Lancia una palla di melma che esplode all'impatto e consuma munizioni extra"
+		"citadel_weapon_deadpack_set_alt_desc"	"Tieni premuto Fuoco per caricare un singolo sparo pesante"
 
 		"citadel_weapon_nano_set"				"La bugia più dolce"
 		"citadel_weapon_dynamo_set"			"Pistola Vonne"
@@ -5933,7 +5938,7 @@
 		"hero_lash_lore"				"Jacob Lash è un bastardo."
 		"hero_krill_lore"				"Mo e Krill sono membri dei Ratti delle cloache, un'organizzazione che agevola gli scambi commerciali illegali e altre attività economiche tra i vari quartieri di New York grazie a una rete di tunnel sotterranei. Sebbene la maggior parte dei rappresentanti della malavita di New York rispetti il lavoro svolto dai Ratti, di tanto in tanto una banda cerca di usare la rete di tunnel per le proprie vendette personali... è a questo punto che Mo e Krill entrano in azione e ricordano alla città intera cosa può succedere a chiunque non rispetti la loro ospitalità."
 		"hero_nano_lore"				"Un tempo membro decorato della Baxter Society, Calico lasciò l'augusto ordine quando si rese conto che uccidere mostri gratis era meno redditizio che uccidere persone per denaro.<br><br>Ora, ricercatissima assassina a contratto, Calico sta vivendo i momenti migliori della sua vita, mettendo fine a quella degli altri."
-		"hero_orion_lore"				"Membro fondatore della \"Baxter Society\", Wesley Artiglio grigio ha passato quasi 40 anni a dare la caccia ai mostri che predavano il genere umano, prima di decidere finalmente di cercare un sostituto e appendere l'arco al chiodo. I doveri di Artiglio grigio non gli permettevano di trascorrere molto tempo con sua moglie e suo figlio, e ora che suo figlio si è fatto una famiglia tutta sua, Artiglio grigio si è reso conto che quella era la sua ultima possibilità di ricongiungersi con le persone amate.<br><br>La vita da pensionato faceva proprio al caso di Wesley: recuperava il tempo perso con sua moglie, coccolava i suoi nipoti, preparava il pranzo per tutta la famiglia ogni mercoledì. Insomma, era felice.<br><br>Poi ricevette una chiamata.<br><br>Le autorità sostennero che fu solo uno strano incidente... che l'incendio rase al suolo la casa di suo figlio prima che qualcuno di loro fosse riuscito a scappare. Ma Wesley sapeva bene com'era andata. La moglie di suo figlio era un'Ixiana che avrebbe potuto spegnere le fiamme con il solo pensiero. Se i loro corpi furono rinvenuti carbonizzati, dovevano essere morti molto prima che divampasse l'incendio.<br><br>E così Artiglio grigio imbracciò nuovamente il suo arco, e quando spunterà fuori il responsabile ci sarà una sanguinosa resa dei conti."
+		"hero_orion_lore"				"Membro fondatore della \"Baxter Society\", Wesley Artiglio grigio ha passato quasi 40 anni a dare la caccia ai mostri che predavano il genere umano, prima di decidere finalmente di cercare un sostituto e appendere l'arco al chiodo. I doveri di Artiglio grigio non gli permettevano di trascorrere molto tempo con sua moglie e suo figlio, e ora che suo figlio si è fatto una famiglia tutta sua, Artiglio grigio si è reso conto che quella era la sua ultima possibilità di ricongiungersi con le persone amate.<br><br>La vita da pensionato faceva proprio al caso di Wesley: recuperava il tempo perso con sua moglie, coccolava i suoi nipoti, preparava il pranzo per tutta la famiglia ogni mercoledì. Insomma, era felice.<br><br>Poi ricevette una chiamata.<br><br>Le autorità sostennero che fu solo uno strano incidente... che l'incendio rase al suolo la casa di suo figlio prima che qualcuno di loro fosse riuscito a scappare. Ma Wesley sapeva bene com'era andata. La moglie di suo figlio era un'ixiana che avrebbe potuto spegnere le fiamme con il solo pensiero. Se i loro corpi furono rinvenuti carbonizzati, dovevano essere morti molto prima che divampasse l'incendio.<br><br>E così Artiglio grigio imbracciò nuovamente il suo arco, e quando spunterà fuori il responsabile ci sarà una sanguinosa resa dei conti."
 		"hero_shiv_lore"				"Leale membro della \"Baxter Society\", un comitato internazionale di cacciatori di mostri, Razor viaggia per il Nord America per sopprimere le creature che predano gli esseri viventi.<br><br>Nonostante la circospezione con cui i suoi modi poco raffinati e il suo passato criminale siano visti da alcuni dei membri più conservatori della \"Society\", nessuno può negare la sua efficienza."
 		"hero_viscous_lore"				"Il Triangolo delle Bermuda non è mai stato un mito, è stato un insieme di linee d'ombra nel profondo dell'Oceano Atlantico. Per la maggior parte, le cose che sono sfuggite a questo portale astrale erano benigne (come Nessie), ma ora qualcosa di oscuro e predatorio noto solo come l'Avversario va a caccia nei mari... e gli abitanti degli oceani sono spaventati a morte.<br><br>Uno di quegli abitanti, un anemone marino psichico, vuole fare qualcosa al riguardo. Evocando un corpo melmoso ectoplasmatico per attraversare la superficie, Blob sta cercando disperatamente di evocare i Patroni per proteggere gli Abissi dall'orrore che si nasconde al di sotto."
 		"hero_warden_lore"				"La maggior parte delle persone pensa che il sovrannaturale abbia fatto capolino nel mondo 50 anni fa. Si sbagliano. La sua presenza ha plasmato il folclore per generazioni... e finché ci sono state persone terrorizzate dalle ombre, c'è stato chi ha dedicato la vita a combatterle.<br><br>Proveniente da una stirpe di alchimisti militanti, la famiglia di Sergente si è sempre allenata per il giorno in cui avrebbe dovuto scongiurare un'apocalisse mistica… ma col passare del tempo l'importanza delle lezioni sembrava scemare. Quello che una volta era considerato un sincero avvertimento, si è lentamente trasformato in aneddoti divertenti raccontati da nonni superstiziosi.<br><br>Quando il portale si aprì a Central Park, i genitori di Sergente si resero conto che non solo tutto ciò che era stato detto era vero, ma anche che erano impreparati. Rifiutandosi di far addormentare la generazione successiva sul lavoro, Sergente è stato addestrato sin dalla nascita per diventare una macchina assassina sovrannaturale con un unico scopo: impedire ai Patroni di irrompere nel nostro mondo."

@@ -33,6 +33,7 @@
 
 		"HalloweenCandy_label"		"Số cộng dồn:"
 		"HalloweenCandy_postvalue_label"		"Số cộng dồn:"
+
 		"turkey_pickup_label"		"Gà tây"
 		"modifier_eat_turkey_buff"		"No bụng"
 		"modifier_eat_turkey_overstuffed"		"Quá no"

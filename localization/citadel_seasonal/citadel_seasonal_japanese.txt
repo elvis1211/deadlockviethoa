@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"スタック："
 		"HalloweenCandy_postvalue_label"		"スタック："
+
+		"turkey_pickup_label"		"ターキー"
+		"modifier_eat_turkey_buff"		"満腹"
+		"modifier_eat_turkey_overstuffed"		"過食"
 	}
 }

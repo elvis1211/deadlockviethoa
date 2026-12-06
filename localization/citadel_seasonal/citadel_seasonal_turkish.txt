@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"İstif:"
 		"HalloweenCandy_postvalue_label"		"İstif:"
+
+		"turkey_pickup_label"		"Hindi"
+		"modifier_eat_turkey_buff"		"Doymuş"
+		"modifier_eat_turkey_overstuffed"		"Tıka Basa Doymuş"
 	}
 }

@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Instanzen:"
 		"HalloweenCandy_postvalue_label"		"Instanzen:"
+
+		"turkey_pickup_label"		"Truthahn"
+		"modifier_eat_turkey_buff"		"Satt"
+		"modifier_eat_turkey_overstuffed"		"Papsatt"
 	}
 }

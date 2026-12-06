@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "ホーミングするカードを投げる"
 		"citadel_ability_card_toss_desc" "武器ダメージを与えるとランダムなスートのトランプを生成する。それぞれのトランプは投げるとダメージを与え、スートに応じた効果を発生させる。トランプは敵またはクロスヘアの地点に向けて発射される <br><br><span class=\"diminish\">オルトキャストで最初のカードを投げる</span>"
 		"citadel_ability_card_toss_t2_desc" "ダメージ +{s:Damage}、スピリットスケーリングが上昇する"
-		"citadel_ability_card_toss_t3_desc" "すべてのスートを強化、<span class=\"highlight\">ジョーカー</span>の生成確率が上昇"
+		"citadel_ability_card_toss_t3_desc" "すべてのスートを強化、<span class=\"highlight\">ジョーカー</span>の生成確率が上昇<br>カード生成効率 +{s:CardResourceGenPctScale}%"
 		"CardResourceGenPctScale_label"				"カード生成効率"
 		"CardResourceGenPctScale_postvalue_label"				"カード生成効率"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1150,6 +1150,7 @@
 		"ability_warden_high_alert"				"ウィルパワー"
 		"ability_warden_high_alert_quip"			"バリアを獲得し、移動速度が上昇する"
 		"ability_warden_high_alert_desc"			"<span class=\"highlight\">バリア</span>を獲得し、<span class=\"highlight\">移動速度</span>が上昇する"
+		"ability_warden_high_alert_t1_desc"		"移動速度 <span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span>、バリア <span class=\"highlight\">+{s:CombatBarrier}</span>"
 		"ability_warden_high_alert_t2_desc"		"クールダウン {s:AbilityCooldown}秒、継続時間 +{s:AbilityDuration}秒"
 		"ability_warden_high_alert_t3_desc"		"デバフ耐性<span class=\"highlight\">+{s:StatusResistancePercent}%</span>、バリアスケーリングが上昇する"
 
@@ -1177,7 +1178,7 @@
 		"ability_warden_riot_protocol"			"ラストスタンド"
 		"ability_warden_riot_protocol_quip"		"敵からHPを奪うパルスを放つ"
 		"ability_warden_riot_protocol_desc"		"{s:AbilityCastDelay}秒間の詠唱後、<span class=\"highlight\">敵にダメージを与えて自身を回復するパルスを放つ</span>。回復量は与ダメージに応じて増加する<br>詠唱中は<span class=\"highlight\">弾薬耐性とスピリット耐性</span>が大幅に上昇する<br><br><span class=\"small_diminish\">発動中は恐慌状態にならない</span>"
-		"ability_warden_riot_protocol_t2_desc"  "DPS +{s:PulseDPS}<br>クールダウン {s:AbilityCooldown}秒"
+		"ability_warden_riot_protocol_t2_desc"  "DPS +{s:PulseDPS}<br>クールダウン {s:AbilityCooldown}秒<br>ヒーローライフスティール +{s:HealthStealPctHero}%"
 		"ability_warden_riot_protocol_t3_desc"  "継続時間 +{s:AbilityDuration}秒<br>詠唱中アンストッパブル状態になり、+{s:BulletResist}%の耐性を付与"
 		"modifier_warden_riot_protocol"			"ラストスタンド"
 		"modifier_warden_riot_protocol_enemy_debuff"	"スロウ状態"
@@ -1421,7 +1422,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"アークティックビーム"
 		"ability_icebeam_quip"				"徐々に増大するスロウを付与する"
-		"ability_icebeam_desc"				"前方に冷気エネルギーを放ち、<span class=\"highlight\">対象にダメージを与える</span>。ビームをヒットさせる時間に応じて対象の<span class=\"highlight\">移動速度と発射速度</span>を徐々に低下させる。アークティックビーム発動中は自身の移動速度が低下する。また、ビームはソウルを回収できる"
+		"ability_icebeam_desc"				"前方に冷気のエネルギーを放ち、<span class=\"highlight\">対象にダメージを与える</span>。ビームをヒットさせる時間に応じてダメージが増加していき、対象の<span class=\"highlight\">移動速度と発射速度</span>を徐々に低下させる。アークティックビーム発動中は自身の移動速度が低下する。また、ビームはソウルを回収できる"
 		"ability_icebeam_t1_desc"			"発射速度と移動速度<span class=\"highlight\">-{s:MaxSlowPercent}%</span>"
 		"ability_icebeam_t2_desc"			"DPS<span class=\"highlight\">+{s:DPS}</span>、スピリットスケーリングが上昇する"
 		"ability_icebeam_t3_desc"			"クールダウン<span class=\"highlight\">{s:AbilityCooldown}秒</span>、最後にヒットした対象から{s:BeamSplit}m以内に<span class=\"highlight\">追加のアークティックビームを{s:BeamSplitCount}本</span>放つ"
@@ -2298,9 +2299,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"スライス＆ダイス"
 		"modifier_shiv_dash_heal_reduction"		"スライス＆ダイス 回復デバフ"
 		"BurstFireOnHeroHit_postfix"				"秒"
-		"citadel_ability_shiv_dash_t2_desc"		"スピリット耐性<span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>ダッシュ距離<span class=\"highlight\">+{s:DashRange}m</span>"
+		"citadel_ability_shiv_dash_t2_desc"		"衝突ダメージ <span class=\"highlight\">+{s:ImpactDamage}</span><br>ダッシュ距離 <span class=\"highlight\">+{s:DashRange}m</span>"
 
-		"citadel_ability_shiv_dash_t3_desc"		"衝突ダメージ<span class=\"highlight\">+{s:ImpactDamage}</span><br>ヒットしたヒーローにつきクールダウン<span class=\"highlight\">-{s:CooldownReductionOnHit}秒</span>"
+		"citadel_ability_shiv_dash_t3_desc"		"スピリット耐性 <span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>ヒットしたヒーローにつきクールダウン <span class=\"highlight\">-{s:CooldownReductionOnHit}秒</span>"
 
 
 		"citadel_ability_shiv_defer_damage"		"ブラッドレッティング"
@@ -2477,7 +2478,7 @@
 
 		"mirage_teleport"		"トラベラー"
 		"mirage_teleport_quip"	"味方または敵ヒーローの位置までテレポートする"
-		"mirage_teleport_desc"	"ミニマップ上で任意の地点を指定する。短い準備時間の後、その地点に<span class=\"highlight\">テレポート</span>する。準備中にダメージを受ける、またはスタン、移動不能、睡眠、移動アビリティサイレンス状態になると、テレポートが中断される<br><br>テレポート後に<span class=\"highlight\">バリア</span>を獲得する"
+		"mirage_teleport_desc"	"ミニマップ上で任意の地点を指定する。短い準備時間の後、その地点に<span class=\"highlight\">テレポート</span>する。準備中にダメージを受ける、またはスタン、移動不能、睡眠、移動アビリティサイレンス状態になると、テレポートが中断される<br><br>テレポート後に<span class=\"highlight\">バリア</span>を獲得する<br><br>{g:citadel_binding:'AltCast'}で自拠点の回復エリアを指定する"
 		"MirageTeleportMoveSpeed_conditional"	"テレポート後"
 		"mirage_teleport_movespeed"		"トラベラー - 移動速度ボーナス"
 		"mirage_teleport_t1_desc"	"移動速度 +{s:BonusMoveSpeed}m、発射速度 +{s:BonusFireRate}%"
@@ -2551,7 +2552,7 @@
 		"citadel_ability_tengu_stone_form"			"ストーンフォーム"
 		"citadel_ability_tengu_stone_form_quip"		"無敵の石像に変身し、付近にいる敵をスタン状態にする"
 		"citadel_ability_tengu_stone_form_desc"		"<span class=\"highlight\">無敵の石像</span>に変身して地面に急降下し、付近にいる敵を<span class=\"highlight\">スタン状態にしてダメージを与える</span>。最大HPの一定割合分回復する"
-		"citadel_ability_tengu_stone_form_t3_desc"	"スタン継続時間 <span class=\"highlight\">+{s:StunDuration}秒間</span>、ダメージのスピリットスケーリングが上昇する"
+		"citadel_ability_tengu_stone_form_t3_desc"	"クールダウン <span class=\"highlight\">{s:AbilityCooldown}秒</span>、ダメージのスピリットスケーリング上昇"
 		"MaxHealthRegen_label"						"最大HP回復"
 		"MaxHealthRegen_postvalue_label"						"最大HP回復"
 		"MaxHealthRegen_postfix"					"%"
@@ -2585,8 +2586,8 @@
 		"citadel_ability_tengu_airlift"				"エアドロップ"
 		"citadel_ability_tengu_airlift_quip"		"空を飛んで敵に向かって味方を落とす"
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">味方をつかみ</span>共に<span class=\"highlight\">飛行する</span>。味方を落とすと{g:citadel_inline_attribute:'SpiritDamage'}を与える爆発を発生させる。飛行終了時に自分と味方は、与えるダメージが上昇するバフを獲得する<span class=\"diminish\"><br><br>味方に使用した場合はクールダウンが{s:CooldownReductionPctOnOthers}%短縮される<br>ダメージを受けると、短時間アビリティを使用できなくなる<br>飛行中、味方は射撃できず、与えるダメージが{s:AllyOutgoingDamagePercent}%になる</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"飛行終了時：{s:hero_name}と味方が<span class=\"highlight\">{s:AirDropBulletShield}</span>のバリアを獲得、このバリアはスピリットでスケールする"
-		"citadel_ability_tengu_airlift_t2_desc"		"ヒットした敵に<span class=\"highlight\">{s:AirDropDebuffDuration}秒間</span>、<span class=\"highlight\">+{s:SlowPercent}%</span>のスロウを付与"
+		"citadel_ability_tengu_airlift_t1_desc"		"ヒットした敵に<span class=\"highlight\">{s:AirDropDebuffDuration}秒間</span>、<span class=\"highlight\">+{s:SlowPercent}%</span>のスロウを付与"
+		"citadel_ability_tengu_airlift_t2_desc"		"飛行終了時：{s:hero_name}と味方が<span class=\"highlight\">{s:AirDropBulletShield}</span>のバリアを獲得。このバリアはスピリットでスケールする"
 		"citadel_ability_tengu_airlift_t3_desc"		"ヒットした敵に<span class=\"highlight\">{s:AirDropSilenceDuration}秒間</span>、<span class=\"highlight\">サイレンス</span>を付与<br>ダメージとバリアのスケーリングが上昇する"
 		"modifier_airlift_ally"						"エアドロップ"
 
@@ -3738,7 +3739,7 @@
 		"ability_vampirebat_lovebites_desc" "弾薬が追加で{g:citadel_inline_attribute:'SpiritDamage'}を与える。アビリティでダメージを与えると凶悪な<span class=\"highlight\">ファング</span>が蓄積し、一定量蓄積すると{g:citadel_inline_attribute:'BonusSpiritDamage'}が発生する<br><br><span class=\"diminish\">ラヴファングは対象ごとに個別のクールダウンを持つ</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "ラヴファング"
 		"ability_vampirebat_lovebites_t1_desc" "プロック時：{s:SlowDuration}秒間スロウ <span class=\"highlight\">+{s:SlowPercent}%</span>"
-		"ability_vampirebat_lovebites_t2_desc" "弾薬ごとのスピリットダメージ <span class=\"highlight\">+{s:MagicDamagePerBullet}</span><br>追加ダメージ <span class=\"highlight\">+{s:BonusDamage}</span>"
+		"ability_vampirebat_lovebites_t2_desc" "弾薬ごとのスピリットダメージ <span class=\"highlight\">+{s:MagicDamagePerBullet}</span><br>追加ダメージ <span class=\"highlight\">+{s:BonusDamage}</span>&スピリットスケーリング上昇"
 		"ability_vampirebat_lovebites_t3_desc" "クールダウン <span class=\"highlight\">{s:PerTargetCooldown}秒</span><br>プロック時：{s:BuffDuration}秒間、発射速度 <span class=\"highlight\">+{s:BonusFireRate}%</span>"
 
 		"vampirebat_lovebites" "ラヴファング"
@@ -4833,7 +4834,7 @@
 		"ability_fencer_lunge_on_proc"		"最大スタックプロック時："
 
 		"ability_fencer_riposte"	"リポスト"
-		"ability_fencer_riposte_desc" "次の攻撃を<span class=\"highlight\">受け流す</span>準備をする。受け流しに成功すると、短時間<span class=\"highlight\">無敵状態</span>となる。その後、指定した敵ヒーローに向かって素早くダッシュして<span class=\"highlight\">パリィ</span>を封じながら<span class=\"highlight\">移動不能</span>と<span class=\"highlight\">ディスアーム</span>状態にし、<span class=\"highlight\">近接攻撃耐性</span>を低下させる<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'}で対象を選択する<br>トルーパーや中立モンスターのダメージでは発動しない</span>"
+		"ability_fencer_riposte_desc" "あらゆる<span class=\"highlight\">アビリティ</span>および<span class=\"highlight\">近接攻撃</span>によるダメージを<span class=\"highlight\">受け流す</span>準備をする。受け流しに成功すると短時間<span class=\"highlight\">無敵状態</span>となり、攻撃を受け流した敵ヒーローに向かってダッシュできるようになる。ダッシュを当てると{g:citadel_inline_attribute:'SpiritDamage'}を与えてノックバックさせ、さらに{g:citadel_inline_attribute:'Slow'}を付与して<span class=\"highlight\">スタミナ使用</span>を封じる<br><br>受け流し中に受ける<span class=\"highlight\">弾薬</span>は相手に向かって跳ね返る<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'}でカウンターを発動<br>弾薬を跳ね返してもカウンターは発動できない</span>"
 		"RiposteChannelTime_postvalue_label"	"受け流し 継続時間"
 		"RiposteChannelTime_postfix"			"秒"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4853,11 +4854,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"リポスト"
-		"ability_fencer_riposte_attack_desc"	"前方に素早くダッシュして武器の柄頭で敵を突き、パリィを封じながら移動不能とディスアーム状態にする"
+		"ability_fencer_riposte_attack_desc"	"攻撃を受け流した敵ヒーローに向かって素早くダッシュし、武器の柄頭で攻撃して相手をノックバックさせ、さらにスロウを付与してスタミナ使用を封じる"
 		"MeleeResistReductionDuration_label"			"近接攻撃耐性低下 継続時間"
 		"MeleeResistReductionDuration_postvalue_label"	"デバフ継続時間"
 		"MeleeResistReductionDuration_postfix"			"秒"
-		"ability_fencer_riposte_t2_desc"	"近接攻撃耐性 <span class=\"highlight\">{s:MeleeResistReduction}%</span>、移動不能継続時間 <span class=\"highlight\">+{s:ImmobilizeDuration}秒</span>"
+		"ability_fencer_riposte_t2_desc"	"ダメージ <span class=\"highlight\">+{s:Damage}</span><br>デバフ継続時間 <span class=\"highlight\">+{s:SlowDuration}秒</span>"
 		"ability_fencer_riposte_t3_desc"	"{s:TargetLifestealDuration}秒間、リポストした対象への弾薬、スピリット、近接ライフスティールを<span class=\"highlight\">{s:TargetLifesteal}%</span>獲得する"
 		"modifier_fencer_riposte_target_lifesteal"		"ライフスティール増幅対象"
 		"TargetLifesteal_label"				"対象への弾薬&amp;スピリットライフスティール"
@@ -5027,7 +5028,7 @@
 
 		"ability_baba_bench_run"			"あしながおばあちゃん"
 		"ability_baba_bench_run_quip"	"あしながおばあちゃん：高くジャンプし、スピリットをチャージした脚で付近の敵をキックする"
-		"ability_baba_bench_run_desc"	"ベンチの脚が伸びてより高くジャンプできるようになり、{g:citadel_inline_attribute:'BonusMoveSpeed'}、<span class=\"highlight\">デバフ耐性</span>、<span class=\"highlight\">近接攻撃耐性</span>を獲得する<br><br><span class=\"diminish\">近接弱攻撃：</span>敵をノックバックする<span class=\"highlight\">キック</span>を繰り出す<br><span class=\"diminish\">近接強攻撃：</span>敵を{g:citadel_inline_attribute:'KnockUp'}して{g:citadel_inline_attribute:'Slow'}を付与し、{g:citadel_inline_attribute:'SpiritDamage'}を与える<span class=\"highlight\">叩きつけ攻撃</span>を繰り出す<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'}長押しでチャージしてから離すと、高くジャンプできる</span>"
+		"ability_baba_bench_run_desc"	"ベンチの脚が伸びてより高くジャンプできるようになり、{g:citadel_inline_attribute:'BonusMoveSpeed'}、<span class=\"highlight\">デバフ耐性</span>、<span class=\"highlight\">近接攻撃耐性</span>を獲得する<br><br><span class=\"diminish\">近接弱攻撃：</span>敵をノックバックして{g:citadel_inline_attribute:'SpiritDamage'}を与える<span class=\"highlight\">キック</span>を繰り出す<br><span class=\"diminish\">近接強攻撃：</span>敵を{g:citadel_inline_attribute:'KnockUp'}して{g:citadel_inline_attribute:'Slow'}を付与し、{g:citadel_inline_attribute:'SpiritDamage'}を与える<span class=\"highlight\">叩きつけ攻撃</span>を繰り出す<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'}長押しでチャージしてから離すと、高くジャンプできる</span>"
 		"ability_baba_bench_run_t1_desc"	"移動速度 +{s:BonusMoveSpeed}m／秒"
 		"ability_baba_bench_run_t2_desc"	"クールダウン {s:AbilityCooldown}秒"
 		"ability_baba_bench_run_t3_desc"	"耐性 +{s:MeleeResist}%<br>近接ライフスティール +{s:MeleeLifesteal}%"
@@ -5379,7 +5380,7 @@
 		"ability_artist_homingbrush/active" "リビングインク"
 		"ability_artist_homingbrush_t2_desc" "強化時：{s:StackDuration}秒間、発射速度 +{s:BonusFireRatePerStack}%を獲得。{s:MaxStacks}回までスタックする"
 		"ability_artist_homingbrush_t1_desc" "クールダウン {s:AbilityCooldown}秒<br>最大描画距離 +{s:MaxDrawDistance}m"
-		"ability_artist_homingbrush_t3_desc" "クールダウン短縮 +{s:CooldownReductionPerHit}秒／ヒット<br>スケーリングが上昇する"
+		"ability_artist_homingbrush_t3_desc" "弾薬ダメージ +{s:BulletDamageMultiplier}%<br>クールダウン短縮 +{s:CooldownReductionPerHit}秒／ヒット<br>スピリットダメージのスケーリング上昇"
 		
 		"MaxDrawDistance_label" "最大描画距離"
 		"MaxDrawDistance_postvalue_label" "最大描画距離"
@@ -5684,6 +5685,10 @@
 		
 		"citadel_weapon_bebop_set"				"ハンブル・パイ"
 		"citadel_weapon_bebop_set_desc"		"弾薬を飛ばさずに連続ビームを放つ"
+		"citadel_weapon_shiv_set_alt_desc"		"弾薬を多めに消費して強力な散弾を放つ"
+		"citadel_weapon_yamato_set_alt_desc"	"弾薬を多めに消費して、爆発する小さな矢を放つ"
+		"citadel_weapon_viscous_set_alt_desc"	"弾薬を多めに消費して、着弾時に爆発する粘液の球を放つ"
+		"citadel_weapon_deadpack_set_alt_desc"	"長押しでチャージして強力な一撃を放つ"
 
 		"citadel_weapon_nano_set"				"甘い嘘"
 		"citadel_weapon_dynamo_set"			"ヴォネガン"

@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Acumulaciones:"
 		"HalloweenCandy_postvalue_label"		"acumulaciones"
+
+		"turkey_pickup_label"		"Pavo"
+		"modifier_eat_turkey_buff"		"Lleno⁠/⁠a"
+		"modifier_eat_turkey_overstuffed"		"Atiborrado⁠/⁠a"
 	}
 }

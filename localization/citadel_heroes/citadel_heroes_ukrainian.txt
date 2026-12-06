@@ -372,7 +372,7 @@
 		"citadel_ability_card_toss_quip" "Кидає самонавідні карти."
 		"citadel_ability_card_toss_desc" "Завдає збройової шкоди, щоб прикликати карти випадкової масті. Кожну карту можна кинути, щоб завдати шкоди та застосувати ефект, який різниться залежно від масті. Кинуті карти летять до ворога або точки в прицілі. <br><br><span class=\"diminish\">Альтернативне застосування призводить до кидка першої карти.</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} шкоді та збільшено духовне зростання."
-		"citadel_ability_card_toss_t3_desc" "Усі масті покращено, вищий шанс на <span class=\"highlight\">джокерів</span>."
+		"citadel_ability_card_toss_t3_desc" "Усі масті покращено, вищий шанс появи <span class=\"highlight\">джокерів</span>.<br>+{s:CardResourceGenPctScale}% швидкості виклику карт."
 		"CardResourceGenPctScale_label"				"Швидкість виклику карт"
 		"CardResourceGenPctScale_postvalue_label"				"швидкості виклику карт"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1158,6 +1158,7 @@
 		"ability_warden_high_alert"				"Сила волі"
 		"ability_warden_high_alert_quip"			"Отримує бар’єр і швидкість руху"
 		"ability_warden_high_alert_desc"			"Отримує <span class=\"highlight\">бар’єр</span> і <span class=\"highlight\">додаткову швидкість руху</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> швидкості руху та <span class=\"highlight\">+{s:CombatBarrier}</span> бар’єру."
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown} с зарядці та +{s:AbilityDuration} с часу дії."
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent}%</span> опору ослабленню та покращене зростання бар’єра."
 
@@ -1185,7 +1186,7 @@
 		"ability_warden_riot_protocol"			"Оборонна позиція"
 		"ability_warden_riot_protocol_quip"		"Випромінює імпульси, що викрадають у ворогів здоров’я."
 		"ability_warden_riot_protocol_desc"		"Після {s:AbilityCastDelay} с заряджання <span class=\"highlight\">вивільняє імпульси, що завдають шкоди ворогам і лікують Постового</span> відповідно до завданої шкоди. <br>Під час заряджання оборонної позиції має суттєво підвищений <span class=\"highlight\">кульовий і духовний опір</span>.<br><br><span class=\"small_diminish\">Має імунітет до страху під час дії оборонної позиції.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} ШЗС.<br>{s:AbilityCooldown} с зарядки."
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} ШЗС.<br>{s:AbilityCooldown} с зарядці.<br>+{s:HealthStealPctHero}% вампіризму від героїв."
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration} с часу дії.<br>Нестримність та +{s:BulletResist}% опорам під час заряджання."
 		"modifier_warden_riot_protocol"			"Оборонна позиція"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Сповільнення"
@@ -1429,7 +1430,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"Арктичний промінь"
 		"ability_icebeam_quip"				"Накладає посилювальне сповільнення."
-		"ability_icebeam_desc"				"Стріляє перед собою морозною енергією, яка <span class=\"highlight\">ушкоджує цілі</span> й поступово зменшує їхню <span class=\"highlight\">швидкість руху та швидкість стрільби</span>, що довше на них діє промінь. Під час використання арктичного променя швидкість руху Кельвіна зменшується. Променем також можна стріляти у сфери з душами."
+		"ability_icebeam_desc"				"Стріляє перед собою морозною енергією, яка <span class=\"highlight\">ушкоджує цілі</span> й поступово збільшує їхню шкоду і зменшує їхню <span class=\"highlight\">швидкість руху та швидкість стрільби</span>, що довше на них діє промінь. Під час використання арктичного променя швидкість руху Кельвіна зменшується. Променем також можна стріляти у сфери з душами."
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent}%</span> швидкострільності та швидкості руху."
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> ШЗС та збільшено духовне зростання."
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown} с</span> зарядці та стріляє <span class=\"highlight\">додатковими арктичними променями ({s:BeamSplitCount})</span> в межах {s:BeamSplit} м від останньої враженої цілі."
@@ -2306,9 +2307,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"Різанина"
 		"modifier_shiv_dash_heal_reduction"		"Ослаблення лікування від різанини"
 		"BurstFireOnHeroHit_postfix"				" с"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> духовному опору.<br><span class=\"highlight\">+{s:DashRange} м</span> дальності ривка."
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> шкоді від удару.<br><span class=\"highlight\">+{s:DashRange} м</span> дальності ривка."
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> шкоді від удару.<br><span class=\"highlight\">-{s:CooldownReductionOnHit} с</span> зарядці за влучання в героя."
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> духовному опору.<br><span class=\"highlight\">-{s:CooldownReductionOnHit} с</span> зарядці за влучання в героя."
 
 
 		"citadel_ability_shiv_defer_damage"		"Кровопускання"
@@ -2485,7 +2486,7 @@
 
 		"mirage_teleport"		"Мандрівник"
 		"mirage_teleport_quip"	"Телепортується до союзного чи ворожого героя."
-		"mirage_teleport_desc"	"Виберіть точку на мінімапі. Після короткої затримки Міраж <span class=\"highlight\">телепортується</span> в це місце. Зазнавання шкоди, приголомшення, знерухомлення, сну або знемовлення руху під час очікування перериває телепортацію.<br><br>Після телепортації отримує <span class=\"highlight\">бар’єр</span>."
+		"mirage_teleport_desc"	"Виберіть точку на мінімапі. Після короткої затримки Міраж <span class=\"highlight\">телепортується</span> в це місце. Зазнавання шкоди, приголомшення, знерухомлення, сну або знемовлення руху під час очікування перериває телепортацію.<br><br>Після телепортації отримує <span class=\"highlight\">бар’єр</span>.<br><br>{g:citadel_binding:'AltCast'}: обирає ціллю область лікування у штабі."
 		"MirageTeleportMoveSpeed_conditional"	"після телепортації"
 		"mirage_teleport_movespeed"		"Мандрівник — пришвидшення руху"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed} м/с швидкості руху та +{s:BonusFireRate}% швидкострільності."
@@ -2559,7 +2560,7 @@
 		"citadel_ability_tengu_stone_form"			"Кам’яна форма"
 		"citadel_ability_tengu_stone_form_quip"		"Перетворюється на невразливий камінь і приголомшує ворогів поблизу."
 		"citadel_ability_tengu_stone_form_desc"		"Перетворюється на <span class=\"highlight\">невразливий камінь</span> і падає на землю, <span class=\"highlight\">приголомшуючи та ушкоджуючи</span> ворогів поблизу. Лікує себе на відсоток від свого максимального здоров’я."
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration} с</span> часу приголомшення та збільшено зростання духовної шкоди."
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown} с</span> зарядці та збільшено духовне зростання для шкоди."
 		"MaxHealthRegen_label"						"Лікування від макс. здоров’я"
 		"MaxHealthRegen_postvalue_label"						"лікуванню від макс. здоров’я"
 		"MaxHealthRegen_postfix"					"%"
@@ -2593,8 +2594,8 @@
 		"citadel_ability_tengu_airlift"				"Повітряне скидання"
 		"citadel_ability_tengu_airlift_quip"		"Смерть згори! Летить і кидає союзника на ворогів."
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">Хапає союзника</span> і <span class=\"highlight\">летить</span> із ним. Кидає союзника, щоби спричинити вибух, який завдає {g:citadel_inline_attribute:'SpiritDamage'}. Обидва герої здобувають збільшену вихідну шкоду після завершення польоту.<span class=\"diminish\"><br><br> Зарядка зменшується на {s:CooldownReductionPctOnOthers}%, якщо застосовувати вміння на союзників.<br>Зазнавання шкоди ненадовго вимикає вміння.<br>У польоті союзник не може атакувати й завдає {s:AllyOutgoingDamagePercent}% шкоди.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"Після завершення польоту: обидва здобувають бар’єр обсягом <span class=\"highlight\">{s:AirDropBulletShield}</span>. Бар’єр посилюється відповідно до духовної сили."
-		"citadel_ability_tengu_airlift_t2_desc"		"<span class=\"highlight\">+{s:SlowPercent}%</span> сповільненню вражених ворогів на <span class=\"highlight\">{s:AirDropDebuffDuration} с</span>."
+		"citadel_ability_tengu_airlift_t1_desc"		"<span class=\"highlight\">+{s:SlowPercent}%</span> сповільненню вражених ворогів на <span class=\"highlight\">{s:AirDropDebuffDuration} с</span>."
+		"citadel_ability_tengu_airlift_t2_desc"		"Після завершення польоту: обидва здобувають бар’єр обсягом <span class=\"highlight\">{s:AirDropBulletShield}</span>. Бар’єр посилюється відповідно до духовної сили."
 		"citadel_ability_tengu_airlift_t3_desc"		"<span class=\"highlight\">Знемовлено</span> вражених ворогів на <span class=\"highlight\">{s:AirDropSilenceDuration} с</span>.<br>Збільшено духовне зростання та посилення бар’єра."
 		"modifier_airlift_ally"						"Повітряне скидання"
 
@@ -3746,7 +3747,7 @@
 		"ability_vampirebat_lovebites_desc" "Кулі завдають додаткової {g:citadel_inline_attribute:'SpiritDamage'}. Із завдаванням шкоди вміння накопичують жорстокий <span class=\"highlight\">укус</span>, що завдає разової {g:citadel_inline_attribute:'BonusSpiritDamage'}. <br><br><span class=\"diminish\">Пристрасні укуси мають окрему зарядку на кожну ціль.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "Пристрасні укуси"
 		"ability_vampirebat_lovebites_t1_desc" "Після спрацювання: <span class=\"highlight\">+{s:SlowPercent}%</span> сповільненню на {s:SlowDuration} с."
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> духовній шкоді за кулю.<br><span class=\"highlight\">+{s:BonusDamage}</span> додатковій шкоді."
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> духовній шкоді за кулю.<br><span class=\"highlight\">+{s:BonusDamage}</span> додатковій шкоді зі збільшеним духовним зростанням."
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown} с</span> зарядці.<br>Після спрацювання: <span class=\"highlight\">+{s:BonusFireRate}%</span> швидкострільності на {s:BuffDuration} с."
 
 		"vampirebat_lovebites" "Пристрасні укуси"
@@ -4844,7 +4845,7 @@
 		"ability_fencer_lunge_on_proc"		"Спрацювання за макс. зарядів"
 
 		"ability_fencer_riposte"	"Відсіч"
-		"ability_fencer_riposte_desc" "Готується <span class=\"highlight\">відбити</span> наступну вхідну атаку. У разі успіху ненадовго стає <span class=\"highlight\">невразливим</span> і націлюється на ворожого героя для ривка, що <span class=\"highlight\">знерухомлює</span> та <span class=\"highlight\">роззброює</span> його, не дає <span class=\"highlight\">парирувати</span> та зменшує його <span class=\"highlight\">опір ближньому бою</span>.<br><br><span class=\"diminish\">Натисніть {g:citadel_binding:'Ability2'} для вибору цілі.<br>Не спрацьовує проти вояки чи нейтрала.</span>"
+		"ability_fencer_riposte_desc" "Готується <span class=\"highlight\">відхилити</span> всю вхідну шкоду від <span class=\"highlight\">умінь</span> і <span class=\"highlight\">ближню</span> шкоду. У разі успіху ненадовго стає <span class=\"highlight\">невразливим</span> і здобуває можливість здійснити ривок до ворожого героя, чию атаку ви відхилили. Влучання в нього завдає {g:citadel_inline_attribute:'SpiritDamage'}, відкидає його назад, накладає {g:citadel_inline_attribute:'Slow'} та блокує <span class=\"highlight\">використання витривалості</span>.<br><br>Під час відхилення <span class=\"highlight\">кулі</span> відбиваються назад у нападника.<br><br><span class=\"diminish\">Натисніть {g:citadel_binding:'Ability2'}, щоб контратакувати.<br>Відбиті кулі не активують контратаку.</span>"
 		"RiposteChannelTime_postvalue_label"	"часу дії відхилення"
 		"RiposteChannelTime_postfix"			" с"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4864,11 +4865,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Відсіч"
-		"ability_fencer_riposte_attack_desc"	"Здійснює швидкий ривок уперед, після чого знерухомлює та роззброює ворога ефесом шпаги, не даючи йому парирувати."
+		"ability_fencer_riposte_attack_desc"	"Виконує швидкий ривок до обраного ціллю ворожого героя, чию атаку ви відхилили, завдаючи йому шкоди ефесом вашої зброї, відкидаючи його назад, сповільнюючи його та блокуючи використання витривалості."
 		"MeleeResistReductionDuration_label"			"Час зменшення опору ближньому бою"
 		"MeleeResistReductionDuration_postvalue_label"	"часу ослаблення"
 		"MeleeResistReductionDuration_postfix"			" с"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction}%</span> опору в ближньому бою та <span class=\"highlight\">+{s:StunDuration} с</span> часу знерухомлення."
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> шкоді.<br><span class=\"highlight\">+{s:SlowDuration} с</span> часу ослаблення."
 		"ability_fencer_riposte_t3_desc"	"Здобуває <span class=\"highlight\">{s:TargetLifesteal}%</span> вампіризму від куль, а також духовного та ближнього вампіризму проти цілі відсічі на {s:targetLifestealDuration} с."
 		"modifier_fencer_riposte_target_lifesteal"		"Мітка вампіризму"
 		"TargetLifesteal_label"				"Кульовий і духовний вампіризм проти цілі"
@@ -5038,7 +5039,7 @@
 
 		"ability_baba_bench_run"			"Довгонога бабуся"
 		"ability_baba_bench_run_quip"	"Довгонога бабуся: високо стрибає й бʼє всіх поблизу ногами, сповненими духовної сили."
-		"ability_baba_bench_run_desc"	"Ніжки лавки видовжуються, збільшуючи висоту стрибків і призводячи до надання  {g:citadel_inline_attribute:'BonusMoveSpeed'}, <span class=\"highlight\">опору ослабленням</span> та <span class=\"highlight\">опору шкоді від ударів ближнього бою</span>.<br><br><span class=\"diminish\">Легкий ближній удар:</span> виконує <span class=\"highlight\">удар ногою</span>, що відкидає ворогів.<br><span class=\"diminish\">Важкий ближній удар:</span> виконує <span class=\"highlight\">удар по землі</span>, що спричиняє {g:citadel_inline_attribute:'KnockUp'} та {g:citadel_inline_attribute:'Slow'} і завдає {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Утримуйте {g:citadel_binding:'Crouch'}, щоб накопичити силу для високого стрибка, і відпустіть, щоб стрибнути.</span>"
+		"ability_baba_bench_run_desc"	"Ніжки лавки видовжуються, збільшуючи висоту стрибків і надаючи  {g:citadel_inline_attribute:'BonusMoveSpeed'}, <span class=\"highlight\">опору ослабленням</span> та <span class=\"highlight\">опору шкоді від ударів ближнього бою</span>.<br><br><span class=\"diminish\">Легкий ближній удар:</span> виконує <span class=\"highlight\">удар ногою</span>, що відкидає ворогів і завдає {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Важкий ближній удар:</span> виконує <span class=\"highlight\">удар по землі</span>, що спричиняє {g:citadel_inline_attribute:'KnockUp'} та {g:citadel_inline_attribute:'Slow'} і завдає {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Утримуйте {g:citadel_binding:'Crouch'}, щоб накопичити силу для високого стрибка, і відпустіть, щоб стрибнути.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed} м швидкості руху."
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown} с зарядці."
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist}% опорам.<br>+{s:MeleeLifesteal}% вампіризму від ударів ближнього бою."
@@ -5390,7 +5391,7 @@
 		"ability_artist_homingbrush/active" "Живе чорнило"
 		"ability_artist_homingbrush_t2_desc" "Після посилення: отримуйте +{s:BonusFireRatePerStack}% швидкострільності на {s:StackDuration} с, що поєднується до {s:MaxStacks} разів."
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown} с зарядці.<br>+{s:MaxDrawDistance} м макс. відстані малювання."
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit} с зменшенню зарядки за влучання.<br>Покращене зростання."
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier}% шкоді від куль.<br>+{s:CooldownReductionPerHit}с зменшенню зарядки за влучання.<br>Збільшено зростання духовної шкоди."
 		
 		"MaxDrawDistance_label" "Макс. відстань малювання"
 		"MaxDrawDistance_postvalue_label" "макс. відстані малювання"
@@ -5695,6 +5696,10 @@
 		
 		"citadel_weapon_bebop_set"				"Доза смирення"
 		"citadel_weapon_bebop_set_desc"		"Випускає постійний промінь без часу польоту кулі."
+		"citadel_weapon_shiv_set_alt_desc"		"Вистрілює потужним зарядом картечі, що використає додатковий набій."
+		"citadel_weapon_yamato_set_alt_desc"	"Випускає вибуховий дротик, що використає додатковий набій."
+		"citadel_weapon_viscous_set_alt_desc"	"Жбурляє сферу слизу, яка вибухає після влучання та використовує додатковий набій."
+		"citadel_weapon_deadpack_set_alt_desc"	"Утримуйте кнопку стрільби, щоб зарядити один потужний постріл."
 
 		"citadel_weapon_nano_set"				"Найсолодша брехня"
 		"citadel_weapon_dynamo_set"			"Воннеґан"

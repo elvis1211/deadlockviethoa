@@ -372,7 +372,7 @@
 		"citadel_ability_card_toss_quip" "Wirft zielsuchende Karten"
 		"citadel_ability_card_toss_desc" "{s:hero_name} muss Waffenschaden zufügen, um Karten einer zufälligen Farbe zu beschwören. Jede Karte kann geworfen werden und fügt Schaden sowie je nach Farbe einen anderen Effekt zu. Geworfene Karten fliegen auf einen mit dem Fadenkreuz anvisierten Gegner oder Punkt zu.<br><br><span class=\"diminish\">Der alternative Fähigkeitseinsatz kann aktiviert werden, um die erste Karte von links zu werfen.</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} Schaden und verbesserte Magiekraftskalierung"
-		"citadel_ability_card_toss_t3_desc" "Verbessert die Boni aller Farben und erhöht die Chance auf <span class=\"highlight\">Joker</span>"
+		"citadel_ability_card_toss_t3_desc" "Verbessert die Boni aller Farben und erhöht die Chance auf <span class=\"highlight\">Joker</span><br>+{s:CardResourceGenPctScale} % Kartenbeschwörungsrate"
 		"CardResourceGenPctScale_label"				"Beschwörungsrate für Karten"
 		"CardResourceGenPctScale_postvalue_label"				"Beschwörungsrate für Karten"
 		"CardResourceGenPctScale_postfix"			" %"
@@ -1158,6 +1158,7 @@
 		"ability_warden_high_alert"				"Willenskraft"
 		"ability_warden_high_alert_quip"			"Erhält eine Barriere und Bonusbewegungstempo"
 		"ability_warden_high_alert_desc"			"{s:hero_name} erhält eine <span class=\"highlight\">Barriere</span> und <span class=\"highlight\">Bonusbewegungstempo</span>."
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct} %</span> Bewegungstempo und <span class=\"highlight\">+{s:CombatBarrier}</span> Barrierepunkte"
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown} s Abklingzeit und +{s:AbilityDuration} s Dauer"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent} %</span> Schwächungsresistenz und verbesserte Magiekraftskalierung"
 
@@ -1185,7 +1186,7 @@
 		"ability_warden_riot_protocol"			"Letztes Gefecht"
 		"ability_warden_riot_protocol_quip"		"Sendet Strahlen aus, die Gegnern Lebenspunkte rauben"
 		"ability_warden_riot_protocol_desc"		"Nach einer Kanalisierungsdauer von {s:AbilityCastDelay} s <span class=\"highlight\">sendet {s:hero_name} Strahlen aus, die Gegnern Schaden zufügen und ihn basierend auf dem zugefügten Schaden heilen</span>.<br>Während Letztes Gefecht kanalisiert wird, erhöht sich die <span class=\"highlight\">Kugel- und Magieresistenz</span> drastisch.<br><br><span class=\"small_diminish\">Immun gegen Furcht, während Letztes Gefecht aktiv ist.</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} Schaden pro Sek.<br>{s:AbilityCooldown} s Abklingzeit"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} Schaden pro Sek.<br>{s:AbilityCooldown} s Abklingzeit<br>+{s:HealthStealPctHero} % Lebensraub (Helden)"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration} s Dauer<br>Unaufhaltsam und +{s:BulletResist} % Kugel- und Magieresistenz beim Kanalisieren"
 		"modifier_warden_riot_protocol"			"Letztes Gefecht"
 		"modifier_warden_riot_protocol_enemy_debuff"	"Verlangsamt"
@@ -1429,7 +1430,7 @@
 		"StaminaCooldownIncrease_postfix"		" %"
 		"ability_icebeam"					"Arktischer Strahl"
 		"ability_icebeam_quip"				"Verlangsamt Gegner immer stärker"
-		"ability_icebeam_desc"				"{s:hero_name} feuert einen eisigen Energiestrahl ab, der Zielen <span class=\"highlight\">Schaden zufügt</span> und deren <span class=\"highlight\">Bewegungs- und Feuerrate</span> zunehmend reduziert, je länger sie dem Strahl ausgesetzt sind. {s:hero_name}s Bewegungstempo wird während dem Fähigkeitseinsatz reduziert. Der Strahl fängt auch Seelenessenzen ein."
+		"ability_icebeam_desc"				"{s:hero_name} feuert einen eisigen Energiestrahl in Blickrichtung ab, der Zielen <span class=\"highlight\">Schaden zufügt</span>, den eigenen Schaden zunehmend erhöht und deren <span class=\"highlight\">Bewegungstempo und Feuerrate</span> zunehmend reduziert, je länger diese dem Strahl ausgesetzt sind. Das Bewegungstempo von {s:hero_name} wird während des Fähigkeitseinsatzes reduziert. Der Energiestrahl fängt auch Seelenessenzen ein."
 		"ability_icebeam_t1_desc"			"Reduziert die Feuerrate und das Bewegungstempo um <span class=\"highlight\">{s:MaxSlowPercent} %</span>"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> Schaden pro Sek. und verbesserte Magiekraftskalierung"
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown} s</span> Abklingzeit und feuert <span class=\"highlight\">{s:BeamSplitCount} zusätzliche Arktische Strahlen</span> im Umkreis von {s:BeamSplit} m um das letzte getroffene Ziel ab."
@@ -2306,9 +2307,9 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"Sturmangriff"
 		"modifier_shiv_dash_heal_reduction"		"Heilungsreduzierung durch Sturmangriff"
 		"BurstFireOnHeroHit_postfix"				" s"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction} %</span> Magieresistenz<br><span class=\"highlight\">+{s:DashRange} m</span> Reichweite"
+		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> Aufprallschaden<br><span class=\"highlight\">+{s:DashRange} m</span> Spurtreichweite"
 
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> Aufprallschaden<br>Reduziert die Abklingzeit um <span class=\"highlight\">{s:CooldownReductionOnHit} s</span> pro getroffenem Helden."
+		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction} %</span> Magieresistenz<br><span class=\"highlight\">−{s:CooldownReductionOnHit} s</span> Abklingzeit pro Heldentreffer"
 
 
 		"citadel_ability_shiv_defer_damage"		"Aderlass"
@@ -2485,7 +2486,7 @@
 
 		"mirage_teleport"		"Reisender"
 		"mirage_teleport_quip"	"Teleportiert zu einem verbündeten oder gegnerischen Helden"
-		"mirage_teleport_desc"	"{s:hero_name} kann einen Ort auf der Minikarte auswählen, um sich nach einer kurzen Wartezeit dorthin zu <span class=\"highlight\">teleportieren</span>. Wenn {s:hero_name} während der Wartezeit Schaden erleidet, betäubt, festgesetzt oder in Schlaf versetzt wird sowie von einem Effekt betroffen wird, der Fähigkeiten mit Bewegungskomponenten deaktiviert, wird die Teleportation abgebrochen.<br><br>Nach der Teleportation erhält {s:hero_name} eine <span class=\"highlight\">Barriere</span>."
+		"mirage_teleport_desc"	"{s:hero_name} kann einen Ort auf der Minikarte auswählen, um sich nach einer kurzen Wartezeit dorthin zu <span class=\"highlight\">teleportieren</span>. Wenn {s:hero_name} während der Wartezeit Schaden erleidet, betäubt, festgesetzt oder in Schlaf versetzt wird sowie von einem Effekt betroffen wird, der Fähigkeiten mit Bewegungskomponenten deaktiviert, wird die Teleportation abgebrochen.<br><br>Nach der Teleportation erhält {s:hero_name} eine <span class=\"highlight\">Barriere</span>.<br><br>{g:citadel_binding:'AltCast'}, um den Heilungsbereich der eigenen Basis auszuwählen."
 		"MirageTeleportMoveSpeed_conditional"	"nach Teleportation"
 		"mirage_teleport_movespeed"		"Bonusbewegungstempo durch Reisenden"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed} m/s Bewegungstempo und +{s:BonusFireRate} % Feuerrate"
@@ -2559,7 +2560,7 @@
 		"citadel_ability_tengu_stone_form"			"Steinform"
 		"citadel_ability_tengu_stone_form_quip"		"Verwandelt sich in undurchdringlichen Stein und betäubt Gegner in der Nähe"
 		"citadel_ability_tengu_stone_form_desc"		"{s:hero_name} verwandelt sich in <span class=\"highlight\">undurchdringlichen Wasserspeier</span> und prallt auf den Boden, wodurch Gegner in der Nähe <span class=\"highlight\">betäubt werden und Schaden erleiden</span>. {s:hero_name} heilt sich um einen Prozentsatz der max. Lebenspunkte."
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration} s</span> Betäubungsdauer und verbesserte Magiekraftskalierung für Schaden"
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown} s</span> Abklingzeit und verbesserte Magiekraftskalierung für Schaden"
 		"MaxHealthRegen_label"						"Heilung (max. LP)"
 		"MaxHealthRegen_postvalue_label"						"Heilung (max. LP)"
 		"MaxHealthRegen_postfix"					" %"
@@ -2593,8 +2594,8 @@
 		"citadel_ability_tengu_airlift"				"Abwurf"
 		"citadel_ability_tengu_airlift_quip"		"Der Tod kommt von oben! Steigt in die Luft und lässt einen Verbündeten auf Gegner fallen"
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">{s:hero_name} schnappt sich einen Verbündeten</span> und <span class=\"highlight\">steigt mit diesem in die Luft</span>. Der Verbündete kann abgeworfen werden, was eine Explosion bewirkt und {g:citadel_inline_attribute:'SpiritDamage'} zufügt. {s:hero_name} und der Verbündete profitieren von erhöhtem ausgehenden Schaden, wenn der Flug endet.<br><br><span class=\"diminish\">Die Abklingzeit reduziert sich um {s:CooldownReductionPctOnOthers} %, wenn die Fähigkeit auf einen Verbündeten eingesetzt wird.<br>Erlittener Schaden verhindert kurzzeitig den Fähigkeitseinsatz.<br>Während des Fluges kann der Verbündete nicht angreifen und fügt nur {s:AllyOutgoingDamagePercent} % seines ausgehenden Schadens zu.</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"Bei Flugende: Gewährt {s:hero_name} und dem Verbündeten eine Barriere mit <span class=\"highlight\">{s:AirDropBulletShield}</span> Punkten (die Barriere skaliert mit Magiekraft)"
-		"citadel_ability_tengu_airlift_t2_desc"		"Getroffene Gegner werden für <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> um <span class=\"highlight\">+{s:SlowPercent} %</span> verlangsamt"
+		"citadel_ability_tengu_airlift_t1_desc"		"Getroffene Gegner werden für <span class=\"highlight\">{s:AirDropDebuffDuration} s</span> um <span class=\"highlight\">+{s:SlowPercent} %</span> verlangsamt"
+		"citadel_ability_tengu_airlift_t2_desc"		"Bei Flugende: Gewährt {s:hero_name} und dem Verbündeten eine Barriere mit <span class=\"highlight\">{s:AirDropBulletShield}</span> Punkten (die Barriere skaliert mit Magiekraft)"
 		"citadel_ability_tengu_airlift_t3_desc"		"Getroffene Gegner werden für <span class=\"highlight\">{s:AirDropSilenceDuration} s</span> <span class=\"highlight\">verstummt</span><br>Erhöht die Skalierung mit Magiekraft für Schaden und Barrierepunkte"
 		"modifier_airlift_ally"						"Abwurf"
 
@@ -3746,7 +3747,7 @@
 		"ability_vampirebat_lovebites_desc" "Die Kugeln von {s:hero_name} fügen zusätzlich {g:citadel_inline_attribute:'SpiritDamage'} zu. Wenn {s:hero_name} Gegnern die benötigte Schadensmenge in einer bestimmten Zeit mit ihren Fähigkeiten zufügt, erleiden diese {g:citadel_inline_attribute:'BonusSpiritDamage'}.<br><br><span class=\"diminish\">Die Fähigkeit hat eine individuelle Abklingzeit pro Ziel.</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "Liebesbisse"
 		"ability_vampirebat_lovebites_t1_desc" "Beim Auslösen: Verlangsamt für {s:SlowDuration} s um <span class=\"highlight\">+{s:SlowPercent} %</span>"
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> Magieschaden pro Kugel<br><span class=\"highlight\">+{s:BonusDamage}</span> Bonusschaden"
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> Magieschaden pro Kugel<br><span class=\"highlight\">+{s:BonusDamage}</span> Bonusschaden mit verbesserter Magiekraftskalierung"
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown} s</span> Abklingzeit<br>Beim Auslösen: Erhöht die Feuerrate für {s:BuffDuration} s um <span class=\"highlight\">{s:BonusFireRate} %</span>"
 
 		"vampirebat_lovebites" "Liebesbisse"
@@ -4844,7 +4845,7 @@
 		"ability_fencer_lunge_on_proc"		"Beim Auslösen mit max. Instanzen:"
 
 		"ability_fencer_riposte"	"Riposte"
-		"ability_fencer_riposte_desc" "{s:hero_name} bereitet sich vor, den nächsten eingehenden Angriff <span class=\"highlight\">abzuwehren</span>. Wenn der Angriff erfolgreich abgewehrt wurde, wird {s:hero_name} für kurze Zeit <span class=\"highlight\">unverwundbar</span>, visiert einen gegnerischen Helden an, sprintet dann auf diesen zu und trifft ihn mit dem Knauf. Der Gegner wird <span class=\"highlight\">festgesetzt</span> und <span class=\"highlight\">entwaffnet</span>, wodurch dieser nicht mehr <span class=\"highlight\">parieren</span> kann, und dessen <span class=\"highlight\">Nahkampfresistenz</span> wird reduziert.<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'} drücken, um ein Ziel auszuwählen.<br>Wird nicht bei Schaden durch Infanteristen und neutrale Einheiten ausgelöst.</span>"
+		"ability_fencer_riposte_desc" "{s:hero_name} bereitet sich vor, jeglichen eingehenden <span class=\"highlight\">Fähigkeitsschaden</span> und <span class=\"highlight\">Nahkampfschaden </span> <span class=\"highlight\">abzuwehren</span>. Bei erfolgreicher Abwehr wird {s:hero_name} kurzzeitig <span class=\"highlight\">unverwundbar</span> und kann zu einem gegnerischen Helden spurten, dessen Angriff abgewehrt wird. Wird der Held mit dem Knauf getroffen, erleidet er {g:citadel_inline_attribute:'SpiritDamage'}, wird zurückgestoßen, {g:citadel_inline_attribute:'Slow'} und <span class=\"highlight\">kann keine Ausdauer mehr einsetzen</span>.<br><br>Während der Abwehr werden <span class=\"highlight\">Kugeln</span> auf einen Angreifer zurückgeworfen.<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'} drücken, um zu kontern.<br>Reflektierte Kugeln lösen den Konterangriff nicht aus.</span>"
 		"RiposteChannelTime_postvalue_label"	"Ablenkungsdauer"
 		"RiposteChannelTime_postfix"			" s"
 		"LungeCooldownReduction_prefix"			"−"
@@ -4864,11 +4865,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"Riposte"
-		"ability_fencer_riposte_attack_desc"	"{s:hero_name} führt einen schnellen Spurt nach vorn aus, entwaffnet und setzt einen Gegner mit dem Knauf der Waffe fest, wodurch dieser nicht parieren kann."
+		"ability_fencer_riposte_attack_desc"	"{s:hero_name} führt einen schnellen Spurt zu dem gegnerischen Helden aus, dessen Angriff gerade abgewehrt wurde, und fügt ihm mit dem Knauf der Waffe Schaden zu, stößt ihn zurück, verlangsamt ihn und verhindert, dass er Ausdauer einsetzen kann."
 		"MeleeResistReductionDuration_label"			"Dauer (Nahkampfresistenzred.)"
 		"MeleeResistReductionDuration_postvalue_label"	"Schwächungsdauer"
 		"MeleeResistReductionDuration_postfix"			" s"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction} %</span> Nahkampfresistenz und <span class=\"highlight\">+{s:ImmobilizeDuration} s</span> Festsetzungsdauer"
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> Schaden<br><span class=\"highlight\">+{s:SlowDuration} s</span> Schwächungsdauer"
 		"ability_fencer_riposte_t3_desc"	"Gewährt für {s:TargetLifestealDuration} s <span class=\"highlight\">{s:TargetLifesteal} %</span> Kugel-, Magie- und Nahkampflebensraub gegen das von Riposte betroffene Ziel"
 		"modifier_fencer_riposte_target_lifesteal"		"Für Lebensraub markiert"
 		"TargetLifesteal_label"				"Kugel- und Magielebensraub (Ziel)"
@@ -5038,7 +5039,7 @@
 
 		"ability_baba_bench_run"			"Oma Langbein"
 		"ability_baba_bench_run_quip"	"Oma Langbein: {s:hero_name} springt hoch und tritt alle Einheiten in der Nähe mit Magiekraft aufgeladenen Beinen."
-		"ability_baba_bench_run_desc"	"Die Beine der Bank von {s:hero_name} fahren aus und gewähren {g:citadel_inline_attribute:'BonusMoveSpeed'}, höhere Sprünge, <span class=\"highlight\">Schwächungsresistenz</span> und <span class=\"highlight\">Nahkampfresistenz</span>.<br><br><span class=\"diminish\">Leichter Nahkampf:</span> {s:hero_name} führt einen <span class=\"highlight\">Tritt</span> aus, der Gegner zurückstößt.<br><span class=\"diminish\">Schwerer Nahkampf:</span> {s:hero_name} führt einen <span class=\"highlight\">Bodenstampfer</span> aus, der Gegner {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'} und {g:citadel_inline_attribute:'SpiritDamage'} zufügt.<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'} gedrückt halten, um einen hohen Sprung aufzuladen, und loslassen, um zu springen.</span>"
+		"ability_baba_bench_run_desc"	"Die Beine der Bank von {s:hero_name} fahren aus und gewähren {g:citadel_inline_attribute:'BonusMoveSpeed'}, höhere Sprünge, <span class=\"highlight\">Schwächungsresistenz</span> und <span class=\"highlight\">Nahkampfresistenz</span>.<br><br><span class=\"diminish\">Leichter Nahkampf:</span> {s:hero_name} führt einen <span class=\"highlight\">Tritt</span> aus, der Gegner zurückstößt und {g:citadel_inline_attribute:'SpiritDamage'} zufügt.<br><span class=\"diminish\">Schwerer Nahkampf:</span> {s:hero_name} führt einen <span class=\"highlight\">Bodenstampfer</span> aus, der Gegner {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'} und {g:citadel_inline_attribute:'SpiritDamage'} zufügt.<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'} gedrückt halten, um einen hohen Sprung aufzuladen, und loslassen, um zu springen.</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed} m/s Bewegungstempo"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown} s Abklingzeit"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist} % Resistenzen<br>+{s:MeleeLifesteal} % Nahkampflebensraub"
@@ -5104,6 +5105,7 @@
 		"modifier_baba_brew_segment_barrier"	"Lindernd"
 		"modifier_baba_brew_segment_fire"		"Verbrühend"
 		"modifier_baba_brew_segment_silence"	"Beruhigend"
+		"modifier_baba_brew_segment_fail"		""
 		"BrewTime_label"					"Anfängliche Brauzeit"
 		"BrewTime_postvalue_label"			"anfängliche Brauzeit"
 		"BrewTime_postfix"					" s"
@@ -5239,6 +5241,7 @@
 
 		"TileSteps_postvalue_label" "Felderreichweite"
 		"TileSteps_label" "Felderreichweite"
+		"TileSteps_postfix" ""
 		"QueenCooldown_postvalue_label" "Abklingzeit (Dame)"
 		"QueenCooldown_label" "Abklingzeit (Dame)"
 		"QueenCooldown_postfix" " s"
@@ -5390,7 +5393,7 @@
 		"ability_artist_homingbrush/active" "Lebendige Tinte"
 		"ability_artist_homingbrush_t2_desc" "Bei Verstärkung: {s:hero_name} erhält für {s:StackDuration} s +{s:BonusFireRatePerStack} % Feuerrate (der Effekt summiert sich {s:MaxStacks}-mal auf)"
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown} s Abklingzeit<br>+{s:MaxDrawDistance} m max. Zeichnungsgröße"
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit} s Abklingzeitreduzierung pro Treffer<br>Verbesserte Skalierung"
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier} % Waffenschaden<br>+{s:CooldownReductionPerHit} s Abklingzeitreduzierung pro Treffer<br>Verbesserte Magiekraftskalierung für Schaden"
 		
 		"MaxDrawDistance_label" "Max. Zeichnungsgröße"
 		"MaxDrawDistance_postvalue_label" "max. Zeichnungsgröße"
@@ -5695,6 +5698,10 @@
 		
 		"citadel_weapon_bebop_set"				"Die Abbitte"
 		"citadel_weapon_bebop_set_desc"		"Feuert einen kontinuierlichen Laserstrahl ohne Geschossflugzeit ab."
+		"citadel_weapon_shiv_set_alt_desc"		"Feuert eine heftige Salve Schrotkugeln ab, die zusätzliche Munition verbraucht."
+		"citadel_weapon_yamato_set_alt_desc"	"Feuert explosive Wurfgeschosse ab, die zusätzliche Munition verbrauchen."
+		"citadel_weapon_viscous_set_alt_desc"	"Feuert einen Schleimbatzen ab, der beim Aufprall explodiert und zusätzliche Munition verbraucht."
+		"citadel_weapon_deadpack_set_alt_desc"	"Schießen-Taste gedrückt halten, um einen einzelnen aufgeladenen Schuss abzufeuern."
 
 		"citadel_weapon_nano_set"				"Die Süße Lüge"
 		"citadel_weapon_dynamo_set"			"Die Vonne-Kanone"

@@ -1002,7 +1002,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Наступна куля накладе потужне ослаблення, що зменшить вихідну шкоду, лікування та швидкість руху ворога. Також завдає {g:citadel_inline_attribute:'BonusSpiritDamage'} відповідно до поточного здоров’я цілі. <br><br>Розмір кулі збільшується й вона пробиває цілі наскрізь."
-		"upgrade_cloak_of_opportunity_desc"		"Блокує наступне ослаблення, що накладає <span class=\"highlight\">зупинку руху, приголомшення, сковування, знерухомлення чи сон</span>, і дає <span class=\"highlight\">нестримність</span>. Також дає <span class=\"highlight\">бар’єр</span> і додачу {g:citadel_inline_attribute:'MoveSpeed'}."
+		"upgrade_cloak_of_opportunity_desc"		"Блокує наступне ослаблення, що накладає <span class=\"highlight\">зупинку руху, приголомшення, сковування, знерухомлення, сон або страх</span>, і дає <span class=\"highlight\">нестримність</span>. Також дає <span class=\"highlight\">бар’єр</span> і додачу {g:citadel_inline_attribute:'MoveSpeed'}."
 		"upgrade_runed_gauntlets_desc"			"Щоразу після завдавання важкого ближнього удару наявні зарядки зменшуються."
 		"upgrade_runed_gauntlets_parry_desc"		"Пробиває крізь парирування."
 		"upgrade_electric_slippers_desc"		"Під час ковзання дає ухилення від куль, швидкострільність і завдає шкоди ворогам навколо. <span class=\"diminish\"><br><br>Окрема зарядка для кожної цілі.</span>"

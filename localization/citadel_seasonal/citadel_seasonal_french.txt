@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Charges :"
 		"HalloweenCandy_postvalue_label"		"Charges :"
+
+		"turkey_pickup_label"		"Dinde"
+		"modifier_eat_turkey_buff"		"Plus faim"
+		"modifier_eat_turkey_overstuffed"		"Indigestion"
 	}
 }

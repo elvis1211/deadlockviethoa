@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Заряди:"
 		"HalloweenCandy_postvalue_label"		"До кількості зарядів:"
+
+		"turkey_pickup_label"		"Індичка"
+		"modifier_eat_turkey_buff"		"Фарширована"
+		"modifier_eat_turkey_overstuffed"		"Надто фарширована"
 	}
 }

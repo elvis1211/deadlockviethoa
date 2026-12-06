@@ -1005,7 +1005,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Deine nächste Kugel fügt einen starken Schwächungseffekt zu, der den ausgehenden Schaden, die Heilung und das Bewegungstempo eines Gegners reduziert. Außerdem fügt die Kugel auch {g:citadel_inline_attribute:'BonusSpiritDamage'} basierend auf den aktuellen Lebenspunkten des Ziels zu.<br><br>Die Kugel hat einen größeren Radius und durchdringt Ziele."
-		"upgrade_cloak_of_opportunity_desc"		"Blockt den nächsten Schwächungseffekt, der die <span class=\"highlight\">Bewegung einschränken, betäuben, anketten, festsetzen oder in Schlaf versetzen</span> würde, und gewährt <span class=\"highlight\">Unaufhaltsamkeit</span>. Gewährt außerdem eine <span class=\"highlight\">Barriere</span> und zusätzliches {g:citadel_inline_attribute:'MoveSpeed'}."
+		"upgrade_cloak_of_opportunity_desc"		"Blockt den nächsten Schwächungseffekt, der die <span class=\"highlight\">Bewegung einschränken, betäuben, anketten, festsetzen und in Schlaf oder Furcht versetzen</span> würde, und gewährt <span class=\"highlight\">Unaufhaltsamkeit</span>. Gewährt außerdem eine <span class=\"highlight\">Barriere</span> und zusätzliches {g:citadel_inline_attribute:'MoveSpeed'}."
 		"upgrade_runed_gauntlets_desc"			"Immer wenn Du einen schweren Nahkampfangriff landest, werden Deine bestehenden Abklingzeiten reduziert."
 		"upgrade_runed_gauntlets_parry_desc"		"Kann nicht pariert werden."
 		"upgrade_electric_slippers_desc"		"Gewährt beim Rutschen Ausweichchance sowie Feuerrate und fügt Gegnern im Umkreis Schaden zu. <span class=\"diminish\"><br><br>Dieser Effekt hat für jedes Ziel eine eigene Abklingzeit.</span>"

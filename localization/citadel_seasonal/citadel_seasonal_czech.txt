@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Bonbóny:"
 		"HalloweenCandy_postvalue_label"		"Bonbóny:"
+
+		"turkey_pickup_label"		"Krocan"
+		"modifier_eat_turkey_buff"		"Sytost"
+		"modifier_eat_turkey_overstuffed"		"Přecpanost"
 	}
 }

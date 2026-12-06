@@ -371,7 +371,7 @@
 		"citadel_ability_card_toss_quip" "โยนไพ่ลอยหาเป้าหมาย"
 		"citadel_ability_card_toss_desc" "สร้างความเสียหายอาวุธเพื่ออัญเชิญชุดไพ่แบบสุ่ม สามารถขว้างไพ่แต่ละใบได้ สร้างความเสียหายและส่งผลที่แตกต่างกันตามหน้าไพ่ ไพ่ที่ขว้างจะพุ่งไปยังศัตรูหรือจุดใต้เป้าเล็งของคุณ <br><br><span class=\"diminish\">ร่ายอีกแบบเพื่อขว้างไพ่ใบแรก</span>"
 		"citadel_ability_card_toss_t2_desc" "+{s:Damage} ความเสียหาย​ และอัตราเพิ่มพลัง​จาก​วิญญาณสูงขึ้น"
-		"citadel_ability_card_toss_t3_desc" "ไพ่ทุกดอกดีขึ้น และเพิ่มโอกาสได้<span class=\"highlight\">โจ๊กเกอร์</span>"
+		"citadel_ability_card_toss_t3_desc" "ไพ่ทุกดอกดีขึ้น และเพิ่มโอกาสได้<span class=\"highlight\">โจ๊กเกอร์</span><br>+{s:CardResourceGenPctScale}% อัตราอัญเชิญไพ่"
 		"CardResourceGenPctScale_label"				"อัตราอัญเชิญไพ่"
 		"CardResourceGenPctScale_postvalue_label"				"อัตราอัญเชิญไพ่"
 		"CardResourceGenPctScale_postfix"			"%"
@@ -1150,6 +1150,7 @@
 		"ability_warden_high_alert"				"​วิล​พาวเวอร์​"
 		"ability_warden_high_alert_quip"			"รับแบร์ริเออร์​และความเร็ว​การ​เคลื่อนที่"
 		"ability_warden_high_alert_desc"			"รับ<span class=\"highlight\">แบร์ริเออร์​</span>และ<span class=\"highlight\">เพิ่มความเร็ว​การ​เคลื่อนที่</span>"
+		"ability_warden_high_alert_t1_desc"		"<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> ความเร็วการเคลื่อนที่ และ <span class=\"highlight\">+{s:CombatBarrier}</span> แบร์ริเออร์"
 		"ability_warden_high_alert_t2_desc"		"{s:AbilityCooldown}วิ คูลดาวน์ และ +{s:AbilityDuration}วิ ระยะเวลา"
 		"ability_warden_high_alert_t3_desc"		"<span class=\"highlight\">+{s:StatusResistancePercent}%</span> ต้านทานดีบัฟและเพิ่มอัตราของแบร์ริเออร์"
 
@@ -1177,7 +1178,7 @@
 		"ability_warden_riot_protocol"			"​ลาสต์​สแตนด์​"
 		"ability_warden_riot_protocol_quip"		"ปล่อยคลื่นพลังที่ขโมยพลังชีวิตจากศัตรู"
 		"ability_warden_riot_protocol_desc"		"หลังจากชาร์จ {s:AbilityCastDelay}วิ <span class=\"highlight\">ปล่อยคลื่น​ที่สร้าง​ความเสียหาย​แก่ศัตรู​และรักษาคุณ​</span>ตาม​ความเสียหายที่สร้าง <br>ในขณะยืนร่าย​ลาสต์​สแตนด์​ คุณจะได้รับ<span class=\"highlight\">ต้านทานกระสุน​และต้านทาน​วิญญาณ</span>เพิ่มขึ้นอย่างมาก<br><br><span class=\"small_diminish\">ไม่ได้รับผลจากอาการหวาดกลัวในขณะที่ใช้งาน​ลาสต์​สแตนด์​</span>"
-		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} DPS<br>{s:AbilityCooldown}วิ คูลดาวน์"
+		"ability_warden_riot_protocol_t2_desc"  "+{s:PulseDPS} DPS<br>{s:AbilityCooldown}วิ คูลดาวน์<br>+{s:HealthStealPctHero}% ดูดพลังชีวิตฮีโร่"
 		"ability_warden_riot_protocol_t3_desc"  "+{s:AbilityDuration}วิ ระยะเวลา<br>​อันสต็อป​เอเบิล​ และ +{s:BulletResist}% ต้านทาน ขณะยืนร่าย"
 		"modifier_warden_riot_protocol"			"​ลาสต์​สแตนด์​"
 		"modifier_warden_riot_protocol_enemy_debuff"	"ช้าลง"
@@ -1421,7 +1422,7 @@
 		"StaminaCooldownIncrease_postfix"		"%"
 		"ability_icebeam"					"​อาร์กติก​บีม​"
 		"ability_icebeam_quip"				"ลดความเร็วศัตรูลงเรื่อย ๆ"
-		"ability_icebeam_desc"				"ยิงพลังเย็นเยือกแข็งไปข้างหน้าคุณ <span class=\"highlight\">สร้างความเสียหายแก่เป้าหมาย</span> และยิ่งคุณยิงเป้าหมายด้วย​อาร์กติก​บีม​นานเท่าใด ก็จะยิ่งลด<span class=\"highlight\">ความเร็วการเคลื่อนที่และอัตรายิง</span>มากเท่านั้น ความเร็วการเคลื่อนที่ของคุณจะลดลงขณะที่ใช้​อาร์กติก​บีม​ ลำแสงนี้สามารถใช้เก็บโซลส์ได้ด้วย"
+		"ability_icebeam_desc"				"ยิงพลังเย็นเยือกแข็งไปข้างหน้าคุณ <span class=\"highlight\">สร้างความเสียหายแก่เป้าหมาย</span> และยิ่งคุณยิงเป้าหมายด้วยอาร์กติกบีมนานเท่าใด ก็จะยิ่งเพิ่มความเสียหายของคุณ และลด<span class=\"highlight\">ความเร็วการเคลื่อนที่และอัตรายิง</span>ของเป้าหมายมากเท่านั้น ความเร็วการเคลื่อนที่ของคุณจะลดลงขณะที่ใช้อาร์กติกบีม ลำแสงนี้สามารถใช้เก็บโซลส์ได้ด้วย"
 		"ability_icebeam_t1_desc"			"<span class=\"highlight\">-{s:MaxSlowPercent}%</span> อัตรายิงและความเร็ว​การ​เคลื่อนที่"
 		"ability_icebeam_t2_desc"			"<span class=\"highlight\">+{s:DPS}</span> DPS และอัตราเพิ่มพลัง​จาก​วิญญาณสูงขึ้น"
 		"ability_icebeam_t3_desc"			"<span class=\"highlight\">{s:AbilityCooldown}วิ</span> คูลดาวน์ และยิง <span class=\"highlight\">{s:BeamSplitCount} อาร์กติกบีมเพิ่มเติม</span> ภายในระยะ {s:BeamSplit}ม จากเป้าหมายล่าสุดที่โดนโจมตี"
@@ -2298,11 +2299,6 @@
 		"modifier_citadel_shiv_dash_impact_slow"	"​สไลซ์แอนด์ไดซ์​"
 		"modifier_shiv_dash_heal_reduction"		"ดีบัฟการรักษา ​สไลซ์แอนด์ไดซ์​"
 		"BurstFireOnHeroHit_postfix"				"วิ"
-		"citadel_ability_shiv_dash_t2_desc"		"<span class=\"highlight\">{s:TechArmorDamageReduction}%</span> ต้านทาน​วิญญาณ<br><span class=\"highlight\">+{s:DashRange}ม</span> ระยะพุ่งตัว"
-
-		"citadel_ability_shiv_dash_t3_desc"		"<span class=\"highlight\">+{s:ImpactDamage}</span> ความเสียหายปะทะ<br><span class=\"highlight\">-{s:CooldownReductionOnHit}วิ</span> คูลดาวน์ต่อฮีโร่ที่โดน"
-
-
 		"citadel_ability_shiv_defer_damage"		"​บลัดเลตติ้ง​"
 		"citadel_ability_shiv_defer_damage_quip"	"ชะลอความเสียหายส่วนหนึ่งที่ได้รับ"
 		"citadel_ability_shiv_defer_damage_desc"	"รับความเสียหายเพียงแค่บางส่วนทันทีและชะลอเวลาที่จะรับส่วนที่เหลือ​ออกไป​ให้กลายเป็นความเสียหายต่อเนื่อง กดใช้เพื่อ<span class=\"highlight\">ล้างความเสียหายที่ชะลอเวลาออกไปส่วนหนึ่ง</span>"
@@ -2477,7 +2473,7 @@
 
 		"mirage_teleport"		"​ทราเวลเลอร์​"
 		"mirage_teleport_quip"	"เทเลพอร์ตไปยังฮีโร่เพื่อนร่วมทีมหรือฮีโร่ฝ่ายศัตรู"
-		"mirage_teleport_desc"	"เลือกตำแหน่งเป้าหมายบนแผนที่ย่อ หลังจากรอสักครู่ จะ<span class=\"highlight\">เทเลพอร์ต</span>ไปยังตำแหน่งนั้น หากได้รับความเสียหาย ถูกสตัน ถูกตรึง ถูกทำให้หลับ หรือถูกใบ้การเคลื่อนที่ระหว่างรอ จะทำให้การเทเลพอร์ตถูกขัดจังหวะ<br><br>หลังจากเทเลพอร์ตจะได้รับ<span class=\"highlight\">แบร์ริเออร์</span>"
+		"mirage_teleport_desc"	"เลือกตำแหน่งเป้าหมายบนแผนที่ย่อ หลังจากรอสักครู่ จะ<span class=\"highlight\">เทเลพอร์ต</span>ไปยังตำแหน่งนั้น หากได้รับความเสียหาย ถูกสตัน ถูกตรึง ถูกทำให้หลับ หรือถูกใบ้การเคลื่อนที่ระหว่างรอ จะทำให้การเทเลพอร์ตถูกขัดจังหวะ<br><br>หลังจากเทเลพอร์ตจะได้รับ<span class=\"highlight\">แบร์ริเออร์</span><br><br>กด {g:citadel_binding:'AltCast'} เพื่อเลือกพื้นที่รักษาในฐานของคุณเป็นเป้าหมาย"
 		"MirageTeleportMoveSpeed_conditional"	"หลังเทเลพอร์ต"
 		"mirage_teleport_movespeed"		"​ทราเวลเลอร์​ - เพิ่มความเร็ว​การเคลื่อนที่"
 		"mirage_teleport_t1_desc"	"+{s:BonusMoveSpeed}ม ความเร็วการเคลื่อนที่ และ +{s:BonusFireRate}% อัตรายิง"
@@ -2551,7 +2547,7 @@
 		"citadel_ability_tengu_stone_form"			"​สโตน​ฟอร์ม​"
 		"citadel_ability_tengu_stone_form_quip"		"เปลี่ยนเป็นหินที่แข็งแกร่งและสตันศัตรูใน​บริเวณ​ใกล้เคียง​"
 		"citadel_ability_tengu_stone_form_desc"		"เปลี่ยนร่างตัวคุณเองเป็น<span class=\"highlight\">หินแข็งแกร่ง</span> และกระแทกลงสู่พื้น <span class=\"highlight\">สตันและสร้างความเสียหาย</span>แก่ศัตรูใน​บริเวณ​ใกล้เคียง​ รักษาตัวคุณตามเปอร์เซ็นต์พลังชีวิตสูงสุดของคุณ"
-		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">+{s:StunDuration}วิ</span> ระยะเวลาสตัน และอัตราเพิ่มพลัง​จาก​วิญญาณสูงขึ้น"
+		"citadel_ability_tengu_stone_form_t3_desc"	"<span class=\"highlight\">{s:AbilityCooldown}วิ</span> คูลดาวน์ และอัตราเพิ่มพลังจากวิญญาณของความเสียหายสูงขึ้น"
 		"MaxHealthRegen_label"						"​รักษาจากพลังชีวิต​สูงสุด"
 		"MaxHealthRegen_postvalue_label"						"​รักษาจากพลังชีวิต​สูงสุด"
 		"MaxHealthRegen_postfix"					"%"
@@ -2585,8 +2581,8 @@
 		"citadel_ability_tengu_airlift"				"​แอร์​ดรอป​"
 		"citadel_ability_tengu_airlift_quip"		"ความตายจากเบื้องบน! บินและหย่อนเพื่อนร่วมทีมใส่ศัตรู"
 		"citadel_ability_tengu_airlift_desc"		"<span class=\"highlight\">หยิบเพื่อนร่วมทีม</span> และ<span class=\"highlight\">บินไป</span>พร้อมกัน ดรอปเพื่อนร่วมทีมของคุณเพื่อให้เกิดการระเบิด และสร้าง {g:citadel_inline_attribute:'SpiritDamage'} คุณและเพื่อนร่วมทีมของคุณจะสร้างความเสียหายเพิ่มขึ้นเมื่อบินเสร็จแล้ว <span class=\"diminish\"><br><br>คูลดาวน์ลดลง {s:CooldownReductionPctOnOthers}% เมื่อใช้กับเพื่อนร่วมทีม<br>หากได้รับความเสียหายจะไม่สามารถใช้สกิลนี้ได้ชั่วคราว<br>ขณะที่บินอยู่ เพื่อนร่วมทีมของคุณจะไม่สามารถโจมตีได้ และสร้างความเสียหาย {s:AllyOutgoingDamagePercent}%</span>"
-		"citadel_ability_tengu_airlift_t1_desc"		"เมื่อบินเสร็จ : <span class=\"highlight\">{s:AirDropBulletShield}</span> แบร์ริเออร์ให้กับ {s:hero_name} และเพื่อนร่วมทีมตามพลังวิญญาณ"
-		"citadel_ability_tengu_airlift_t2_desc"		"ลดความเร็ว <span class=\"highlight\">+{s:SlowPercent}%</span> เป็นเวลา <span class=\"highlight\">{s:AirDropDebuffDuration}วิ</span> ​เมื่อโดนศัตรู"
+		"citadel_ability_tengu_airlift_t1_desc"		"ลดความเร็ว <span class=\"highlight\">+{s:SlowPercent}%</span> เป็นเวลา <span class=\"highlight\">{s:AirDropDebuffDuration}วิ</span> ​เมื่อโดนศัตรู"
+		"citadel_ability_tengu_airlift_t2_desc"		"เมื่อบินเสร็จ : <span class=\"highlight\">{s:AirDropBulletShield}</span> แบร์ริเออร์ให้กับ {s:hero_name} และเพื่อนร่วมทีมตามพลังวิญญาณ"
 		"citadel_ability_tengu_airlift_t3_desc"		"<span class=\"highlight\">ใบ้</span> เป็นเวลา <span class=\"highlight\">{s:AirDropSilenceDuration}วิ</span> เมื่อโดนศัตรู<br>เพิ่มอัตราความเสียหายและแบร์ริเออร์"
 		"modifier_airlift_ally"						"​แอร์​ดรอป​"
 
@@ -3738,7 +3734,7 @@
 		"ability_vampirebat_lovebites_desc" "กระสุนของคุณจะสร้าง {g:citadel_inline_attribute:'SpiritDamage'} เพิ่มเติม เมื่อสร้างความเสียหายด้วยสกิลจะสะสมพลัง<span class=\"highlight\">กัด</span>แสนโหดร้าย ซึ่งจะทำให้เกิด {g:citadel_inline_attribute:'BonusSpiritDamage'} <br><br><span class=\"diminish\">เลิฟไบต์มีคูลดาวน์เฉพาะแต่ละเป้าหมาย</span>"
 		"ability_vampirebat_lovebites/lovebites_proc" "​เลิฟ​ไบต์​"
 		"ability_vampirebat_lovebites_t1_desc" "เมื่อทำงาน: ลดความเร็ว <span class=\"highlight\">+{s:SlowPercent}%</span> เป็นเวลา {s:SlowDuration}วิ"
-		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> ความเสียหาย​วิญญาณ​ต่อนัด และ <br><span class=\"highlight\">+{s:BonusDamage}</span> ความเสียหายเพิ่มเติม"
+		"ability_vampirebat_lovebites_t2_desc" "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span> ความเสียหายวิญญาณต่อนัด และ <br><span class=\"highlight\">+{s:BonusDamage}</span> ความเสียหายเพิ่มเติม พร้อมอัตราเพิ่มพลังจากวิญญาณที่สูงขึ้น"
 		"ability_vampirebat_lovebites_t3_desc" "<span class=\"highlight\">{s:PerTargetCooldown}</span> คูลดาวน์ <br>เมื่อทำงาน: อัตรายิง <span class=\"highlight\">+{s:BonusFireRate}%</span> เป็นเวลา {s:BuffDuration}วิ"
 
 		"vampirebat_lovebites" "​เลิฟ​ไบต์​"
@@ -4833,7 +4829,7 @@
 		"ability_fencer_lunge_on_proc"		"เมื่อซ้อนทับสูงสุดทำงาน"
 
 		"ability_fencer_riposte"	"ริโพสต์"
-		"ability_fencer_riposte_desc" "เตรียม<span class=\"highlight\">เบี่ยงเบน</span>การโจมตีที่ได้รับครั้งถัดไป เมื่อเบี่ยงเบนได้สำเร็จจะเป็น<span class=\"highlight\">อมตะ</span>ชั่วคราว และเลือกเป้าหมายฮีโร่ศัตรูเพื่อพุ่งเข้าใส่ ซึ่งจะ<span class=\"highlight\">ตรึง</span>และ<span class=\"highlight\">ปลดอาวุธ</span>ศัตรู ทำให้ศัตรู<span class=\"highlight\">ปัดป้อง</span>ไม่ได้ และลด<span class=\"highlight\">ต้านทานโจมตีประชิด</span>ของศัตรู<br><br><span class=\"diminish\">กด {g:citadel_binding:'Ability2'} เพื่อเลือกเป้าหมาย<br>จะไม่ทำงานเมื่อได้รับความเสียหายจากทรูปเปอร์หรือนิวทรัล</span>"
+		"ability_fencer_riposte_desc" "เตรียม<span class=\"highlight\">เบี่ยงเบน</span>ความเสียหายจาก<span class=\"highlight\">สกิล</span>และ<span class=\"highlight\">การโจมตี​ประชิด</span> ทั้งหมดที่ได้รับ เมื่อเบี่ยงเบนได้สำเร็จจะเป็น<span class=\"highlight\">อมตะ</span>ชั่วคราว และพุ่งตัวไปในทิศทางใดก็ได้ เมื่อโจมตีโดนฮีโร่ศัตรูที่คุณเบี่ยงเบนการโจมตีไว้ จะสร้าง {g:citadel_inline_attribute:'SpiritDamage'} ทำให้ศัตรูกระเด็นกลับ ส่งผล {g:citadel_inline_attribute:'Slow'} และทำให้ศัตรู<span class=\"highlight\">ใช้สแตมินา</span>ไม่ได้<br><br>ขณะเบี่ยงเบน<span class=\"highlight\">กระสุน</span>จะสะท้อนกลับไปหาผู้โจมตี<br><br><span class=\"diminish\">กด {g:citadel_binding:'Ability2'} เพื่อโจมตีสวนกลับ<br>กระสุนที่สะท้อนกลับจะไม่ทำให้เกิดการโจมตีสวนกลับ</span>"
 		"RiposteChannelTime_postvalue_label"	"ระยะเวลากระดอน"
 		"RiposteChannelTime_postfix"			"วิ"
 		"LungeCooldownReduction_prefix"			"-"
@@ -4853,11 +4849,11 @@
 		//"CounterTimeWindow_postfix"			"s"
 
 		"ability_fencer_riposte_attack"			"ริโพสต์"
-		"ability_fencer_riposte_attack_desc"	"พุ่งไปข้างหน้าอย่างรวดเร็ว แล้วตรึงและปลดอาวุธศัตรูด้วยหัวด้ามดาบของคุณ ทำให้ศัตรูปัดป้องไม่ได้"
+		"ability_fencer_riposte_attack_desc"	"พุ่งตัวอย่างรวดเร็วไปยังฮีโร่ศัตรูเป้าหมายที่คุณเบี่ยงเบนการโจมตีไว้ แล้วสร้างความเสียหายด้วยหัวด้ามดาบของคุณ ทำให้ศัตรูกระเด็นกลับ ลดความเร็ว และใช้สแตมินาไม่ได้"
 		"MeleeResistReductionDuration_label"			"ระยะเวลาลดต้านทาน​โจมตี​ประชิด​"
 		"MeleeResistReductionDuration_postvalue_label"	"ระยะเวลาดีบัฟ"
 		"MeleeResistReductionDuration_postfix"			"วิ"
-		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">{s:MeleeResistReduction}%</span> ต้านทานโจมตีประชิด และ <span class=\"highlight\">+{s:ImmobilizeDuration}วิ</span> ระยะเวลาตรึง"
+		"ability_fencer_riposte_t2_desc"	"<span class=\"highlight\">+{s:Damage}</span> ความเสียหาย <br><span class=\"highlight\">+{s:SlowDuration}วิ</span> ระยะเวลาดีบัฟ"
 		"ability_fencer_riposte_t3_desc"	"ดูดพลังชีวิตจากกระสุน วิญญาณ และโจมตี​ประชิด <span class=\"highlight\">{s:TargetLifesteal}%</span> แก่เป้าหมายริโพสต์ ​เป็นเวลา {s:TargetLifestealDuration}วิ"
 		"modifier_fencer_riposte_target_lifesteal"		"ถูกหมายหัวสำหรับการดูดพลังชีวิต"
 		"TargetLifesteal_label"				"กระสุนและวิญญาณ​ดูดพลังชีวิตเป้าหมาย"
@@ -5027,7 +5023,7 @@
 
 		"ability_baba_bench_run"			"แกรนนี่ลองเลกส์"
 		"ability_baba_bench_run_quip"	"แกรนนี่ลองเลกส์: กระโดดสูงและเตะทุกคนที่อยู่ใกล้ด้วยขาที่อัดพลังวิญญาณ"
-		"ability_baba_bench_run_desc"	"ขาของม้านั่งจะยืดยาวออก มอบ {g:citadel_inline_attribute:'BonusMoveSpeed'} การกระโดดที่สูงขึ้น <span class=\"highlight\">ต้านทานดีบัฟ</span> และ<span class=\"highlight\">ต้านทานโจมตีประชิด</span><br><br><span class=\"diminish\">โจมตีประชิดธรรมดา:</span> ใช้<span class=\"highlight\">การเตะ</span>ที่ทำให้ศัตรูกระเด็นกลับ<br><span class=\"diminish\">โจมตีประชิดรุนแรง:</span> ใช้<span class=\"highlight\">การทุบพื้น</span>ที่ทำให้ศัตรูถูก {g:citadel_inline_attribute:'KnockUp'} และ {g:citadel_inline_attribute:'Slow'} พร้อมสร้าง {g:citadel_inline_attribute:'SpiritDamage'}<br><br><span class=\"diminish\">กด {g:citadel_binding:'Crouch'} ค้างไว้เพื่อชาร์จการกระโดดสูง ปล่อยปุ่มเพื่อกระโดด</span>"
+		"ability_baba_bench_run_desc"	"ขาของม้านั่งจะยืดยาวออก มอบ {g:citadel_inline_attribute:'BonusMoveSpeed'} การกระโดดที่สูงขึ้น <span class=\"highlight\">ต้านทานดีบัฟ</span> และ<span class=\"highlight\">ต้านทานโจมตีประชิด</span><br><br><span class=\"diminish\">โจมตีประชิดธรรมดา:</span> ใช้<span class=\"highlight\">การเตะ</span>ที่ทำให้ศัตรูกระเด็นกลับ พร้อมสร้าง {g:citadel_inline_attribute:'SpiritDamage'}<br><span class=\"diminish\">โจมตีประชิดรุนแรง:</span> ใช้<span class=\"highlight\">การทุบพื้น</span>ที่ทำให้ศัตรูถูก {g:citadel_inline_attribute:'KnockUp'} และ {g:citadel_inline_attribute:'Slow'} พร้อมสร้าง {g:citadel_inline_attribute:'SpiritDamage'}<br><br><span class=\"diminish\">กด {g:citadel_binding:'Crouch'} ค้างไว้เพื่อชาร์จการกระโดดสูง ปล่อยปุ่มเพื่อกระโดด</span>"
 		"ability_baba_bench_run_t1_desc"	"+{s:BonusMoveSpeed}ม ความเร็ว​การ​เคลื่อนที่"
 		"ability_baba_bench_run_t2_desc"	"{s:AbilityCooldown}วิ คูลดาวน์"
 		"ability_baba_bench_run_t3_desc"	"+{s:MeleeResist}% ต้านทาน<br>+{s:MeleeLifesteal}% โจมตีประชิดดูดพลังชีวิต"
@@ -5379,7 +5375,7 @@
 		"ability_artist_homingbrush/active" "ลิฟวิงอิงก์"
 		"ability_artist_homingbrush_t2_desc" "เมื่อเสริมพลัง: ได้รับ +{s:BonusFireRatePerStack}% อัตรายิง เป็นเวลา {s:StackDuration}วิ ซ้อนทับได้ {s:MaxStacks} ครั้ง"
 		"ability_artist_homingbrush_t1_desc" "{s:AbilityCooldown}วิ คูลดาวน์<br>+{s:MaxDrawDistance}ม ขนาดภาพวาดสูงสุด"
-		"ability_artist_homingbrush_t3_desc" "+{s:CooldownReductionPerHit}วิ ลดคูลดาวน์ต่อครั้งที่โจมตีโดน<br>อัตราเพิ่มพลังสูงขึ้น"
+		"ability_artist_homingbrush_t3_desc" "+{s:BulletDamageMultiplier}% ความเสียหายกระสุน<br>+{s:CooldownReductionPerHit}วิ ลดคูลดาวน์ต่อครั้งที่โจมตีโดน<br>อัตราเพิ่มพลังจากวิญญาณสูงขึ้น"
 		
 		"MaxDrawDistance_label" "ขนาดภาพวาดสูงสุด"
 		"MaxDrawDistance_postvalue_label" "ขนาดภาพวาดสูงสุด"
@@ -5684,6 +5680,10 @@
 		
 		"citadel_weapon_bebop_set"				"Humble Pie"
 		"citadel_weapon_bebop_set_desc"		"ยิงลำแสงต่อเนื่องโดยไม่มีกระสุนพุ่งออกไป"
+		"citadel_weapon_shiv_set_alt_desc"		"ยิงลูกปรายชุดใหญ่ที่รุนแรงและใช้กระสุนมากกว่าปกติ"
+		"citadel_weapon_yamato_set_alt_desc"	"ยิงลูกดอกระเบิดที่ใช้กระสุนมากกว่าปกติ"
+		"citadel_weapon_viscous_set_alt_desc"	"ยิงก้อนเมือกเป็นวิถีโค้ง ซึ่งจะระเบิดเมื่อปะทะและใช้กระสุนมากกว่าปกติ"
+		"citadel_weapon_deadpack_set_alt_desc"	"กดยิงค้างไว้เพื่อชาร์จการยิงที่รุนแรงหนึ่งนัด"
 
 		"citadel_weapon_nano_set"				"Sweetest Lie"
 		"citadel_weapon_dynamo_set"			"The Vonnegun"

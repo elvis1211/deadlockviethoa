@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"Ваша следующая пуля накладывает мощный отрицательный эффект, который снижает урон, лечение и скорость передвижения врага. Кроме того, она наносит {g:citadel_inline_attribute:'BonusSpiritDamage'} пропорционально текущему здоровью цели. <br><br>Пуля имеет больший размер и прошивает цели насквозь."
-		"upgrade_cloak_of_opportunity_desc"		"Блокирует следующее наложение на вас <span class=\"highlight\">оглушения, сковывания, обездвиживания, сна или блокировки передвижения</span> и даёт вам <span class=\"highlight\">неудержимость</span>. Вы также получаете <span class=\"highlight\">барьер</span> и увеличенную {g:citadel_inline_attribute:'MoveSpeed'}."
+		"upgrade_cloak_of_opportunity_desc"		"Позволяет защититься от следующей <span class=\"highlight\">блокировки передвижения, оглушения, сковывания, обездвиживания, сна или страха</span> и даёт вам <span class=\"highlight\">неудержимость</span>. Вы также получаете <span class=\"highlight\">барьер</span> и увеличенную <span class=\"highlight\"><panel class=\"InlineAttributeIcon MoveSpeed\" replacechar=\"_\"><span class=\"InlineAttributeName MoveSpeed\">скорость передвижения</span></span>."
 		"upgrade_runed_gauntlets_desc"			"При каждом попадании тяжёлым ударом время текущих перезарядок сокращается."
 		"upgrade_runed_gauntlets_parry_desc"		"Пробивает сквозь парирование."
 		"upgrade_electric_slippers_desc"		"При скольжении вы уклоняетесь от пуль, получаете бонус к скорострельности и наносите урон врагам вокруг. <span class=\"diminish\"><br><br>Перезарядка отдельна для каждой цели.</span>"

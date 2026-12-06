@@ -33,5 +33,9 @@
 
 		"HalloweenCandy_label"		"Acúmulos:"
 		"HalloweenCandy_postvalue_label"		"acúmulos"
+
+		"turkey_pickup_label"		"Peru"
+		"modifier_eat_turkey_buff"		"Satisfeito"
+		"modifier_eat_turkey_overstuffed"		"Bucho quase explodindo"
 	}
 }

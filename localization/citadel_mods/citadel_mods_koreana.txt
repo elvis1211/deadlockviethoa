@@ -998,7 +998,7 @@
 		"RespawnTime_prefix" "{s:sign}"
 
 		"upgrade_eldritch_shot_desc"			"다음 총탄이 적군의 피해량, 치유량, 이동 속도를 감소시키는 강력한 약화 효과를 부여합니다. 또한 대상의 현재 체력에 비례한 {g:citadel_inline_attribute:'BonusSpiritDamage'}를 입힙니다.<br><br>총탄이 커지고 대상을 관통합니다."
-		"upgrade_cloak_of_opportunity_desc"		"<span class=\"highlight\">이동 제한, 기절, 속박, 이동 불가, 또는 수면</span> 상태를 부여하는 다음 약화 효과를 막고, <span class=\"highlight\">절대 저항</span> 상태가 됩니다. 또한 <span class=\"highlight\">방벽</span>과 보너스 {g:citadel_inline_attribute:'MoveSpeed'}를 얻습니다."
+		"upgrade_cloak_of_opportunity_desc"		"<span class=\"highlight\">이동 제한, 기절, 속박, 이동 불가, 수면 또는 공포</span> 상태를 부여하는 다음 약화 효과를 막고, <span class=\"highlight\">절대 저항</span> 상태가 됩니다. 또한 <span class=\"highlight\">방벽</span>과 보너스 {g:citadel_inline_attribute:'MoveSpeed'}를 얻습니다."
 		"upgrade_runed_gauntlets_desc"			"강한 근거리 공격을 적중시킬 때마다, 적용 중인 쿨다운이 감소합니다."
 		"upgrade_runed_gauntlets_parry_desc"		"방어를 뚫고 공격합니다."
 		"upgrade_electric_slippers_desc"		"활주 시 총탄을 회피하고, 연사 속도가 증가하며, 근처 적에게 피해를 입힙니다. <span class=\"diminish\"><br><br>대상마다 개별 쿨다운이 적용됩니다.</span>"
